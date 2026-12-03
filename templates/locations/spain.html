@@ -1,33 +1,44 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}Agencia SEO & Digital Marketing en España | DifusionSEO{% endblock %}
+{% block html_lang %}en{% endblock %}
+
+{% block title %}SEO Services in Spain | SEO Agency & Consultant | DifusionSEO{% endblock %}
 
 {% block meta %}
-<meta name="description" content="Escale su negocio en España con la mejor agencia SEO. Technical SEO in Madrid, Barcelona, and Valencia to dominate the Spanish Google SERPs.">
-<meta name="keywords" content="Agencia SEO España, SEO services Madrid, digital marketing Barcelona, top SEO experts Spain, local SEO Spain">
-<meta property="og:title" content="Top Tier SEO Agency in Spain | DifusionSEO">
-<meta property="og:description" content="Technical organic growth strategies designed to dominate competitive niches in the Spanish market.">
+<meta name="description" content="SEO services for businesses targeting Spain. Technical SEO, content, local search and international planning, with clear reporting. Request an initial review.">
+<meta name="keywords" content="seo services Spain, seo agency Spain, seo consultant Spain">
+<meta property="og:title" content="SEO Services in Spain | SEO Agency & Consultant | DifusionSEO">
+<meta property="og:description" content="SEO services for businesses targeting Spain. Technical SEO, content, local search and international planning, with clear reporting.">
 <meta property="og:type" content="website">
-<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+<meta property="og:locale" content="en_GB">
+{% endblock %}
+
+{% block canonical %}
+<link rel="canonical" href="https://www.difusionseo.com/seo-services/spain/">
+{% endblock %}
+
+{% block hreflang %}
 {% endblock %}
 
 {% block extra_head %}
-<!-- Spain Geo-Targeted Schema Markup -->
+<meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Agencia SEO España & Digital Marketing",
-  "description": "Enterprise-grade technical SEO and AI Automation tailored for Spanish businesses in Madrid and Barcelona.",
+  "name": "SEO Services in Spain | SEO Agency & Consultant",
+  "description": "SEO services for businesses targeting Spain.",
+  "inLanguage": "en",
+  "url": "https://www.difusionseo.com/seo-services/spain/",
+  "about": {
+    "@type": "Country",
+    "name": "Spain"
+  },
   "provider": {
     "@type": "Organization",
     "name": "DifusionSEO",
-    "url": "{{ request.scheme }}://{{ request.get_host }}"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "Spain"
+    "url": "https://www.difusionseo.com/"
   }
 }
 </script>
@@ -35,222 +46,196 @@
 
 {% block content %}
 <main class="pt-24 overflow-hidden">
-    <!-- Hero Section: Spain Focus -->
-    <section class="relative min-h-[75vh] py-20 px-6 md:px-8 max-w-7xl mx-auto flex items-center">
-        <div class="absolute top-1/4 right-1/4 w-[500px] h-[500px] bg-secondary/10 rounded-full blur-[100px] animate-pulse pointer-events-none"></div>
-        
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10 flex-row-reverse">
-            <div data-aos="fade-left">
-                <div class="flex items-center gap-3 mb-8 bg-surface-container/50 w-fit px-4 py-2 rounded-full border border-outline-variant/10 shadow-lg">
-                    <img src="https://flagcdn.com/w40/es.png" alt="Spain Flag" class="w-6 rounded-sm shadow-sm">
-                    <span class="text-xs uppercase tracking-widest text-primary font-black">Spanish Market Authority</span>
-                </div>
-                
-                <h1 class="text-5xl sm:text-7xl font-black tracking-tighter leading-[1.1] mb-6">
-                    Dominate the <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary">Spanish Market</span>
-                </h1>
-                <p class="text-lg text-on-surface-variant leading-relaxed mb-10 max-w-lg">
-                    Ranking #1 in <strong>Madrid</strong> or <strong>Barcelona</strong> isn't about luck. It's about engineering. As a leading <em>Agencia SEO</em>, we provide hyper-technical search engine optimization, AI automation workflows, and high DR Spanish link building to drastically scale your organic revenue.
-                </p>
-                
-                <a href="{% url 'contact' %}?location=Spain" class="bg-secondary text-on-secondary px-8 py-4 rounded-full font-black text-sm hover:scale-105 transition-all flex items-center gap-2 w-fit shadow-[0_10px_30px_rgba(204,190,255,0.2)]">
-                    Audit Your Spanish SEO <span class="material-symbols-outlined">rocket_launch</span>
+    <section class="relative py-20 px-6 md:px-8 max-w-7xl mx-auto">
+        <div class="max-w-4xl">
+            <p class="mb-5 text-sm font-black uppercase tracking-widest text-primary">SEO services and consultancy | Spain</p>
+            <h1 class="text-5xl sm:text-6xl font-black tracking-tight leading-tight mb-6">
+                SEO Services for Businesses Targeting Spain
+            </h1>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                Looking for SEO services in Spain? DifusionSEO supports businesses targeting Spanish customers with technical SEO, keyword research, useful service content and local-search planning. We start with your current search visibility, agree the work your site needs and report progress against relevant measures. Our delivery is remote.
+            </p>
+            <p class="text-sm font-bold text-on-surface-variant mb-8">
+                Technical SEO and useful content &nbsp;&bull;&nbsp; Local and international search &nbsp;&bull;&nbsp; Defined scope and reporting
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <a href="{% url 'contact' %}" class="bg-primary text-on-primary px-8 py-4 rounded-full font-black text-sm hover:scale-105 transition-all inline-block">
+                    Request a Free Initial SEO Review
+                </a>
+                <a href="{% url 'seo_strategy' %}" class="border border-primary/40 text-primary px-8 py-4 rounded-full font-black text-sm hover:bg-primary/10 transition-all inline-block">
+                    Explore Our SEO Services
                 </a>
             </div>
-            
-            <div class="relative hidden lg:block" data-aos="fade-right">
-                <div class="glass-card rounded-[3rem] p-12 border border-secondary/20 bg-gradient-to-br from-surface to-surface-container shadow-2xl">
-                    <div class="flex items-center gap-4 mb-8">
-                        <span class="material-symbols-outlined text-5xl text-secondary">trending_up</span>
-                        <div>
-                            <div class="text-xs text-on-surface-variant uppercase tracking-widest font-black">Spain Market Share</div>
-                            <div class="text-3xl font-black text-white">+245% Lift</div>
-                        </div>
-                    </div>
-                    <p class="text-sm text-on-surface-variant italic border-l-2 border-secondary pl-4">"Our visibility across Google.es skyrocketed within 90 days of implementing their entity mapping strategy."</p>
-                </div>
-            </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="py-24 px-8 border-t border-outline-variant/10 bg-black/20">
+    <section class="py-20 px-6 md:px-8 border-t border-outline-variant/10">
         <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-black">Digital Solutions in <span class="text-secondary">Spain</span></h2>
-                <p class="text-on-surface-variant mt-4">Enterprise SEO and Development for the Spanish economy.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Spain Technical SEO -->
-                <div class="glass-card p-10 rounded-[2.5rem] hover-lift group">
-                    <h3 class="text-2xl font-black mb-4 group-hover:text-primary transition-colors">National SEO España</h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Comprehensive semantic research, technical auditing, and content clustering to dominate national search terms in Spain.</p>
-                    <a href="{% url 'seo_strategy' %}" class="inline-flex items-center gap-2 text-primary font-bold">Read More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-                </div>
-                <!-- Backlinks -->
-                <div class="glass-card p-10 rounded-[2.5rem] hover-lift group">
-                    <h3 class="text-2xl font-black mb-4 group-hover:text-secondary transition-colors">Spanish Link Building</h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">We don't use generic PBNs. We acquire powerful, editorially-placed backlinks from high-authority Spanish (.es) domains and publications.</p>
-                    <a href="{% url 'backlink_service' %}" class="inline-flex items-center gap-2 text-secondary font-bold">Read More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
-                </div>
-            </div>
+            <h2 class="text-4xl font-black mb-8">SEO Strategy for the Spanish Market</h2>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                An SEO agency in Spain may have a local team; DifusionSEO provides remote support. Whether you compare an SEO company in Spain or an SEO consultant, check the proposed audit, implementation responsibilities and reporting. We review existing Search Console queries before changing pages that already appear in search.
+            </p>
+            <p class="text-lg text-on-surface-variant leading-relaxed">
+                Spanish SEO services can mean targeting customers in Spain, producing Spanish-language content or both. We distinguish those needs, then research Madrid, Barcelona and Valencia where your customers actually are. Each audience needs relevant pages and a clear enquiry path, not duplicated city copy.
+            </p>
         </div>
     </section>
 
-    <!-- Comprehensive Spain Services Grid -->
-    <section class="py-24 px-8 border-t border-outline-variant/10">
+    <section class="py-20 px-6 md:px-8 bg-surface-container-low">
         <div class="max-w-7xl mx-auto">
-            <h2 class="text-4xl md:text-5xl font-black mb-16 text-center">Full-Stack Digital Dominance for <span class="text-yellow-400">Google.es</span></h2>
+            <h2 class="text-4xl font-black mb-12">Our SEO Services for Spain-Focused Businesses</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'seo_strategy' %}'">
-                    <span class="material-symbols-outlined text-4xl text-red-500 mb-6">query_stats</span>
-                    <h3 class="text-2xl font-bold mb-4">Enterprise Technical SEO</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Dominate national search volume across Spain. We execute ruthless technical audits and Castilian-specific semantic entity mapping to outrank massive competitors.</p>
-                    <span class="text-red-500 font-bold text-sm">View Spanish SEO <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Local SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'local_seo' %}'">
-                    <span class="material-symbols-outlined text-4xl text-yellow-400 mb-6">location_on</span>
-                    <h3 class="text-2xl font-bold mb-4">Local Map Pack (Spain)</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Capture hyper-local intent in competitive markets like Madrid, Barcelona, and Valencia with aggressive Google Business Profile (GBP) optimization.</p>
-                    <span class="text-yellow-400 font-bold text-sm">View Local SEO <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Backlinks -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'backlink_service' %}'">
-                    <span class="material-symbols-outlined text-4xl text-white mb-6">link</span>
-                    <h3 class="text-2xl font-bold mb-4">Tier-1 .ES Link Building</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Authority is everything. We secure high-DR, DoFollow editorial backlinks exclusively from trusted Spanish publications, news outlets, and `.es` portals.</p>
-                    <span class="text-white font-bold text-sm">View .ES Link Building <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Web Dev -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'web_development' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#ff0055] mb-6">code</span>
-                    <h3 class="text-2xl font-bold mb-4">High-Performance Web Dev</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">We replace bloated WordPress with custom Next.js architectures, guaranteeing instantaneous load times across Spanish networks to pass Core Web Vitals.</p>
-                    <span class="text-[#ff0055] font-bold text-sm">View Web Engineering <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- AI Automation -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'ai_automation' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#00E5FF] mb-6">smart_toy</span>
-                    <h3 class="text-2xl font-bold mb-4">AI Business Automation</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Scale your Spanish operations instantly. We deploy custom LLM agents and Castilian-speaking RAG chatbots to handle customer service and lead qualification.</p>
-                    <span class="text-[#00E5FF] font-bold text-sm">View AI Solutions <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Cyber Security -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'cyber_security' %}'">
-                    <span class="material-symbols-outlined text-4xl text-green-400 mb-6">security</span>
-                    <h3 class="text-2xl font-bold mb-4">Cyber Security & Audits</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Protect your enterprise from ransomware. We provide GDPR-compliant penetration testing, DDoS protection, and secure infrastructure auditing across the Iberian Peninsula.</p>
-                    <span class="text-green-400 font-bold text-sm">View Cyber Security <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Technical SEO Audits</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Check crawlability, indexing, redirects, canonical signals, internal linking and mobile usability. For technical SEO services in Spain, we turn the findings into a prioritised implementation list and identify which templates or pages need attention.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Keyword Research and On-Page SEO</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Compare GSC impressions with commercial searches and competitor pages. Map agency, company, consultant and service intent to the right URLs; then improve titles, headings, service information and contextual links.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Local SEO and Google Business Profile</h3>
+                    <p class="text-on-surface-variant leading-relaxed">For eligible businesses with genuine premises or service areas, review location-page relevance, consistent business details and Google Business Profile opportunities. Priorities reflect the actual places your customers can be served.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Content and AI Search Readiness</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Improve service-page explanations, answer common customer questions and organise supporting facts so people can make informed choices. Content structure, clear entities and reliable information also help search systems interpret your pages.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">International and Multilingual SEO</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Separate English and Spanish search intent where relevant. Plan language-specific URLs, genuinely localised content, internal links and hreflang only for approved alternate pages; avoid overlapping targets without a clear audience.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Link Building and SEO Consultancy</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-4">Assess relevant editorial mentions and link opportunities, then prioritise work that fits your market and budget. SEO consultancy can also guide an in-house marketer or developer through agreed technical and content changes.</p>
+                    <a href="{% url 'backlink_service' %}" class="text-primary font-bold underline underline-offset-4">Explore Link Building</a>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Spanish Cities Dominance Strategy -->
-    <section class="py-32 px-8">
+    <section class="py-20 px-6 md:px-8">
         <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-secondary font-black block mb-4">Nuestra Metodología</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">Dominating Spanish <span class="text-secondary">Commercial Centers</span></h2>
-                <p class="text-lg text-on-surface-variant max-w-3xl mx-auto">To win the Spanish market, you must dominate the specific economic hubs where commercial intent is highest. We customize our SEO strategies for Spain's largest metropolitan regions.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-secondary" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">Corporate SEO in <span class="text-secondary">Madrid</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Madrid is the economic heart of Spain. Our Madrid SEO campaigns focus on B2B lead generation, enterprise brand authority, and securing high-DR backlinks from top-tier Spanish business publications and national directories. We structure your digital assets to dominate corporate search queries.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-primary" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">Tech & Startup Growth in <span class="text-primary">Barcelona</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">As Europe's rising tech hub, Barcelona's search landscape is highly sophisticated. We deploy cutting-edge technical SEO (Next.js/React optimization), semantic AI entity mapping, and programmatic content scaling to help Barcelona startups and SaaS companies outpace traditional incumbents.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-tertiary" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">Local Market Capture in <span class="text-tertiary">Valencia</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">For businesses in Valencia, dominating the local search ecosystem is critical. We aggressively optimize Google Business Profiles (GBP), deploy localized schema markup (LocalBusiness, Organization), and build powerful regional citations to ensure you capture the "near me" and regional search traffic.</p>
-                </div>
-
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-error" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">Tourism & eCommerce in <span class="text-error">Seville (Sevilla)</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Seville presents massive opportunities for tourism, real estate, and retail SEO. We build multi-lingual SEO architectures for Andalusian businesses, ensuring they rank simultaneously for Spanish and English high-intent commercial queries.</p>
-                </div>
+            <h2 class="text-4xl font-black mb-10">Local, National and International SEO for Spain</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Local SEO</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Develop relevant pages for real locations or service areas, with practical information customers need before contacting the business.</p>
+                    <a href="{% url 'local_seo' %}" class="mt-4 inline-block text-primary font-bold underline underline-offset-4">Explore Local SEO</a>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Spain-Wide SEO</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Structure national service, category and product pages around customer intent, avoiding near-identical pages that only swap city names.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">International SEO</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Plan separate market and language journeys for businesses serving customers in Spain and other countries, including suitable measurement.</p>
+                    <a href="{% url 'seo_strategy' %}" class="mt-4 inline-block text-primary font-bold underline underline-offset-4">Explore Advanced SEO</a>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Spanish FAQ -->
-    <section class="py-32 px-8 bg-surface-container-lowest border-t border-outline-variant/10">
+    <section class="py-20 px-6 md:px-8 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-8">Practical Delivery and Clear Responsibilities</h2>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                DifusionSEO's experience includes Google Business Profile and local-search work for independent opticians in Manchester and Sheffield, UK. The work informs our approach to location relevance, customer questions and service-page clarity; it is not presented as a Spain case study.
+            </p>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                Founder Usama Zafar oversees SEO planning. Before implementation we agree page priorities, responsible people and expected deliverables. Reports distinguish work completed from search impressions, clicks and enquiries that can actually be measured.
+            </p>
+            <a href="{% url 'about' %}" class="text-primary font-bold underline underline-offset-4">About DifusionSEO</a>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-10">How We Approach an SEO Project</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">01 — Review</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Review the website, page-specific GSC queries, competitors and technical obstacles.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">02 — Prioritise</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Match commercial intent and existing impressions to the right pages and tasks.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">03 — Implement</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Complete agreed technical, content, internal-linking and local SEO improvements.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">04 — Measure</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Track search visibility, completed work and qualified enquiries where measurable.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-10">What We Measure</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Relevant search visibility</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Query impressions, clicks, CTR and landing-page performance in available data.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Technical progress</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Indexing and crawl issues addressed, plus outstanding implementation items.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Business enquiries</h3>
+                    <p class="text-on-surface-variant leading-relaxed">Relevant form or contact events when reliable conversion tracking is in place.</p>
+                </article>
+            </div>
+            <p class="mt-8 text-on-surface-variant leading-relaxed">We report observed results honestly and do not guarantee positions, traffic or fixed ranking timelines.</p>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8">
         <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs uppercase tracking-[0.4em] text-secondary font-black block mb-4">Preguntas Frecuentes</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">Spanish SEO & Digital <span class="text-secondary">FAQ</span></h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- FAQ 1 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-secondary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-secondary">link</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-secondary transition-colors relative z-10">Do you acquire backlinks from .es domains?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. The Google.es algorithm heavily favors contextual links from Spanish IP addresses. As a top <strong>Agencia SEO España</strong>, we execute premium <strong>link building Spain</strong> strategies, acquiring powerful DoFollow <strong>.es domains</strong> and editorial placements on top-tier Spanish portals.</p>
-                </div>
-                <!-- FAQ 2 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-secondary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-secondary">translate</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-secondary transition-colors relative z-10">Do you optimize content for Latin America or just Spain?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Search intent varies drastically. We use strict <code>hreflang="es-ES"</code> tagging to ensure our <strong>SEO services Madrid</strong> and <strong>digital marketing Barcelona</strong> specifically capture European Spanish traffic without bleeding into separate <strong>LatAm SEO</strong> markets.</p>
-                </div>
-                <!-- FAQ 3 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-secondary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-secondary">corporate_fare</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-secondary transition-colors relative z-10">Can you outrank corporate competitors in Madrid?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Absolutely. We deploy aggressive <strong>Enterprise SEO Spain</strong> frameworks. By leveraging high-end <strong>corporate SEO Madrid</strong> techniques, we restructure internal link equity and execute semantic clustering to dominate highly competitive B2B search queries.</p>
-                </div>
-                <!-- FAQ 4 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-secondary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-secondary">location_on</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-secondary transition-colors relative z-10">Do you offer Local Map Pack optimization for coastal cities?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. We scale <strong>Local SEO Spain</strong> by aggressively optimizing your Google Business Profiles. If you need an elite <strong>SEO consultant Valencia</strong> or Seville, we guarantee maximum visibility in the highly lucrative <strong>local map pack</strong>.</p>
-                </div>
-                <!-- FAQ 5 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-secondary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-secondary">code</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-secondary transition-colors relative z-10">Is custom Next.js web development necessary for Spanish Core Web Vitals?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">To pass Google's strict UX metrics, yes. As a premium <strong>Web development agency Spain</strong>, our <strong>Next.js developers Barcelona</strong> eliminate slow WordPress sites, deploying server-side rendered apps hosted on ultra-fast Iberian CDN nodes.</p>
-                </div>
-                <!-- FAQ 6 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-secondary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-secondary">smart_toy</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-secondary transition-colors relative z-10">Can your AI Automation handle fluent Castilian Spanish?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes, we specialize in high-end <strong>AI automation Spain</strong>. We deploy native Castilian-trained <strong>RAG chatbots Madrid</strong> businesses use to flawlessly qualify sales leads and automate enterprise-grade customer support operations 24/7.</p>
-                </div>
+            <h2 class="text-4xl font-black mb-10">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <details class="glass-card p-6 rounded-2xl" open>
+                    <summary><h3 class="inline text-xl font-bold">What do SEO services in Spain include?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">A project can cover a technical audit, keyword and competitor research, on-page improvements, helpful service content, local SEO, relevant authority work and reporting. The scope depends on your website and customers.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">How should I compare a Spanish SEO agency with an SEO company in Spain?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Compare the actual work, team responsibilities, verifiable experience, communication and reporting. Ask whether the provider has a physical office in Spain or supports the market remotely; DifusionSEO works remotely.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">Can a technical SEO consultant in Spain work with a remote team?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Yes. Technical findings and implementation tasks can be reviewed with an in-house developer remotely. We clarify access, priorities and the responsibility for each change before starting.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">Can you support searches in Madrid, Barcelona and Valencia?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">We can research those markets and plan pages for locations the business genuinely serves. If you are comparing an SEO company in Madrid, prioritise relevant evidence and service fit over the city label alone.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">When do I need English and Spanish SEO pages?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Use different language pages when customers need each language and your team can maintain accurate content and respond to enquiries. Separate URLs and appropriate language annotations help organise real alternatives.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">How long does SEO take for a Spain-focused website?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">The starting condition, competitors, content and implementation pace affect timing. We agree milestones and measure changes; no provider can responsibly guarantee a ranking date.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">What is included in the free initial SEO review?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Share your website, audience and priorities. We identify visible search or content issues and suggest next steps. A comprehensive audit and implementation plan are separately scoped if needed.</p>
+                </details>
             </div>
         </div>
     </section>
 
-    <!-- Final CTA -->
-    <section class="py-32 px-8 bg-secondary/5 text-center border-t border-secondary/20">
-        <div class="max-w-3xl mx-auto" data-aos="zoom-in">
-            <h2 class="text-5xl font-black mb-8">Ready to Dominate <span class="text-secondary">Spain?</span></h2>
-            <p class="text-xl text-on-surface-variant mb-10">Stop losing traffic to your Spanish competitors. Let's architect your organic growth strategy.</p>
-            <a href="{% url 'contact' %}?location=Spain" class="bg-secondary text-on-secondary px-12 py-5 rounded-full font-black text-lg hover:scale-105 transition-all shadow-2xl inline-block">
-                Start Your Campaign
-            </a>
+    <section class="py-20 px-6 md:px-8 bg-primary/5 border-t border-primary/20 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-black mb-8">Discuss Your SEO Goals in Spain</h2>
+            <p class="text-xl text-on-surface-variant mb-10">Tell us which customers and Spanish markets matter to your business. Share your website and the service pages you want to improve; we can outline practical first priorities.</p>
+            <a href="{% url 'contact' %}" class="bg-primary text-on-primary px-12 py-5 rounded-full font-black text-lg hover:scale-105 transition-all inline-block">Request a Free Initial SEO Review</a>
+            <p class="mt-4 text-sm text-on-surface-variant"><a href="mailto:info@difusionseo.com" class="underline underline-offset-4">info@difusionseo.com</a></p>
         </div>
     </section>
 </main>
