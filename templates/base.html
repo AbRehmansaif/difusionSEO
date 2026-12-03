@@ -17,6 +17,15 @@
     <meta name="description" content="DifusionSEO provides high performance SEO, AI automation, and web development to businesses worldwide. Best in class digital growth agency.">
     {% endblock %}
 
+    <meta property="og:site_name" content="DifusionSEO">
+    <meta property="og:url" content="{{ request.build_absolute_uri }}">
+    <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'images/difusionseo_logo.png' %}">
+    <meta property="og:image:alt" content="DifusionSEO">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{% block twitter_title %}DifusionSEO | Digital Growth & Software Solutions{% endblock %}">
+    <meta name="twitter:description" content="{% block twitter_description %}DifusionSEO provides high performance SEO, AI automation, and web development to businesses worldwide.{% endblock %}">
+    <meta name="twitter:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'images/difusionseo_logo.png' %}">
+
     {% block canonical %}
     <link rel="canonical" href="{{ request.build_absolute_uri }}">
     {% endblock %}
