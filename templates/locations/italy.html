@@ -1,33 +1,40 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}Agenzia SEO & Digital Marketing in Italy | DifusionSEO{% endblock %}
+{% block html_lang %}it{% endblock %}
+
+{% block title %}Agenzia SEO in Italia | Consulenza e servizi SEO | DifusionSEO{% endblock %}
 
 {% block meta %}
-<meta name="description" content="Dominate the Italian search market with elite SEO, AI automation, and web development. We help businesses in Rome, Milan, and Naples scale organic traffic.">
-<meta name="keywords" content="Best SEO agency Italy, Italian SEO consultant, digital marketing Milan, enterprise SEO Rome, web development Italy, agenzia SEO Italia">
-<meta property="og:title" content="Elite SEO Agency in Italy | DifusionSEO">
-<meta property="og:description" content="Technical organic growth strategies designed to dominate competitive niches in the Italian market.">
+<meta name="description" content="DifusionSEO è un'agenzia SEO per aziende in Italia. Consulenza SEO, audit, contenuti in italiano, SEO locale e link building. Richiedi una valutazione.">
+<meta name="keywords" content="agenzia seo, consulenza seo, agenzia seo marketing">
+<meta property="og:title" content="Agenzia SEO in Italia | Consulenza e servizi SEO | DifusionSEO">
+<meta property="og:description" content="DifusionSEO è un'agenzia SEO per aziende in Italia. Consulenza SEO, audit, contenuti in italiano, SEO locale e link building. Richiedi una valutazione.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+{% endblock %}
+
+{% block canonical %}
 <link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
 {% endblock %}
 
 {% block extra_head %}
-<!-- Italian Geo-Targeted Schema Markup -->
+<meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Agenzia SEO & Digital Marketing Italy",
-  "description": "Enterprise-grade technical SEO and AI Automation specifically tailored for Italian businesses in Rome and Milan.",
+  "name": "Agenzia SEO in Italia | Consulenza e servizi SEO",
+  "description": "DifusionSEO è un'agenzia SEO per aziende in Italia.",
+  "inLanguage": "it",
+  "about": {
+    "@type": "Country",
+    "name": "Italia"
+  },
   "provider": {
     "@type": "Organization",
     "name": "DifusionSEO",
     "url": "{{ request.scheme }}://{{ request.get_host }}"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "Italy"
   }
 }
 </script>
@@ -35,238 +42,173 @@
 
 {% block content %}
 <main class="pt-24 overflow-hidden">
-    <!-- Hero Section: Italy Focus -->
-    <section class="relative min-h-[75vh] py-20 px-6 md:px-8 max-w-7xl mx-auto flex items-center">
-        <div class="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] animate-pulse pointer-events-none"></div>
-        
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
-            <div data-aos="fade-right">
-                <div class="flex items-center gap-3 mb-8 bg-surface-container/50 w-fit px-4 py-2 rounded-full border border-outline-variant/10 shadow-lg">
-                    <img src="https://flagcdn.com/w40/it.png" alt="Italy Flag" class="w-6 rounded-sm shadow-sm">
-                    <span class="text-xs uppercase tracking-widest text-secondary font-black">Italian Market Dominance</span>
-                </div>
-                
-                <h1 class="text-5xl sm:text-7xl font-black tracking-tighter leading-[1.1] mb-6">
-                    Conquer the <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Italian SERPs</span>
-                </h1>
-                <p class="text-lg text-on-surface-variant leading-relaxed mb-10 max-w-lg">
-                    Whether you are an enterprise in <strong>Milan</strong> or a fast-growing tech startup in <strong>Rome</strong>, ranking on Google.it requires deep technical infrastructure. As a premium <em>agenzia SEO</em>, we deploy advanced semantic mapping, high-authority localized backlinks, and Python-driven automation to crush your Italian competitors.
-                </p>
-                
-                <a href="{% url 'contact' %}?location=Italy" class="bg-primary text-on-primary px-8 py-4 rounded-full font-black text-sm hover:scale-105 transition-all flex items-center gap-2 w-fit">
-                    Schedule Your Italian Growth Audit <span class="material-symbols-outlined">analytics</span>
-                </a>
-            </div>
-            
-            <div class="relative hidden lg:block" data-aos="fade-left">
-                <div class="glass-card rounded-[2rem] p-10 border border-primary/20 aspect-square flex flex-col justify-center relative shadow-2xl bg-black/40">
-                    <h3 class="text-2xl font-black mb-6 border-b border-outline-variant/20 pb-4">Organic Trajectory (Google.it)</h3>
-                    <div class="space-y-6">
-                        <div>
-                            <div class="flex justify-between text-xs mb-2 font-mono"><span class="text-error">Pre-DifusionSEO</span><span>Page 3</span></div>
-                            <div class="h-2 bg-surface-container rounded-full"><div class="h-full bg-error w-1/4 rounded-full"></div></div>
-                        </div>
-                        <div>
-                            <div class="flex justify-between text-xs mb-2 font-mono"><span class="text-primary">Post-Optimization (Milan Cohort)</span><span>#1 Ranking</span></div>
-                            <div class="h-2 bg-surface-container rounded-full"><div class="h-full bg-primary w-[95%] rounded-full shadow-[0_0_15px_rgba(162,231,255,0.5)]"></div></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="py-24 px-8 bg-surface-container-low">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="text-4xl font-black mb-16 text-center">Engineered for <span class="text-primary">Italy</span></h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Italy SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift">
-                    <span class="material-symbols-outlined text-4xl text-primary mb-6">query_stats</span>
-                    <h3 class="text-xl font-bold mb-4">Italian Technical SEO</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Deep crawling and indexing optimization tailored for the Italian Google algorithm. We fix Core Web Vitals and implement rigorous hreflang architectures.</p>
-                    <a href="{% url 'seo_strategy' %}" class="text-primary font-bold text-sm hover:underline">View SEO Services</a>
-                </div>
-                <!-- Local SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift">
-                    <span class="material-symbols-outlined text-4xl text-secondary mb-6">location_on</span>
-                    <h3 class="text-xl font-bold mb-4">Local SEO (Rome, Milan, Naples)</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Dominate the Google Map Pack across Italy's largest metropolitan areas with hyper-localized citations and GBP optimization.</p>
-                    <a href="{% url 'local_seo' %}" class="text-secondary font-bold text-sm hover:underline">View Local SEO</a>
-                </div>
-                <!-- Backlinks -->
-                <div class="glass-card p-8 rounded-3xl hover-lift">
-                    <span class="material-symbols-outlined text-4xl text-tertiary mb-6">link</span>
-                    <h3 class="text-xl font-bold mb-4">Italian Backlink Acquisition</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Authority matters. We secure high DR backlinks from reputable .it domains, Italian news outlets, and industry-specific regional blogs.</p>
-                    <a href="{% url 'backlink_service' %}" class="text-tertiary font-bold text-sm hover:underline">View Link Building</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Comprehensive Italy Services Grid -->
-    <section class="py-24 px-8 border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="text-4xl md:text-5xl font-black mb-16 text-center">Full-Stack Digital Dominance for <span class="text-[#009246]">Google.it</span></h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'seo_strategy' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#009246] mb-6">query_stats</span>
-                    <h3 class="text-2xl font-bold mb-4">Enterprise Technical SEO</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Dominate national search volume across Italy. We execute ruthless technical audits and semantic entity mapping specifically in native Italian to outrank local competitors.</p>
-                    <span class="text-[#009246] font-bold text-sm">View Italian SEO <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Local SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'local_seo' %}'">
-                    <span class="material-symbols-outlined text-4xl text-white mb-6">location_on</span>
-                    <h3 class="text-2xl font-bold mb-4">Local Map Pack (Italy)</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Capture hyper-local intent in competitive markets like Milan, Rome, and Turin with aggressive Google Business Profile (GBP) optimization and local Italian citations.</p>
-                    <span class="text-white font-bold text-sm">View Local SEO <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Backlinks -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'backlink_service' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#ce2b37] mb-6">link</span>
-                    <h3 class="text-2xl font-bold mb-4">Tier-1 .IT Link Building</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Authority is everything. We secure high-DR, DoFollow editorial backlinks exclusively from trusted Italian publications, news outlets, and `.it` portals.</p>
-                    <span class="text-[#ce2b37] font-bold text-sm">View .IT Link Building <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Web Dev -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'web_development' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#ff0055] mb-6">code</span>
-                    <h3 class="text-2xl font-bold mb-4">High-Performance Web Dev</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">We replace bloated WordPress with custom Next.js architectures, guaranteeing instantaneous load times across Italian networks to pass Core Web Vitals.</p>
-                    <span class="text-[#ff0055] font-bold text-sm">View Web Engineering <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- AI Automation -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'ai_automation' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#00E5FF] mb-6">smart_toy</span>
-                    <h3 class="text-2xl font-bold mb-4">AI Business Automation</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Scale your Italian operations instantly. We deploy custom LLM agents and Italian-speaking RAG chatbots to handle customer service and lead qualification.</p>
-                    <span class="text-[#00E5FF] font-bold text-sm">View AI Solutions <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Cyber Security -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'cyber_security' %}'">
-                    <span class="material-symbols-outlined text-4xl text-yellow-400 mb-6">security</span>
-                    <h3 class="text-2xl font-bold mb-4">Cyber Security & Audits</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Protect your Italian enterprise from ransomware. We provide GDPR-compliant penetration testing, DDoS protection, and secure infrastructure auditing.</p>
-                    <span class="text-yellow-400 font-bold text-sm">View Cyber Security <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Italian Cities Dominance Strategy -->
-    <section class="py-32 px-8">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">La Nostra Strategia</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">Dominating Italian <span class="text-primary">Metropolitan Hubs</span></h2>
-                <p class="text-lg text-on-surface-variant max-w-3xl mx-auto">To capture the Italian market, you cannot rely on generic national SEO. We deploy hyper-localized semantic targeting for Italy's most competitive economic centers.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-primary" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">Enterprise SEO in <span class="text-primary">Milan (Milano)</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Milan is the financial and fashion capital of Italy. The B2B search landscape here requires elite technical infrastructure and high-authority link building from premier Italian news outlets like <em>Il Sole 24 Ore</em> and local industry directories. We help Milan-based enterprises outrank international conglomerates.</p>
-                    <ul class="space-y-3">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> Financial & Tech Sector Link Building</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check</span> B2B SaaS Organic Scaling</li>
-                    </ul>
-                </div>
-                
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-secondary" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">Local Market Capture in <span class="text-secondary">Rome (Roma)</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">In the capital, local intent is everything. Our strategies in Rome focus heavily on the Google Map Pack, mobile optimization, and targeting massive tourism/service queries. We optimize your Google Business Profile (GBP) and generate powerful localized citations to put you at the top of Roman search queries.</p>
-                    <ul class="space-y-3">
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Google Map Pack Dominance</li>
-                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-sm">check</span> Hyper-local Service Schema</li>
-                    </ul>
-                </div>
-                
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-tertiary" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">eCommerce Growth in <span class="text-tertiary">Turin (Torino)</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Turin's industrial and automotive heritage has shifted rapidly into digital retail and manufacturing. We engineer massive eCommerce SEO architectures for Torino businesses, optimizing thousands of product pages, implementing faceted navigation, and deploying precise hreflang tags for cross-border European sales.</p>
-                </div>
-
-                <div class="glass-card p-10 rounded-3xl border-l-4 border-error" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">Authority Scaling in <span class="text-error">Naples (Napoli)</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">The Southern Italian market presents a massive opportunity for early digital adopters. We help businesses in Naples establish unbreakable digital authority before their competitors do, utilizing advanced semantic content clustering and programmatic SEO to capture regional search volume.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Italian FAQ -->
-    <section class="py-32 px-8 bg-surface-container-lowest border-t border-outline-variant/10">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">Domande Frequenti</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">Italian SEO & Digital <span class="text-primary">FAQ</span></h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- FAQ 1 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">public</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Do you acquire local backlinks from .it domains in Italy?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. To rank heavily on Google.it, you need trust signals from native IP addresses. As a premium <strong>SEO agency in Italy</strong>, we utilize digital PR to secure powerful editorial backlinks from top-tier <code>.it</code> domains, Italian news broadcasters, and regional B2B directories in Milan and Rome.</p>
-                </div>
-                <!-- FAQ 2 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">translate</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Can you handle multi-lingual SEO for the European market from Italy?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Absolutely. Many Italian eCommerce brands sell across the EU. We implement precise quad-lingual <code>hreflang</code> tags and translate technical SEO architectures so you rank simultaneously in Italy, Spain, France, and Germany without triggering Google's duplicate content penalties.</p>
-                </div>
-                <!-- FAQ 3 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">query_stats</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Why choose your SEO agency over a local firm in Rome or Milan?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">We are not a standard <em>agenzia SEO Milano</em> that relies on outdated tactics. We are an enterprise engineering firm. We combine deep code-level optimization (React/Next.js), AI automation, and massive <strong>enterprise SEO</strong> strategies that local Italian agencies simply do not have the technical capability to execute.</p>
-                </div>
-                <!-- FAQ 4 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">location_on</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">How do you optimize Google Business Profiles for Italian Local SEO?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">We target local search queries aggressively. Our <strong>Local SEO Italy</strong> methodology maps semantic service categories, geo-coordinates, and local Italian citations to dominate the Google Map Pack in highly saturated areas like Naples, Turin, and the historic center of Rome.</p>
-                </div>
-                <!-- FAQ 5 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">smart_toy</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Is AI Automation effective for Italian B2B lead generation?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. We deploy advanced <strong>AI Automation in Milan</strong> and other industrial hubs. By implementing Italian-speaking Large Language Models (LLMs) and RAG chatbots, we can instantly qualify leads and automate B2B customer service 24/7 across the Italian peninsula.</p>
-                </div>
-                <!-- FAQ 6 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">trending_up</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Do you guarantee rankings on Google.it?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">While no legitimate <strong>SEO consultant in Italy</strong> can guarantee a #1 spot due to Google's dynamic algorithm, our 20-year proven methodology guarantees significant traffic and conversion scaling. We engineer your site to mathematically satisfy Google.it's E-E-A-T and technical requirements.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Final CTA -->
-    <section class="py-32 px-8 bg-primary/5 text-center border-t border-primary/20">
-        <div class="max-w-3xl mx-auto" data-aos="zoom-in">
-            <h2 class="text-5xl font-black mb-8">Ready to Dominate <span class="text-primary">Italy?</span></h2>
-            <p class="text-xl text-on-surface-variant mb-10">Stop losing traffic to your Italian competitors. Let's architect your organic growth strategy.</p>
-            <a href="{% url 'contact' %}?location=Italy" class="bg-primary text-on-primary px-12 py-5 rounded-full font-black text-lg hover:scale-105 transition-all shadow-2xl inline-block">
-                Claim Your Market Share
+    <section class="relative py-20 px-6 md:px-8 max-w-7xl mx-auto">
+        <div class="max-w-4xl">
+            <h1 class="text-5xl sm:text-6xl font-black tracking-tight leading-tight mb-6">
+                Agenzia SEO in Italia per aziende che vogliono crescere online
+            </h1>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                DifusionSEO è un'agenzia SEO che aiuta le aziende a farsi trovare dai potenziali clienti nel mercato italiano. Offriamo consulenza SEO, ottimizzazione tecnica e contenuti in italiano per migliorare il posizionamento sui motori di ricerca e favorire contatti commerciali pertinenti.
+            </p>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-10">
+                Partiamo dal tuo sito, dalle ricerche del pubblico e dalla concorrenza. Individuiamo le pagine da migliorare, le priorità tecniche e le occasioni per raggiungere chi sta cercando i tuoi prodotti o servizi.
+            </p>
+            <a href="{% url 'contact' %}" class="bg-primary text-on-primary px-8 py-4 rounded-full font-black text-sm hover:scale-105 transition-all inline-block">
+                Richiedi una valutazione SEO
             </a>
+            <p class="mt-4 text-sm text-on-surface-variant">
+                Il modulo di contatto è in inglese; possiamo seguire il tuo progetto in italiano.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8 border-t border-outline-variant/10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-8">Consulenza SEO per aziende: dai dati alle priorità</h2>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                La consulenza parte da un audit SEO del sito per capire che cosa limita la visibilità e quali interventi possono essere più utili. Non ci limitiamo a suggerire parole chiave: colleghiamo le ricerche alle pagine che possono rispondere alle esigenze dei clienti.
+            </p>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <li class="glass-card p-5 rounded-2xl">Verifica dei problemi tecnici, delle pagine indicizzabili e dei contenuti esistenti.</li>
+                <li class="glass-card p-5 rounded-2xl">Ricerca delle parole chiave nel mercato italiano e analisi dell'intento di ricerca.</li>
+                <li class="glass-card p-5 rounded-2xl">Studio dei concorrenti e delle offerte presenti nei risultati di ricerca.</li>
+                <li class="glass-card p-5 rounded-2xl">Mappatura delle ricerche sulle pagine esistenti o da sviluppare, evitando sovrapposizioni.</li>
+                <li class="glass-card p-5 rounded-2xl md:col-span-2">Definizione delle priorità, degli interventi e delle metriche da monitorare.</li>
+            </ul>
+            <p class="text-lg text-on-surface-variant leading-relaxed">
+                La valutazione iniziale aiuta a stabilire che cosa ottimizzare, in quale ordine e come misurare i progressi.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-8">Agenzia SEO e marketing digitale: servizi di posizionamento SEO</h2>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-12">
+                Affianchiamo le aziende con <a href="{% url 'seo_strategy' %}" hreflang="en" class="text-primary underline underline-offset-4">servizi SEO</a> (pagina in inglese) che combinano competenze tecniche, contenuti e sviluppo dell'autorevolezza. L'offerta viene definita secondo le necessità del sito, senza imporre lo stesso pacchetto a ogni cliente.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">SEO tecnica</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-4">Verifichiamo la scansione e l'indicizzazione, la struttura degli URL, i tag canonical, i redirect, la sitemap XML e i collegamenti interni. Esaminiamo anche i dati strutturati, le prestazioni delle pagine, i Core Web Vitals e l'usabilità su dispositivi mobili.</p>
+                    <p class="text-on-surface-variant leading-relaxed">L'audit individua i problemi da correggere e li organizza per priorità, così da facilitare il lavoro di chi gestisce il sito.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">SEO on-page e contenuti in italiano</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-4">Ottimizziamo titoli, meta description, intestazioni, testi, immagini e link interni. Adattiamo il linguaggio alle ricerche del pubblico italiano e distinguiamo le pagine informative da quelle pensate per presentare un servizio o un prodotto.</p>
+                    <p class="text-on-surface-variant leading-relaxed">Organizziamo i contenuti per argomento, rispondiamo alle domande dei clienti e riduciamo le sovrapposizioni tra pagine. Le informazioni importanti devono essere comprensibili, verificabili e facili da consultare anche nei nuovi contesti di ricerca basati sull'intelligenza artificiale.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">SEO locale e Google Business Profile</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-4">La <a href="{% url 'local_seo' %}" hreflang="en" class="text-primary underline underline-offset-4">SEO locale</a> (pagina in inglese) aiuta le imprese a intercettare le ricerche nelle zone in cui operano realmente. Il lavoro può includere l'ottimizzazione di Google Business Profile, se l'attività è idonea, le pagine delle sedi o delle aree servite, la coerenza delle informazioni aziendali e lo studio dei concorrenti locali.</p>
+                    <p class="text-on-surface-variant leading-relaxed">Non utilizziamo sedi fittizie o profili non idonei per ottenere visibilità.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">Link building e autorevolezza</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-4">La <a href="{% url 'backlink_service' %}" hreflang="en" class="text-primary underline underline-offset-4">link building</a> (pagina in inglese) contribuisce a sviluppare la rilevanza del sito attraverso collegamenti da fonti pertinenti. Valutiamo opportunità editoriali, digital PR e citazioni coerenti con il settore, nel rispetto delle norme dei motori di ricerca. Le eventuali collaborazioni a pagamento devono essere segnalate correttamente.</p>
+                    <p class="text-on-surface-variant leading-relaxed">La qualità di un collegamento non dipende soltanto da una metrica o dal numero di backlink ottenuti.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">SEO internazionale</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-4">Per le aziende che operano in più mercati, analizziamo la domanda per lingua e Paese, l'organizzazione delle versioni linguistiche e la struttura degli URL. Verifichiamo canonical, indicizzazione e hreflang quando esistono versioni effettivamente equivalenti.</p>
+                    <p class="text-on-surface-variant leading-relaxed">Un contenuto destinato all'Italia deve rispondere alle ricerche del pubblico italiano: tradurre una pagina non basta.</p>
+                </article>
+                <article class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-4">SEO per e-commerce</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-4">Per i negozi online lavoriamo sulla struttura del catalogo, sulle pagine di categoria, sulle schede prodotto e sui collegamenti interni. Esaminiamo anche i contenuti duplicati, i filtri di navigazione e gli URL che possono ostacolare una scansione efficiente.</p>
+                    <p class="text-on-surface-variant leading-relaxed">Le priorità dipendono dalla piattaforma, dal catalogo e dal percorso di acquisto dei clienti.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-10">Come lavoriamo: il nostro processo SEO</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="glass-card p-8 rounded-3xl"><h3 class="text-2xl font-bold mb-4">01. Analisi del sito e del mercato</h3><p class="text-on-surface-variant leading-relaxed">Quando disponibili, utilizziamo Google Search Console e gli strumenti di analisi per individuare le ricerche che generano già visibilità, le pagine da preservare e i problemi che limitano le prestazioni.</p></article>
+                <article class="glass-card p-8 rounded-3xl"><h3 class="text-2xl font-bold mb-4">02. Ricerca delle parole chiave e pianificazione</h3><p class="text-on-surface-variant leading-relaxed">Abbiniamo le ricerche commerciali e informative alle pagine più adatte. Il piano indica quali contenuti aggiornare, quali sviluppare e dove evitare nuove pagine ridondanti.</p></article>
+                <article class="glass-card p-8 rounded-3xl"><h3 class="text-2xl font-bold mb-4">03. Ottimizzazione e implementazione</h3><p class="text-on-surface-variant leading-relaxed">Prepariamo le modifiche concordate, dai miglioramenti tecnici ai contenuti. Quando interviene un team di sviluppo, forniamo indicazioni operative per l'implementazione e i controlli da effettuare prima della pubblicazione.</p></article>
+                <article class="glass-card p-8 rounded-3xl"><h3 class="text-2xl font-bold mb-4">04. Monitoraggio e miglioramento continuo</h3><p class="text-on-surface-variant leading-relaxed">Seguiamo impressioni, clic, posizioni e pagine di destinazione. Se il tracciamento è configurato, valutiamo anche richieste di contatto e altre conversioni rilevanti. I report distinguono gli interventi realizzati dai risultati osservati, così da orientare le decisioni successive.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8 bg-surface-container-low">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-8">Perché scegliere DifusionSEO?</h2>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-8">DifusionSEO integra la SEO con competenze di sviluppo web e automazione quando le esigenze tecniche del sito lo richiedono. Il nostro approccio collega la ricerca, la pianificazione dei contenuti e le indicazioni per chi deve implementare le modifiche.</p>
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                <li class="glass-card p-5 rounded-2xl">Priorità motivate dai dati e dagli obiettivi commerciali.</li>
+                <li class="glass-card p-5 rounded-2xl">Contenuti in italiano pensati per il pubblico di riferimento.</li>
+                <li class="glass-card p-5 rounded-2xl">Indicazioni operative per migliorare il sito senza ricostruirlo inutilmente.</li>
+                <li class="glass-card p-5 rounded-2xl">Monitoraggio trasparente, senza promesse di posizionamenti garantiti.</li>
+            </ul>
+            <a href="{% url 'about' %}" hreflang="en" class="text-primary font-bold underline underline-offset-4">Scopri chi è DifusionSEO (pagina in inglese).</a>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black mb-8">SEO per aziende: a chi si rivolgono i nostri servizi?</h2>
+            <p class="text-lg text-on-surface-variant leading-relaxed mb-6">Supportiamo progetti orientati al mercato italiano, tra cui:</p>
+            <ul class="space-y-3 text-on-surface-variant mb-8">
+                <li>Aziende B2B e imprese di servizi professionali che cercano contatti pertinenti.</li>
+                <li>Attività locali che vogliono raggiungere clienti nelle zone realmente servite.</li>
+                <li>Negozi online che desiderano rendere più visibili categorie e prodotti.</li>
+                <li>Imprese internazionali che vogliono entrare nel mercato italiano.</li>
+                <li>Aziende con siti esistenti da ottimizzare o da riorganizzare.</li>
+            </ul>
+            <p class="text-lg text-on-surface-variant leading-relaxed">La strategia tiene conto del settore, del pubblico e delle risorse disponibili.</p>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8 bg-surface-container-low">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-black mb-10">Domande frequenti sui servizi SEO in Italia</h2>
+            <div class="space-y-4">
+                <details class="glass-card p-6 rounded-2xl" open>
+                    <summary><h3 class="inline text-xl font-bold">Cosa fa un'agenzia SEO?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Analizza un sito e pianifica interventi per migliorarne la visibilità organica. A seconda delle necessità, i servizi comprendono audit, ricerca delle parole chiave, ottimizzazione tecnica e dei contenuti, SEO locale, link building e monitoraggio.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">Come scegliere tra diverse agenzie SEO in Italia?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Valuta la qualità dell'analisi iniziale, la chiarezza del piano, le modalità di rendicontazione e gli esempi verificabili. Chiedi quali interventi sono inclusi e come saranno misurati i progressi. Diffida da chi promette posizioni garantite.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">Quanto costa un servizio SEO?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Il costo dipende dalle dimensioni del sito, dalla concorrenza, dal mercato e dagli interventi necessari. Dopo una valutazione iniziale, è possibile definire il perimetro del lavoro e una proposta adatta alle esigenze dell'azienda.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">Quanto tempo serve per ottenere risultati SEO?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Non esiste una tempistica uguale per tutti. Alcuni problemi tecnici possono essere corretti rapidamente; gli effetti sulla ricerca organica dipendono anche dalla concorrenza, dalla scansione delle pagine e dalla qualità dell'implementazione. La crescita richiede in genere un lavoro continuativo.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">È possibile migliorare il posizionamento sui motori di ricerca senza rifare il sito?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Sì. Spesso è possibile intervenire su singole pagine, contenuti o problemi tecnici mantenendo la struttura esistente. La scelta dipende dai risultati dell'audit e dalle condizioni del sito.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">Serve una sede fisica in ogni città per la SEO locale?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">No. Un'impresa idonea può servire più aree senza avere una sede in ognuna. Le sedi, le aree di servizio e il profilo Google devono però rappresentare l'attività reale e rispettare i requisiti di idoneità di Google.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">La strategia considera anche le risposte generate dall'intelligenza artificiale?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">Sì. La cura della struttura, delle risposte alle domande dei clienti e delle informazioni aziendali verificabili può rendere i contenuti più comprensibili anche ai sistemi di ricerca basati sull'intelligenza artificiale. Non è possibile garantire che una pagina venga citata o mostrata in una risposta generata.</p>
+                </details>
+                <details class="glass-card p-6 rounded-2xl">
+                    <summary><h3 class="inline text-xl font-bold">Garantite la prima posizione su Google?</h3></summary>
+                    <p class="mt-4 text-on-surface-variant leading-relaxed">No. Nessuna agenzia può controllare gli algoritmi di Google o garantire una posizione specifica. Misuriamo i progressi attraverso i dati disponibili e adattiamo gli interventi quando emergono nuove esigenze.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-8 bg-primary/5 border-t border-primary/20 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-black mb-8">Parliamo del tuo progetto SEO in Italia</h2>
+            <p class="text-xl text-on-surface-variant mb-10">Indicaci il sito web, il settore, il mercato che vuoi raggiungere e i tuoi obiettivi commerciali. Potremo valutare le esigenze iniziali e definire insieme le priorità per la tua strategia.</p>
+            <a href="{% url 'contact' %}" class="bg-primary text-on-primary px-12 py-5 rounded-full font-black text-lg hover:scale-105 transition-all inline-block">Richiedi una valutazione SEO</a>
+            <p class="mt-4 text-sm text-on-surface-variant">Il modulo di contatto è in inglese; possiamo seguire il tuo progetto in italiano.</p>
         </div>
     </section>
 </main>
