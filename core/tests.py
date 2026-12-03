@@ -93,3 +93,71 @@ class DutchHomepageTests(TestCase):
         response = self.client.get("/sitemap.xml")
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "<loc>https://www.difusionseo.com/nl/</loc>")
+
+
+class POSSoftwareDevelopmentPageTests(TestCase):
+    def test_pos_page_is_indexable_linked_and_in_sitemap(self):
+        response = self.client.get("/pos-software-development/")
+        self.assertEqual(response.status_code, 200)
+        page = response.content.decode()
+
+        self.assertIn("<title>Custom POS Software Development | DifusionSEO</title>", page)
+        self.assertIn(
+            '<meta name="description" content="Build a POS system around your sales, stock, and reporting workflows. Explore custom POS development, integrations, and deployment options with DifusionSEO.">',
+            page,
+        )
+        self.assertIn(
+            '<link rel="canonical" href="https://www.difusionseo.com/pos-software-development/">',
+            page,
+        )
+        self.assertIn("<h1", page)
+        self.assertNotIn("Internal fact-check appendix", page)
+        self.assertNotIn("{% url", page)
+        self.assertIn('href="/contact/"', page)
+        self.assertGreaterEqual(page.count('href="/pos-software-development/"'), 3)
+
+        contact_page = self.client.get("/contact/")
+        self.assertEqual(contact_page.status_code, 200)
+        self.assertContains(
+            contact_page,
+            'href="/pos-software-development/"',
+        )
+
+        sitemap = self.client.get("/sitemap.xml")
+        self.assertEqual(sitemap.status_code, 200)
+        self.assertContains(
+            sitemap,
+            "<loc>https://www.difusionseo.com/pos-software-development/</loc>",
+        )
+
+    def test_pos_page_faq_schema_matches_visible_faqs(self):
+        page = self.client.get("/pos-software-development/").content.decode()
+        schema_match = re.search(
+            r'<script type="application/ld\+json">(.*?)</script>',
+            page,
+            re.S,
+        )
+        self.assertIsNotNone(schema_match)
+        graph = json.loads(schema_match.group(1))["@graph"]
+        faq_schema = next(item for item in graph if item["@type"] == "FAQPage")
+        faq_section = page.split("Frequently asked questions", 1)[1].split(
+            "</section>", 1
+        )[0]
+        visible_faqs = [
+            tuple(
+                html.unescape(re.sub(r"<[^>]+>", "", value)).strip()
+                for value in question_and_answer
+            )
+            for question_and_answer in re.findall(
+                r"<summary[^>]*>(.*?)<span class=\"material-symbols-outlined.*?</span>\s*</summary>\s*<p[^>]*>(.*?)</p>",
+                faq_section,
+                re.S,
+            )
+        ]
+        structured_faqs = [
+            (item["name"], item["acceptedAnswer"]["text"])
+            for item in faq_schema["mainEntity"]
+        ]
+
+        self.assertEqual(len(visible_faqs), 8)
+        self.assertEqual(visible_faqs, structured_faqs)

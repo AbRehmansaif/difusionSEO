@@ -15,6 +15,9 @@ def about(request):
 def services(request):
     return render(request, 'services.html')
 
+def pos_software_development(request):
+    return render(request, 'services/pos_software_development.html')
+
 def seo_strategy(request):
     return render(request, 'services/seo_strategy.html')
 

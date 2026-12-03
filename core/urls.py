@@ -6,6 +6,7 @@ urlpatterns = [
     path('nl/', views.home_nl, name='home_nl'),
     path('about/', views.about, name='about'),
     path('services/', views.services, name='services'),
+    path('pos-software-development/', views.pos_software_development, name='pos_software_development'),
     path('services/advanced-seo-strategy/', views.seo_strategy, name='seo_strategy'),
     path('services/local-seo-services/', views.local_seo, name='local_seo'),
     path('services/full-stack-web-development/', views.web_development, name='web_development'),

@@ -68,11 +68,7 @@
             <a class="font-['Inter'] font-medium text-sm tracking-wide transition-colors duration-300 {% if request.resolver_match.url_name == 'contact' %}text-secondary border-b-2 border-secondary pb-1{% else %}text-on-surface-variant hover:text-secondary{% endif %}" href="{% url 'contact' %}">Contact</a>
             <a class="font-['Inter'] font-medium text-sm tracking-wide transition-colors duration-300 {% if 'blogs' in request.path %}text-secondary border-b-2 border-secondary pb-1{% else %}text-on-surface-variant hover:text-secondary{% endif %}" href="{% url 'blogs:blog_list' %}">Blog</a>
             <a class="font-['Inter'] font-medium text-sm tracking-wide transition-colors duration-300 {% if request.resolver_match.url_name == 'leadnexus' %}text-secondary border-b-2 border-secondary pb-1{% else %}text-on-surface-variant hover:text-secondary{% endif %}" href="{% url 'leadnexus' %}">LeadNexus</a>
-            {% if request.path == '/nl/' %}
-            <a href="{% url 'home' %}" lang="en" class="font-['Inter'] font-medium text-sm tracking-wide text-on-surface-variant hover:text-secondary transition-colors" aria-label="Switch to English">English</a>
-            {% elif request.path == '/' %}
-            <a href="{% url 'home_nl' %}" lang="nl-NL" class="font-['Inter'] font-medium text-sm tracking-wide text-on-surface-variant hover:text-secondary transition-colors" aria-label="Switch to Dutch">Nederlands</a>
-            {% endif %}
+            <a href="{% url 'pos_software_development' %}" aria-label="POS Software Development" class="font-['Inter'] font-medium text-sm tracking-wide transition-colors duration-300 {% if request.resolver_match.url_name == 'pos_software_development' %}text-secondary border-b-2 border-secondary pb-1{% else %}text-on-surface-variant hover:text-secondary{% endif %}">POS</a>
         </div>
         
         <!-- Actions & Mobile Toggle -->
@@ -188,17 +184,10 @@
             <span class="material-symbols-outlined text-[24px] opacity-70">rocket_launch</span>
             LeadNexus
         </a>
-        {% if request.path == '/nl/' %}
-        <a href="{% url 'home' %}" lang="en" class="text-2xl font-bold tracking-tight transition-all duration-300 flex items-center gap-4 w-full text-on-surface hover:text-secondary hover:translate-x-2" aria-label="Switch to English">
-            <span class="material-symbols-outlined text-[24px] opacity-70">language</span>
-            English
+        <a href="{% url 'pos_software_development' %}" aria-label="POS Software Development" class="text-2xl font-bold tracking-tight transition-all duration-300 flex items-center gap-4 w-full {% if request.resolver_match.url_name == 'pos_software_development' %}text-secondary translate-x-2{% else %}text-on-surface hover:text-secondary hover:translate-x-2{% endif %}">
+            <span class="material-symbols-outlined text-[24px] opacity-70">point_of_sale</span>
+            POS Software Development
         </a>
-        {% elif request.path == '/' %}
-        <a href="{% url 'home_nl' %}" lang="nl-NL" class="text-2xl font-bold tracking-tight transition-all duration-300 flex items-center gap-4 w-full text-on-surface hover:text-secondary hover:translate-x-2" aria-label="Switch to Dutch">
-            <span class="material-symbols-outlined text-[24px] opacity-70">language</span>
-            Nederlands
-        </a>
-        {% endif %}
         
         <div class="w-full h-[1px] bg-gradient-to-r from-primary/30 via-secondary/30 to-transparent my-4"></div>
         
