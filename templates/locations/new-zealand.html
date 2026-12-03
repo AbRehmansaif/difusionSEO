@@ -1,264 +1,243 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}SEO Services New Zealand | Auckland Digital Marketing | DifusionSEO{% endblock %}
+{% block html_lang %}en{% endblock %}
+
+{% block title %}SEO Services New Zealand | SEO Agency | DifusionSEO{% endblock %}
 
 {% block meta %}
-<meta name="description" content="Dominate the New Zealand search market with top-rated SEO, AI automation, and web development. We help businesses in Auckland and Wellington scale organic revenue.">
-<meta name="keywords" content="SEO services New Zealand, Auckland digital marketing, NZ SEO agency, enterprise SEO New Zealand">
-<meta property="og:title" content="Top SEO Agency in New Zealand | DifusionSEO">
-<meta property="og:description" content="Technical organic growth strategies designed to dominate competitive niches in the New Zealand market.">
+<meta name="description" content="SEO services in New Zealand for local, national and larger websites. Technical SEO, content, link building and SEO consultancy. Request a free initial review.">
+<meta name="keywords" content="seo services new zealand, seo company new zealand, seo agency new zealand, enterprise seo nz">
+<meta property="og:title" content="SEO Services New Zealand | SEO Agency | DifusionSEO">
+<meta property="og:description" content="SEO services in New Zealand for local, national and larger websites. Technical SEO, content, link building and SEO consultancy.">
 <meta property="og:type" content="website">
-<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+<meta property="og:locale" content="en_NZ">
+<meta name="twitter:card" content="summary">
+{% endblock %}
+
+{% block canonical %}
+<link rel="canonical" href="https://www.difusionseo.com/seo-services/new-zealand/">
 {% endblock %}
 
 {% block extra_head %}
-<!-- NZ Geo-Targeted Schema Markup -->
+<meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "SEO Services New Zealand",
-  "description": "Enterprise-grade technical SEO and AI Automation specifically tailored for businesses in Auckland and Wellington.",
-  "provider": {
-    "@type": "Organization",
-    "name": "DifusionSEO",
-    "url": "{{ request.scheme }}://{{ request.get_host }}"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "New Zealand"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.difusionseo.com/#organization",
+      "name": "DifusionSEO",
+      "url": "https://www.difusionseo.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.difusionseo.com/#website",
+      "url": "https://www.difusionseo.com/",
+      "name": "DifusionSEO",
+      "publisher": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.difusionseo.com/seo-services/new-zealand/#service",
+      "name": "SEO services for businesses in New Zealand",
+      "serviceType": "Search engine optimization",
+      "description": "Technical SEO, content, link building and SEO consultancy for local, national and complex websites in New Zealand.",
+      "areaServed": {"@type": "Country", "name": "New Zealand"},
+      "provider": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.difusionseo.com/seo-services/new-zealand/#webpage",
+      "url": "https://www.difusionseo.com/seo-services/new-zealand/",
+      "name": "SEO Services New Zealand | SEO Agency | DifusionSEO",
+      "description": "SEO services in New Zealand for local, national and larger websites.",
+      "isPartOf": {"@id": "https://www.difusionseo.com/#website"},
+      "mainEntity": {"@id": "https://www.difusionseo.com/seo-services/new-zealand/#service"},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.difusionseo.com/seo-services/new-zealand/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.difusionseo.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.difusionseo.com/services/"},
+        {"@type": "ListItem", "position": 3, "name": "New Zealand SEO Services", "item": "https://www.difusionseo.com/seo-services/new-zealand/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.difusionseo.com/seo-services/new-zealand/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "What do SEO services in New Zealand include?", "acceptedAnswer": {"@type": "Answer", "text": "A project may cover technical audits, keyword research, on-page SEO, useful content, local or national SEO, relevant link outreach, consultancy and performance reporting. The mix depends on your site and goals."}},
+        {"@type": "Question", "name": "How do I choose an SEO company in New Zealand?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the proposed work, search-intent research, implementation ownership, reporting and verifiable experience. Ask how the SEO company will protect existing useful pages before a rewrite."}},
+        {"@type": "Question", "name": "Should I hire an SEO agency or an SEO consultant?", "acceptedAnswer": {"@type": "Answer", "text": "An agency can coordinate several deliverables, while a consultant may focus on analysis and priorities. DifusionSEO can plan and support agreed SEO implementation remotely for businesses targeting NZ."}},
+        {"@type": "Question", "name": "Can you support Auckland, Wellington and Christchurch businesses?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we can research customers in those cities and work remotely on relevant pages. Local SEO recommendations depend on the areas your business genuinely serves; we do not claim a New Zealand office."}},
+        {"@type": "Question", "name": "Can you assess enterprise SEO for an NZ website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our initial assessment can cover large-site architecture, templates, crawling, internal links, indexation and duplicate content. Larger implementation programmes are scoped separately after review."}},
+        {"@type": "Question", "name": "How much does SEO cost, and when will I see results?", "acceptedAnswer": {"@type": "Answer", "text": "Cost depends on competition, website condition and agreed deliverables. We monitor changes over time; no responsible provider can guarantee rankings, leads or a fixed improvement date."}},
+        {"@type": "Question", "name": "What is included in the free initial SEO review?", "acceptedAnswer": {"@type": "Answer", "text": "It is a high-level review of visible search, content and technical priorities with suggested next steps. Detailed audits, competitor analysis and ongoing implementation are separately scoped."}}
+      ]
+    }
+  ]
 }
 </script>
 {% endblock %}
 
 {% block content %}
-<main class="pt-24 overflow-hidden">
-    <!-- Hero Section: NZ Focus -->
-    <section class="relative min-h-[70vh] py-20 px-6 md:px-8 max-w-7xl mx-auto flex items-center">
-        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/connected.png')] opacity-[0.03] pointer-events-none"></div>
-        
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
-            <div data-aos="fade-right">
-                <div class="flex items-center gap-3 mb-6">
-                    <img src="https://flagcdn.com/w40/nz.png" alt="NZ Flag" class="w-8 rounded-sm shadow-sm border border-outline-variant/20">
-                    <span class="text-xs uppercase tracking-widest text-primary font-black">NZ Digital Excellence</span>
-                </div>
-                
-                <h1 class="text-5xl md:text-7xl font-black tracking-tighter leading-[1.1] mb-6">
-                    Capture Search in <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-secondary">New Zealand</span>
-                </h1>
-                
-                <p class="text-lg text-on-surface-variant leading-relaxed mb-10 max-w-lg">
-                    Whether you are an established brand in <strong>Auckland</strong> or a growing eCommerce business in <strong>Wellington</strong>, our technical SEO and custom software engineering give you an unfair advantage over local competitors. We build high DR .co.nz backlinks and engineer flawless semantic structures.
-                </p>
-                
+<main class="overflow-hidden">
+    <section class="relative px-6 pb-20 pt-32 md:px-8 md:pb-28 md:pt-40">
+        <div class="pointer-events-none absolute right-0 top-12 h-96 w-96 rounded-full bg-primary/10 blur-[120px]"></div>
+        <div class="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-secondary/10 blur-[100px]"></div>
+        <div class="relative mx-auto max-w-7xl">
+            <nav aria-label="Breadcrumb" class="mb-8 text-sm text-on-surface-variant">
+                <ol class="flex flex-wrap items-center gap-2">
+                    <li><a href="{% url 'home' %}" class="hover:text-secondary">Home</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li><a href="{% url 'services' %}" class="hover:text-secondary">Services</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li aria-current="page" class="text-on-surface">New Zealand SEO Services</li>
+                </ol>
+            </nav>
+            <div class="max-w-4xl" data-aos="fade-up">
+                <p class="mb-5 text-sm font-bold uppercase tracking-[0.25em] text-secondary">Search engine optimisation for New Zealand</p>
+                <h1 class="mb-7 text-4xl font-black leading-tight tracking-tight text-on-surface sm:text-5xl lg:text-6xl">SEO Services for Businesses in New Zealand</h1>
+                <p class="mb-8 max-w-3xl text-lg leading-relaxed text-on-surface-variant md:text-xl">DifusionSEO provides SEO services in New Zealand for businesses that want clearer search priorities and useful website improvements. We review existing Google search data, competitors and customer intent before recommending technical SEO, content, local search and consultancy work.</p>
+                <ul class="mb-9 flex flex-wrap gap-3 text-sm font-semibold text-on-surface">
+                    <li class="rounded-full border border-primary/20 bg-primary/5 px-4 py-2">Technical &amp; on-page SEO</li>
+                    <li class="rounded-full border border-primary/20 bg-primary/5 px-4 py-2">Local, national &amp; complex sites</li>
+                    <li class="rounded-full border border-primary/20 bg-primary/5 px-4 py-2">Transparent priorities &amp; reporting</li>
+                </ul>
                 <div class="flex flex-wrap gap-4">
-                    <a href="{% url 'contact' %}?location=New Zealand" class="bg-primary text-on-primary px-8 py-4 rounded-full font-black text-sm hover:scale-105 transition-all shadow-[0_10px_30px_rgba(162,231,255,0.2)] flex items-center gap-2">
-                        Get NZ Strategy Plan <span class="material-symbols-outlined">map</span>
-                    </a>
-                </div>
-            </div>
-            
-            <div class="relative hidden lg:flex justify-end" data-aos="zoom-in">
-                <div class="glass-card rounded-full p-1 border-4 border-primary/20 aspect-square w-full max-w-[400px] flex items-center justify-center relative shadow-2xl">
-                    <div class="absolute inset-0 bg-primary/10 rounded-full blur-xl animate-pulse"></div>
-                    <div class="text-center relative z-10">
-                        <span class="material-symbols-outlined text-6xl text-primary mb-4 drop-shadow-[0_0_15px_rgba(162,231,255,0.5)]">rocket_launch</span>
-                        <h3 class="text-3xl font-black text-white">#1 on Google.co.nz</h3>
-                        <p class="text-sm text-primary uppercase tracking-widest mt-2">Guaranteed Methodology</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Core Services Section -->
-    <section class="py-24 px-8 border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="text-4xl font-black mb-16 text-center">Comprehensive Services for <span class="text-primary">Google.co.nz</span></h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'seo_strategy' %}'">
-                    <span class="material-symbols-outlined text-4xl text-primary mb-6">query_stats</span>
-                    <h3 class="text-xl font-bold mb-4">Technical SEO</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Deep crawling and indexing optimization tailored for the Kiwi algorithm. We fix severe Core Web Vitals latency drops and implement rigorous entity mapping.</p>
-                    <span class="text-primary font-bold text-sm">View SEO Services <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Local SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'local_seo' %}'">
-                    <span class="material-symbols-outlined text-4xl text-secondary mb-6">location_on</span>
-                    <h3 class="text-xl font-bold mb-4">Local Map Pack</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Dominate the Google Map Pack across Auckland, Wellington, and Christchurch with hyper-localized citations and local schema optimization.</p>
-                    <span class="text-secondary font-bold text-sm">View Local SEO <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Backlinks -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'backlink_service' %}'">
-                    <span class="material-symbols-outlined text-4xl text-white mb-6">link</span>
-                    <h3 class="text-xl font-bold mb-4">.CO.NZ Link Building</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Authority matters. We secure high DR backlinks exclusively from reputable .co.nz domains, Kiwi news outlets, and domestic B2B directories.</p>
-                    <span class="text-white font-bold text-sm">View Link Building <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Web Dev -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'web_development' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#ff0055] mb-6">code</span>
-                    <h3 class="text-xl font-bold mb-4">High-Performance Web Dev</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">We deploy custom React/Next.js architectures hosted on localized CDN edge nodes to completely eliminate Oceanic latency and pass Google Speed tests.</p>
-                    <span class="text-[#ff0055] font-bold text-sm">View Web Engineering <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- AI Automation -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'ai_automation' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#00E5FF] mb-6">smart_toy</span>
-                    <h3 class="text-xl font-bold mb-4">AI Business Automation</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Scale your NZ operations instantly. We deploy custom LLM agents and 24/7 automated workflows to handle customer service while you sleep.</p>
-                    <span class="text-[#00E5FF] font-bold text-sm">View AI Solutions <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Cyber Security -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'cyber_security' %}'">
-                    <span class="material-symbols-outlined text-4xl text-yellow-400 mb-6">security</span>
-                    <h3 class="text-xl font-bold mb-4">Cyber Security & Audits</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Protect your enterprise from ransomware. We provide military-grade penetration testing and secure infrastructure auditing for Kiwi businesses.</p>
-                    <span class="text-yellow-400 font-bold text-sm">View Cyber Security <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+                    <a href="{% url 'contact' %}" class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1 hover:shadow-[0_0_24px_rgba(204,190,255,0.3)]">Request a Free Initial SEO Review</a>
+                    <a href="#nz-seo-services" class="inline-flex items-center justify-center rounded-full border border-outline-variant/40 px-7 py-4 font-bold text-on-surface transition hover:border-secondary hover:text-secondary">Explore SEO Services</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- NZ Cities Dominance Strategy -->
-    <section class="py-32 px-8 bg-surface-container-low border-y border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">National Market Share</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">Targeting Major <span class="text-primary">Kiwi Markets</span></h2>
-                <p class="text-lg text-on-surface-variant max-w-3xl mx-auto">New Zealand's search market is highly concentrated but extremely lucrative. We deploy technical SEO architectures to capture traffic across the North and South Islands.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                <div class="glass-card p-10 rounded-[2rem] border-t-4 border-primary bg-surface/50" data-aos="fade-up" data-aos-delay="100">
-                    <h3 class="text-2xl font-black mb-4">Enterprise SEO in <span class="text-primary">Auckland</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Auckland is the economic engine of NZ. To outrank established corporate competitors, we deploy elite technical SEO, AI-driven semantic clustering, and acquire premium .co.nz editorial backlinks from top-tier publishers.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-[2rem] border-t-4 border-secondary bg-surface/50" data-aos="fade-up" data-aos-delay="200">
-                    <h3 class="text-2xl font-black mb-4">Tech & Govt in <span class="text-secondary">Wellington</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Wellington's dynamic tech and public sector require a highly authoritative approach. We build massive programmatic architectures and ensure strict E-E-A-T compliance for businesses serving the capital's specialized markets.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-[2rem] border-t-4 border-white bg-surface/50" data-aos="fade-up" data-aos-delay="300">
-                    <h3 class="text-2xl font-black mb-4">Local Map Pack in <span class="text-white">Christchurch</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">For businesses in the South Island, local search is everything. We aggressively optimize your Google Business Profile (GBP) and generate powerful regional citations to ensure you capture all high-intent commercial traffic in Christchurch.</p>
-                </div>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-16 md:px-8 md:py-24">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO Strategy for New Zealand Search Intent</h2>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">People in Auckland, Wellington and Christchurch may search differently for the same service. We compare search engine optimisation terms used in NZ with your current Google Search Console queries, competing pages and customer needs.</p>
+            <p class="text-lg leading-relaxed text-on-surface-variant">If you are comparing SEO companies or an SEO agency for the New Zealand market, look for a plan that connects real search intent to useful pages. We protect existing query relevance while deciding what to improve.</p>
+        </div>
+    </section>
+
+    <section id="nz-seo-services" class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Our SEO Services for New Zealand</h2>
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-primary" aria-hidden="true">troubleshoot</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Technical SEO Audits &amp; Site Health</h3>
+                    <p class="mb-5 leading-relaxed text-on-surface-variant">Identify crawling, indexing, canonical, redirect, internal-link and performance problems. Prioritise fixes for important pages, then check implementation rather than promising instant ranking changes.</p>
+                    <a href="{% url 'seo_strategy' %}" class="font-semibold text-primary underline underline-offset-4">Explore technical SEO</a>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-secondary" aria-hidden="true">manage_search</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Keyword Research &amp; On-Page SEO</h3>
+                    <p class="leading-relaxed text-on-surface-variant">Map New Zealand search demand to relevant pages. Improve titles, headings, internal links and on-page content while considering queries already generating impressions.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-tertiary" aria-hidden="true">location_on</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Local SEO &amp; Google Business Profiles</h3>
+                    <p class="mb-5 leading-relaxed text-on-surface-variant">For eligible businesses, improve local-search relevance, accurate details and useful service-area information. Research Auckland, Wellington or other cities only where your customers are genuinely served.</p>
+                    <a href="{% url 'local_seo' %}" class="font-semibold text-tertiary underline underline-offset-4">Explore local SEO</a>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-primary" aria-hidden="true">auto_awesome</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Helpful Content &amp; AI Search Clarity</h3>
+                    <p class="leading-relaxed text-on-surface-variant">Organise service information into clear answers, accurate descriptions and accessible page sections. Better structure helps visitors and search systems understand what your business offers.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-secondary" aria-hidden="true">link</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Relevant Link Building</h3>
+                    <p class="mb-5 leading-relaxed text-on-surface-variant">Review your backlink profile and identify appropriate editorial outreach opportunities. Prioritise source relevance and context over promises of specific .co.nz placements.</p>
+                    <a href="{% url 'backlink_service' %}" class="font-semibold text-secondary underline underline-offset-4">Explore link building</a>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-tertiary" aria-hidden="true">strategy</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">SEO Consultant Support &amp; Implementation Planning</h3>
+                    <p class="leading-relaxed text-on-surface-variant">Need an SEO consultant for a New Zealand campaign? We assess goals, search competitors and technical priorities, then agree deliverables and responsibilities with your team or developer.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- 20-Year Veteran SEO Methodology (New Zealand) -->
-    <section class="py-32 px-8 bg-black/40 border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <div class="mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">The Mathematical Blueprint</span>
-                <h2 class="text-4xl md:text-6xl font-black mb-8">Decoding the <span class="text-primary">Google.co.nz</span> Algorithm</h2>
-                <p class="text-xl text-on-surface-variant max-w-4xl leading-relaxed font-light">
-                    New Zealand presents a highly concentrated, isolated search market. With 20 years of technical SEO engineering, we know that Google.co.nz severely penalizes high latency and aggressively filters non-local entities. To capture market share in Auckland, Wellington, or Christchurch, you must mathematically prove your brand's physical presence and authority within New Zealand through an ironclad technical foundation.
-                </p>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-10 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Local, National &amp; Enterprise SEO in New Zealand</h2>
+            <div class="grid gap-6 md:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">Local SEO</h3><p class="leading-relaxed text-on-surface-variant">For businesses serving real areas, local SEO connects relevant searches with accurate business information, location pages and Google Business Profile work where eligible.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">National SEO</h3><p class="leading-relaxed text-on-surface-variant">For nationwide service providers, ecommerce websites and B2B businesses, national SEO focuses on broader search demand and pages built for customers across NZ.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">Enterprise SEO &amp; Complex Websites</h3><p class="leading-relaxed text-on-surface-variant">For larger NZ websites with many categories, templates or locations, review crawlability, indexation, site architecture, duplicate content and governance. Any enterprise implementation is separately scoped.</p></article>
             </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group" data-aos="fade-up">
-                    <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-primary border-l-4 border-primary pl-6">Core Web Vitals & Latency Elimination</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            Distance from major internet backbones severely affects New Zealand websites hosted overseas. Google uses Time to First Byte (TTFB) and Largest Contentful Paint (LCP) as massive ranking factors. We engineer your web architecture to deploy on localized CDN edge networks in Auckland or Sydney. We guarantee instantaneous load times, forcing Googlebot to prioritize your lightning-fast site over sluggish, US-hosted competitors.
-                        </p>
-                    </div>
-                </div>
+            <p class="mt-8 text-lg leading-relaxed text-on-surface-variant">A business may need more than one approach. We recommend separate landing pages only when they answer genuinely different customer needs.</p>
+        </div>
+    </section>
 
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="absolute inset-0 bg-gradient-to-br from-secondary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-secondary border-l-4 border-secondary pl-6">Entity Mapping & Local Schema</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            We don't optimize for simple keywords; we optimize for Entities. We utilize advanced JSON-LD structured data (LocalBusiness, Organization) to inject precise geo-coordinates and regional identifiers directly into your site's code. This explicitly maps your business to New Zealand within Google's Knowledge Graph, allowing you to dominate localized intent queries across both islands instantly.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group md:col-span-2" data-aos="fade-up" data-aos-delay="200">
-                    <div class="absolute inset-0 bg-gradient-to-r from-white/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-white border-l-4 border-white pl-6">.CO.NZ Authority Engineering (Digital PR)</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
-                            Domain Authority in New Zealand is entirely dependent on trust signals originating from within the country. A thousand backlinks from low-quality international domains will not move the needle for competitive Kiwi queries.
-                        </p>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            Our Digital PR division engineers customized outreach campaigns to acquire high-DR, DoFollow editorial links exclusively from Tier-1 New Zealand media (NZ Herald niches), premium `.co.nz` industry portals, and recognized local directories. This mathematical injection of pure national authority permanently anchors your website as the definitive leader in the NZ market.
-                        </p>
-                    </div>
-                </div>
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-8 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Practical SEO Experience and Accountable Delivery</h2>
+            <div class="glass-card rounded-3xl p-8 md:p-10">
+                <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">DifusionSEO has supported Google Business Profile and local SEO work for independent opticians in Manchester and Sheffield, UK. That experience informs location-based search planning; it is a UK example, not a claimed New Zealand result.</p>
+                <p class="mb-6 text-lg leading-relaxed text-on-surface-variant">Founder <a href="https://www.linkedin.com/in/usama-zafar-jms/" class="font-semibold text-primary underline underline-offset-4" rel="noopener noreferrer" target="_blank">Usama Zafar</a> oversees SEO strategy. We work remotely with the business owner or developer to agree priorities, implementation responsibilities and reporting for the New Zealand audience.</p>
+                <a href="{% url 'about' %}" class="font-bold text-secondary underline underline-offset-4">Meet DifusionSEO</a>
             </div>
         </div>
     </section>
 
-    <!-- NZ FAQ -->
-    <section class="py-32 px-8 bg-surface-container-lowest border-t border-outline-variant/10">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">Frequently Asked Questions</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">New Zealand SEO & Digital <span class="text-primary">FAQ</span></h2>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">How Our SEO Process Works</h2>
+            <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-primary">01</span><h3 class="mb-3 text-xl font-bold text-on-surface">Review</h3><p class="leading-relaxed text-on-surface-variant">Assess your current pages, Search Console queries, competitors and technical issues.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-secondary">02</span><h3 class="mb-3 text-xl font-bold text-on-surface">Prioritise</h3><p class="leading-relaxed text-on-surface-variant">Match relevant buyer intent to pages and agree the changes worth doing first.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-tertiary">03</span><h3 class="mb-3 text-xl font-bold text-on-surface">Implement</h3><p class="leading-relaxed text-on-surface-variant">Carry out agreed content, technical, local SEO or outreach tasks with clear ownership.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-primary">04</span><h3 class="mb-3 text-xl font-bold text-on-surface">Measure</h3><p class="leading-relaxed text-on-surface-variant">Record what changed, monitor search visibility and assess qualified enquiries.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-10 text-3xl font-black tracking-tight text-on-surface md:text-5xl">What We Measure</h2>
+            <div class="grid gap-5 md:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">Organic visibility</h3><p class="leading-relaxed text-on-surface-variant">Google Search Console queries, impressions, clicks and relevant landing pages.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">Website health</h3><p class="leading-relaxed text-on-surface-variant">Indexing status, technical fixes completed and outstanding issues.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">Business enquiries</h3><p class="leading-relaxed text-on-surface-variant">Leads and conversions where dependable form or analytics tracking exists.</p></article>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- FAQ 1 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">link</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Why do I need .co.nz backlinks?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Google.co.nz is highly sensitive to local trust signals. To dominate, your <strong>SEO services New Zealand</strong> strategy must include aggressive <strong>link building NZ</strong>. We exclusively secure high-DR, editorial <strong>.co.nz backlinks</strong> from trusted national publishers.</p>
-                </div>
-                <!-- FAQ 2 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">flight_takeoff</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Can you help us rank in Australia too?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. As a leading <strong>NZ SEO agency</strong>, we excel at <strong>cross-Tasman SEO</strong>. By utilizing strict <code>hreflang</code> architectures, we ensure your <strong>Auckland digital marketing</strong> efforts seamlessly capture massive market share across Google.com.au simultaneously.</p>
-                </div>
-                <!-- FAQ 3 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">account_balance</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Do you handle enterprise SEO for government and tech sectors?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Absolutely. We deploy massive <strong>Enterprise SEO New Zealand</strong> frameworks. If you need a specialized <strong>Wellington SEO consultant</strong>, we map deep semantic entities to capture high-value corporate and public sector traffic perfectly.</p>
-                </div>
-                <!-- FAQ 4 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">location_on</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Do you optimize for the Local Map Pack in the South Island?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. We execute aggressive <strong>Local SEO NZ</strong> strategies. From precise Google Business Profile tuning to local citations, we ensure your <strong>Christchurch digital marketing</strong> entirely dominates the highly intent-driven <strong>Google Map Pack</strong>.</p>
-                </div>
-                <!-- FAQ 5 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">speed</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">How does Oceanic latency affect NZ search rankings?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Latency destroys rankings. Our <strong>Technical SEO New Zealand</strong> experts deploy Next.js architectures on localized edge nodes, providing extreme <strong>Core Web Vitals optimization</strong> and sub-second load times that Google algorithms heavily reward.</p>
-                </div>
-                <!-- FAQ 6 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">smart_toy</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Can your AI agents manage customer support in New Zealand?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. We specialize in <strong>AI automation NZ</strong>. We deploy highly intelligent, custom-trained <strong>RAG chatbots Auckland</strong> and national businesses use to handle complex B2B lead qualification and 24/7 automated support.</p>
+            <p class="mt-8 text-lg leading-relaxed text-on-surface-variant">Reporting distinguishes completed SEO work from observed outcomes. Rankings, AI citations and leads are not guaranteed.</p>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-10 text-center text-3xl font-black tracking-tight text-on-surface md:text-5xl">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <details class="glass-card rounded-2xl p-6" open><summary class="cursor-pointer text-lg font-bold text-on-surface">What do SEO services in New Zealand include?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">A project may cover technical audits, keyword research, on-page SEO, useful content, local or national SEO, relevant link outreach, consultancy and performance reporting. The mix depends on your site and goals.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">How do I choose an SEO company in New Zealand?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Compare the proposed work, search-intent research, implementation ownership, reporting and verifiable experience. Ask how the SEO company will protect existing useful pages before a rewrite.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">Should I hire an SEO agency or an SEO consultant?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">An agency can coordinate several deliverables, while a consultant may focus on analysis and priorities. DifusionSEO can plan and support agreed SEO implementation remotely for businesses targeting NZ.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">Can you support Auckland, Wellington and Christchurch businesses?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Yes, we can research customers in those cities and work remotely on relevant pages. Local SEO recommendations depend on the areas your business genuinely serves; we do not claim a New Zealand office.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">Can you assess enterprise SEO for an NZ website?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Yes. Our initial assessment can cover large-site architecture, templates, crawling, internal links, indexation and duplicate content. Larger implementation programmes are scoped separately after review.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">How much does SEO cost, and when will I see results?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Cost depends on competition, website condition and agreed deliverables. We monitor changes over time; no responsible provider can guarantee rankings, leads or a fixed improvement date.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">What is included in the free initial SEO review?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">It is a high-level review of visible search, content and technical priorities with suggested next steps. Detailed audits, competitor analysis and ongoing implementation are separately scoped.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 pb-24 pt-20 md:px-8 md:pb-32">
+        <div class="mx-auto flex max-w-6xl flex-col gap-8 rounded-[2rem] border border-primary/20 bg-gradient-to-br from-primary/10 via-surface-container-low to-secondary/10 p-8 md:p-12 lg:flex-row lg:items-center lg:justify-between">
+            <div class="max-w-3xl">
+                <h2 class="mb-5 text-3xl font-black tracking-tight text-on-surface md:text-4xl">Discuss Your New Zealand SEO Goals</h2>
+                <p class="mb-5 leading-relaxed text-on-surface-variant">Share your website and the New Zealand customers you want to reach. We will explain the initial priorities and what a focused SEO plan would involve.</p>
+                <div class="flex flex-wrap gap-4 text-sm font-semibold text-on-surface-variant">
+                    <a href="mailto:info@difusionseo.com" class="hover:text-secondary">info@difusionseo.com</a>
+                    <a href="https://wa.me/31638879199" target="_blank" rel="noopener noreferrer" class="hover:text-secondary">Call / WhatsApp: +31 6 38879199</a>
                 </div>
             </div>
+            <a href="{% url 'contact' %}" class="inline-flex shrink-0 items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1">Request a Free Initial SEO Review</a>
         </div>
     </section>
 </main>
