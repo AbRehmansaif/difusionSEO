@@ -93,7 +93,9 @@
     {% for country in countries %}
     <url>
         <loc>https://www.difusionseo.com/seo-services/{{ country }}/</loc>
-        {% if country == 'usa' %}
+        {% if country == 'canada' %}
+        <lastmod>2026-11-26</lastmod>
+        {% elif country == 'usa' %}
         <lastmod>2026-11-26</lastmod>
         {% elif country == 'uk' %}
         <lastmod>2026-11-23</lastmod>
