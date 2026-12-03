@@ -111,6 +111,15 @@
 
 {% block content %}
 <main class="pt-24 overflow-hidden">
+    <nav aria-label="Brotkrumen" class="mx-auto max-w-7xl px-6 pt-6 text-sm text-on-surface-variant md:px-8">
+        <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="{% url 'home' %}" class="hover:text-secondary">Startseite</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="{% url 'services' %}" class="hover:text-secondary">Leistungen</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="text-on-surface">Deutschland SEO</li>
+        </ol>
+    </nav>
     <section class="relative py-20 px-6 md:px-8 max-w-7xl mx-auto">
         <div class="max-w-4xl">
             <h1 class="text-5xl sm:text-6xl font-black tracking-tight leading-tight mb-6">
@@ -163,6 +172,7 @@
             </p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">troubleshoot</span>
                     <h3 class="text-2xl font-bold mb-4">Technische Suchmaschinenoptimierung</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Technisches SEO schafft die Voraussetzungen dafür, dass Suchmaschinen Ihre Website effizient crawlen, verstehen und indexieren können.</p>
                     <p class="text-on-surface-variant font-bold mb-3">Wir untersuchen unter anderem:</p>
@@ -172,24 +182,28 @@
                     <p class="mt-4 text-on-surface-variant leading-relaxed">Sie erhalten konkrete Hinweise zur Behebung technischer Fehler und zur Kontrolle der Umsetzung.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">manage_search</span>
                     <h3 class="text-2xl font-bold mb-4">Onpage-Optimierung und SEO-Content</h3>
                     <p class="text-on-surface-variant leading-relaxed">Relevante Inhalte helfen potenziellen Kunden, Ihre Angebote zu verstehen und fundierte Entscheidungen zu treffen.</p>
                     <p class="mt-4 text-on-surface-variant leading-relaxed">Bei der Onpage-Optimierung berücksichtigen wir Seitentitel, Meta-Beschreibungen, Überschriften, interne Links und die thematische Ausrichtung einzelner Seiten.</p>
                     <p class="mt-4 text-on-surface-variant leading-relaxed">Wir planen SEO-Texte anhand deutscher Suchbegriffe und der Fragen Ihrer Zielgruppe. Bestehende Inhalte prüfen wir auf Lücken und konkurrierende Seiten.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">location_on</span>
                     <h3 class="text-2xl font-bold mb-4">Local SEO für regionale Unternehmen</h3>
                     <p class="text-on-surface-variant leading-relaxed"><a href="https://www.difusionseo.com/services/local-seo-services/" class="text-primary underline underline-offset-4" hreflang="en">Lokale Suchmaschinenoptimierung</a> (Englisch) unterstützt Unternehmen, die Kunden in bestimmten Städten, Regionen oder tatsächlichen Einzugsgebieten erreichen möchten.</p>
                     <p class="mt-4 text-on-surface-variant leading-relaxed">Unsere Leistungen können die Optimierung eines berechtigten Google-Unternehmensprofils, die Recherche lokaler Suchbegriffe, die Verbesserung von Standortseiten sowie die Überprüfung konsistenter Unternehmensinformationen umfassen.</p>
                     <p class="mt-4 text-on-surface-variant leading-relaxed">Dabei orientieren wir uns an realen Standorten und tatsächlichen Geschäftsaktivitäten. Wir verwenden keine fiktiven Adressen oder unzulässigen Unternehmensprofile.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">link</span>
                     <h3 class="text-2xl font-bold mb-4">Linkbuilding und relevanter Linkaufbau</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Bei der Offpage-Optimierung kommt es auf relevante, glaubwürdige externe Verweise an.</p>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Beim <a href="https://www.difusionseo.com/services/backlink-building-services/" class="text-primary underline underline-offset-4" hreflang="en">Linkbuilding</a> (Englisch) bewerten wir bestehende Backlinks und geeignete Möglichkeiten für redaktionelle Erwähnungen sowie relevante Verlinkungen.</p>
                     <p class="text-on-surface-variant leading-relaxed">Domain-Metriken allein sind kein Qualitätsnachweis. Wir berücksichtigen den thematischen Zusammenhang, den Nutzen für die Zielgruppe und die Richtlinien für Suchmaschinen.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">storefront</span>
                     <h3 class="text-2xl font-bold mb-4">SEO für Onlineshops</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Bei einem Onlineshop müssen Produkte und Kategorien für Kunden verständlich aufgebaut und über Suchmaschinen auffindbar sein.</p>
                     <p class="text-on-surface-variant font-bold mb-3">Unsere E-Commerce-SEO-Leistungen berücksichtigen:</p>
@@ -199,6 +213,7 @@
                     <p class="mt-4 text-on-surface-variant leading-relaxed">Die Optimierung wird an die Shop-Plattform, das Sortiment und die Struktur des jeweiligen Shops angepasst.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">language</span>
                     <h3 class="text-2xl font-bold mb-4">Internationale Suchmaschinenoptimierung</h3>
                     <p class="text-on-surface-variant leading-relaxed">Unternehmen, die mehrere Länder oder Sprachmärkte bedienen, benötigen eine klar organisierte internationale Website-Struktur.</p>
                     <p class="mt-4 text-on-surface-variant leading-relaxed">Internationales SEO umfasst die Recherche lokaler Suchbegriffe, die Zuordnung von Sprachversionen, die Anpassung relevanter Inhalte sowie die technische Prüfung von Canonical- und hreflang-Konfigurationen.</p>

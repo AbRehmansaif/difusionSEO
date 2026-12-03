@@ -42,6 +42,15 @@
 
 {% block content %}
 <main class="pt-24 overflow-hidden">
+    <nav aria-label="Breadcrumb" class="mx-auto max-w-7xl px-6 pt-6 text-sm text-on-surface-variant md:px-8">
+        <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="{% url 'home' %}" class="hover:text-secondary">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="{% url 'services' %}" class="hover:text-secondary">Servizi</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="text-on-surface">Italia</li>
+        </ol>
+    </nav>
     <section class="relative py-20 px-6 md:px-8 max-w-7xl mx-auto">
         <div class="max-w-4xl">
             <h1 class="text-5xl sm:text-6xl font-black tracking-tight leading-tight mb-6">
@@ -89,31 +98,37 @@
             </p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">troubleshoot</span>
                     <h3 class="text-2xl font-bold mb-4">SEO tecnica</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Verifichiamo la scansione e l'indicizzazione, la struttura degli URL, i tag canonical, i redirect, la sitemap XML e i collegamenti interni. Esaminiamo anche i dati strutturati, le prestazioni delle pagine, i Core Web Vitals e l'usabilità su dispositivi mobili.</p>
                     <p class="text-on-surface-variant leading-relaxed">L'audit individua i problemi da correggere e li organizza per priorità, così da facilitare il lavoro di chi gestisce il sito.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">manage_search</span>
                     <h3 class="text-2xl font-bold mb-4">SEO on-page e contenuti in italiano</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Ottimizziamo titoli, meta description, intestazioni, testi, immagini e link interni. Adattiamo il linguaggio alle ricerche del pubblico italiano e distinguiamo le pagine informative da quelle pensate per presentare un servizio o un prodotto.</p>
                     <p class="text-on-surface-variant leading-relaxed">Organizziamo i contenuti per argomento, rispondiamo alle domande dei clienti e riduciamo le sovrapposizioni tra pagine. Le informazioni importanti devono essere comprensibili, verificabili e facili da consultare anche nei nuovi contesti di ricerca basati sull'intelligenza artificiale.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">location_on</span>
                     <h3 class="text-2xl font-bold mb-4">SEO locale e Google Business Profile</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">La <a href="{% url 'local_seo' %}" hreflang="en" class="text-primary underline underline-offset-4">SEO locale</a> (pagina in inglese) aiuta le imprese a intercettare le ricerche nelle zone in cui operano realmente. Il lavoro può includere l'ottimizzazione di Google Business Profile, se l'attività è idonea, le pagine delle sedi o delle aree servite, la coerenza delle informazioni aziendali e lo studio dei concorrenti locali.</p>
                     <p class="text-on-surface-variant leading-relaxed">Non utilizziamo sedi fittizie o profili non idonei per ottenere visibilità.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">link</span>
                     <h3 class="text-2xl font-bold mb-4">Link building e autorevolezza</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">La <a href="{% url 'backlink_service' %}" hreflang="en" class="text-primary underline underline-offset-4">link building</a> (pagina in inglese) contribuisce a sviluppare la rilevanza del sito attraverso collegamenti da fonti pertinenti. Valutiamo opportunità editoriali, digital PR e citazioni coerenti con il settore, nel rispetto delle norme dei motori di ricerca. Le eventuali collaborazioni a pagamento devono essere segnalate correttamente.</p>
                     <p class="text-on-surface-variant leading-relaxed">La qualità di un collegamento non dipende soltanto da una metrica o dal numero di backlink ottenuti.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">language</span>
                     <h3 class="text-2xl font-bold mb-4">SEO internazionale</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Per le aziende che operano in più mercati, analizziamo la domanda per lingua e Paese, l'organizzazione delle versioni linguistiche e la struttura degli URL. Verifichiamo canonical, indicizzazione e hreflang quando esistono versioni effettivamente equivalenti.</p>
                     <p class="text-on-surface-variant leading-relaxed">Un contenuto destinato all'Italia deve rispondere alle ricerche del pubblico italiano: tradurre una pagina non basta.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">storefront</span>
                     <h3 class="text-2xl font-bold mb-4">SEO per e-commerce</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Per i negozi online lavoriamo sulla struttura del catalogo, sulle pagine di categoria, sulle schede prodotto e sui collegamenti interni. Esaminiamo anche i contenuti duplicati, i filtri di navigazione e gli URL che possono ostacolare una scansione efficiente.</p>
                     <p class="text-on-surface-variant leading-relaxed">Le priorità dipendono dalla piattaforma, dal catalogo e dal percorso di acquisto dei clienti.</p>

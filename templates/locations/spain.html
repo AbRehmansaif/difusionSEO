@@ -46,6 +46,15 @@
 
 {% block content %}
 <main class="pt-24 overflow-hidden">
+    <nav aria-label="Breadcrumb" class="mx-auto max-w-7xl px-6 pt-6 text-sm text-on-surface-variant md:px-8">
+        <ol class="flex flex-wrap items-center gap-2">
+            <li><a href="{% url 'home' %}" class="hover:text-secondary">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="{% url 'services' %}" class="hover:text-secondary">Services</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="text-on-surface">Spain SEO</li>
+        </ol>
+    </nav>
     <section class="relative py-20 px-6 md:px-8 max-w-7xl mx-auto">
         <div class="max-w-4xl">
             <p class="mb-5 text-sm font-black uppercase tracking-widest text-primary">SEO services and consultancy | Spain</p>
@@ -86,26 +95,32 @@
             <h2 class="text-4xl font-black mb-12">Our SEO Services for Spain-Focused Businesses</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">troubleshoot</span>
                     <h3 class="text-2xl font-bold mb-4">Technical SEO Audits</h3>
                     <p class="text-on-surface-variant leading-relaxed">Check crawlability, indexing, redirects, canonical signals, internal linking and mobile usability. For technical SEO services in Spain, we turn the findings into a prioritised implementation list and identify which templates or pages need attention.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">manage_search</span>
                     <h3 class="text-2xl font-bold mb-4">Keyword Research and On-Page SEO</h3>
                     <p class="text-on-surface-variant leading-relaxed">Compare GSC impressions with commercial searches and competitor pages. Map agency, company, consultant and service intent to the right URLs; then improve titles, headings, service information and contextual links.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">location_on</span>
                     <h3 class="text-2xl font-bold mb-4">Local SEO and Google Business Profile</h3>
                     <p class="text-on-surface-variant leading-relaxed">For eligible businesses with genuine premises or service areas, review location-page relevance, consistent business details and Google Business Profile opportunities. Priorities reflect the actual places your customers can be served.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">auto_awesome</span>
                     <h3 class="text-2xl font-bold mb-4">Content and AI Search Readiness</h3>
                     <p class="text-on-surface-variant leading-relaxed">Improve service-page explanations, answer common customer questions and organise supporting facts so people can make informed choices. Content structure, clear entities and reliable information also help search systems interpret your pages.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">language</span>
                     <h3 class="text-2xl font-bold mb-4">International and Multilingual SEO</h3>
                     <p class="text-on-surface-variant leading-relaxed">Separate English and Spanish search intent where relevant. Plan language-specific URLs, genuinely localised content, internal links and hreflang only for approved alternate pages; avoid overlapping targets without a clear audience.</p>
                 </article>
                 <article class="glass-card p-8 rounded-3xl">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">link</span>
                     <h3 class="text-2xl font-bold mb-4">Link Building and SEO Consultancy</h3>
                     <p class="text-on-surface-variant leading-relaxed mb-4">Assess relevant editorial mentions and link opportunities, then prioritise work that fits your market and budget. SEO consultancy can also guide an in-house marketer or developer through agreed technical and content changes.</p>
                     <a href="{% url 'backlink_service' %}" class="text-primary font-bold underline underline-offset-4">Explore Link Building</a>
