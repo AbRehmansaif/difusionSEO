@@ -16,5 +16,6 @@ urlpatterns = [
     path('leadnexus/', views.leadnexus, name='leadnexus'),
     path('privacy-policy/', views.privacy, name='privacy'),
     path('terms-of-service/', views.terms, name='terms'),
+    path('de/seo-agentur-deutschland/', views.german_seo_page, name='german_seo_page'),
     path('seo-services/<slug:country_slug>/', views.location_page, name='location_page'),
 ]

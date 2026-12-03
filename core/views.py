@@ -78,6 +78,9 @@ def location_page(request, country_slug):
     from django.http import Http404
     raise Http404("Location not found")
 
+def german_seo_page(request):
+    return render(request, 'locations/germany_de.html')
+
 def sitemap_view(request):
     from blogs.models import BlogPost
     posts = BlogPost.objects.filter(status='published')
