@@ -6,7 +6,7 @@
 
 {% block meta %}
 <meta name="description" content="SEO services for UK businesses: technical audits, SEO consultancy, content, local search and relevant link building. Request a free initial website audit.">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UK SEO Services &amp; Consultancy | DifusionSEO">
 <meta property="og:description" content="Practical SEO for UK businesses, combining technical improvements, content strategy, local search and transparent reporting.">
@@ -170,7 +170,7 @@
 {% endblock %}
 
 {% block content %}
-<div class="overflow-hidden">
+<main class="overflow-hidden">
     <section class="relative px-6 pb-20 pt-32 md:px-8 md:pb-28 md:pt-40">
         <div class="pointer-events-none absolute right-0 top-12 h-96 w-96 rounded-full bg-primary/10 blur-[120px]"></div>
         <div class="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-secondary/10 blur-[100px]"></div>
@@ -289,11 +289,7 @@
                     <p class="leading-relaxed text-on-surface-variant">Our UK local-search work includes independent optician locations in Manchester and Sheffield. We have reviewed Google Business Profile details, prepared relevant service updates, responded to customer reviews and monitored local visibility. These are examples of work performed, not verified promises of extra sales or fixed rankings.</p>
                 </article>
                 <article class="glass-card rounded-3xl p-8">
-                    <p class="leading-relaxed text-on-surface-variant">Our founder, Usama Zafar, works with Abdul Rehman, Co-founder &amp; CEO (software engineer), and Nouman Nasir, marketing manager. The team combines SEO planning with the development skills needed to implement technical improvements.</p>
-                    <div class="mt-5 flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
-                        <a href="https://www.linkedin.com/in/usama-zafar-jms/" class="text-primary underline underline-offset-4 hover:text-secondary">Usama on LinkedIn</a>
-                        <a href="https://www.linkedin.com/in/abdul-rehman-ssuetian/" class="text-primary underline underline-offset-4 hover:text-secondary">Abdul Rehman on LinkedIn</a>
-                    </div>
+                    <p class="leading-relaxed text-on-surface-variant">SEO strategy at DifusionSEO is led by founder <a href="https://www.linkedin.com/in/usama-zafar-jms/" class="font-semibold text-primary underline underline-offset-4 hover:text-secondary">Usama Zafar</a>, with technical support where projects require it.</p>
                 </article>
             </div>
         </div>
@@ -392,5 +388,5 @@
             <a href="{% url 'contact' %}" class="inline-flex shrink-0 items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1">Request Your Free SEO Audit</a>
         </div>
     </section>
-</div>
+</main>
 {% endblock %}
