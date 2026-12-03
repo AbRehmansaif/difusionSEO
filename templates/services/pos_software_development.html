@@ -150,6 +150,15 @@
                         Explore capabilities
                     </a>
                 </div>
+                {% if download_release %}
+                <a href="{{ download_release.installer.url }}" download class="mt-5 inline-flex items-center gap-3 rounded-2xl border border-secondary/30 bg-secondary/10 px-5 py-4 text-left transition hover:-translate-y-1 hover:border-secondary/60 hover:bg-secondary/15">
+                    <span class="material-symbols-outlined text-3xl text-secondary">download</span>
+                    <span>
+                        <span class="block font-black text-on-surface">Download Al Rehman ERP</span>
+                        <span class="mt-1 block text-xs text-on-surface-variant">Windows installer · Version {{ download_release.version }}</span>
+                    </span>
+                </a>
+                {% endif %}
             </div>
 
             <div class="relative" data-aos="fade-left" data-aos-delay="150">

@@ -1,4 +1,6 @@
 from django.db import models
+from django.db import transaction
+from django.core.validators import FileExtensionValidator
 
 
 class ContactSubmission(models.Model):
@@ -25,3 +27,33 @@ class ContactSubmission(models.Model):
 
     def __str__(self):
         return f"{self.name} — {self.get_service_display()} ({self.submitted_at.strftime('%d %b %Y')})"
+
+
+class POSSoftwareRelease(models.Model):
+    version = models.CharField(max_length=32, unique=True)
+    installer = models.FileField(
+        upload_to='pos_downloads/',
+        validators=[FileExtensionValidator(allowed_extensions=['exe'])],
+        help_text='Upload the Windows installer (.exe).',
+    )
+    is_active = models.BooleanField(
+        default=True,
+        help_text='The active release is shown on the POS page. Activating this release retires the previous one.',
+    )
+    uploaded_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ['-uploaded_at']
+        verbose_name = 'POS Software Release'
+        verbose_name_plural = 'POS Software Releases'
+
+    def __str__(self):
+        return f'POS Software v{self.version}'
+
+    def save(self, *args, **kwargs):
+        with transaction.atomic():
+            if self.is_active:
+                type(self).objects.filter(is_active=True).exclude(pk=self.pk).update(
+                    is_active=False
+                )
+            super().save(*args, **kwargs)

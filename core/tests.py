@@ -1,8 +1,13 @@
 import html
 import json
 import re
+import tempfile
 
-from django.test import TestCase
+from django.contrib.auth import get_user_model
+from django.core.files.uploadedfile import SimpleUploadedFile
+from django.test import TestCase, override_settings
+
+from .models import POSSoftwareRelease
 
 
 class DutchHomepageTests(TestCase):
@@ -161,3 +166,52 @@ class POSSoftwareDevelopmentPageTests(TestCase):
 
         self.assertEqual(len(visible_faqs), 8)
         self.assertEqual(visible_faqs, structured_faqs)
+
+    def test_active_release_is_shown_and_new_active_release_retires_old_one(self):
+        with tempfile.TemporaryDirectory() as media_root:
+            with override_settings(MEDIA_ROOT=media_root):
+                admin_user = get_user_model().objects.create_superuser(
+                    username='release-admin',
+                    email='release-admin@example.com',
+                    password='test-password',
+                )
+                self.client.force_login(admin_user)
+                admin_add_url = '/admin/core/possoftwarerelease/add/'
+                first_upload = self.client.post(
+                    admin_add_url,
+                    {
+                        'version': '1.0.0',
+                        'installer': SimpleUploadedFile(
+                            'setup-1.0.0.exe',
+                            b'installer',
+                        ),
+                        'is_active': 'on',
+                        '_save': 'Save',
+                    },
+                    follow=True,
+                )
+                self.assertEqual(first_upload.status_code, 200)
+                first_release = POSSoftwareRelease.objects.get(version='1.0.0')
+                page = self.client.get('/pos-software-development/')
+                self.assertContains(page, 'Version 1.0.0')
+                self.assertContains(page, first_release.installer.url)
+
+                second_upload = self.client.post(
+                    admin_add_url,
+                    {
+                        'version': '1.1.0',
+                        'installer': SimpleUploadedFile(
+                            'setup-1.1.0.exe',
+                            b'new installer',
+                        ),
+                        'is_active': 'on',
+                        '_save': 'Save',
+                    },
+                    follow=True,
+                )
+                self.assertEqual(second_upload.status_code, 200)
+                first_release.refresh_from_db()
+                self.assertFalse(first_release.is_active)
+                self.assertTrue(
+                    POSSoftwareRelease.objects.get(version='1.1.0').is_active
+                )

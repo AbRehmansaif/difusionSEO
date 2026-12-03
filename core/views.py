@@ -1,6 +1,6 @@
 from django.shortcuts import render, redirect
 from django.contrib import messages
-from .models import ContactSubmission
+from .models import ContactSubmission, POSSoftwareRelease
 
 
 def home(request):
@@ -16,7 +16,12 @@ def services(request):
     return render(request, 'services.html')
 
 def pos_software_development(request):
-    return render(request, 'services/pos_software_development.html')
+    download_release = POSSoftwareRelease.objects.filter(is_active=True).first()
+    return render(
+        request,
+        'services/pos_software_development.html',
+        {'download_release': download_release},
+    )
 
 def seo_strategy(request):
     return render(request, 'services/seo_strategy.html')

@@ -99,6 +99,7 @@ cat > /etc/nginx/sites-available/difusionseo << 'EOF'
 server {
     listen 80;
     server_name difusionseo.com www.difusionseo.com 38.242.254.102;
+    client_max_body_size 250M;
 
     access_log /var/log/nginx/difusionseo-access.log;
     error_log  /var/log/nginx/difusionseo-error.log;
@@ -107,6 +108,12 @@ server {
         alias /var/www/difusionseo/staticfiles/;
         expires 30d;
         add_header Cache-Control "public, no-transform";
+    }
+
+    location /media/pos_downloads/ {
+        alias /var/www/difusionseo/media/pos_downloads/;
+        add_header Content-Disposition "attachment";
+        add_header X-Content-Type-Options nosniff always;
     }
 
     location / {

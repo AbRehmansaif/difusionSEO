@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import ContactSubmission
+from .models import ContactSubmission, POSSoftwareRelease
 
 
 @admin.register(ContactSubmission)
@@ -26,3 +26,12 @@ class ContactSubmissionAdmin(admin.ModelAdmin):
         queryset.update(is_read=True)
 
     actions = ['mark_as_read']
+
+
+@admin.register(POSSoftwareRelease)
+class POSSoftwareReleaseAdmin(admin.ModelAdmin):
+    list_display = ('version', 'is_active', 'uploaded_at')
+    list_filter = ('is_active',)
+    search_fields = ('version',)
+    readonly_fields = ('uploaded_at',)
+    fields = ('version', 'installer', 'is_active', 'uploaded_at')
