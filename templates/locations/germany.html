@@ -3,15 +3,19 @@
 
 {% block html_lang %}en{% endblock %}
 
-{% block title %}SEO Agentur Deutschland | Digital Marketing in Germany | DifusionSEO{% endblock %}
+{% block title %}SEO Agency for Germany | German SEO Services | DifusionSEO{% endblock %}
 
 {% block meta %}
-<meta name="description" content="Enterprise B2B digital marketing and SEO Agentur services in Germany. Dominate Google.de with precision technical SEO in Berlin, Munich, and Frankfurt.">
-<meta name="keywords" content="SEO Agentur Deutschland, German SEO services, enterprise SEO Berlin, technical SEO Frankfurt, B2B digital marketing Germany">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="Premium SEO Agentur in Germany | DifusionSEO">
-<meta property="og:description" content="Technical organic growth strategies designed to dominate competitive niches in the German market.">
+<meta name="description" content="Reach German customers with DifusionSEO. Get localized content, technical audits, German keyword research and SEO services. Request a tailored proposal.">
+<meta name="keywords" content="SEO agency Germany, German SEO services, SEO consultant Germany, Germany SEO strategy">
+<meta property="og:title" content="SEO Agency for Germany | German SEO Services | DifusionSEO">
+<meta property="og:description" content="Reach German customers with localized content, technical audits, German keyword research and tailored SEO services.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+{% endblock %}
+
+{% block canonical %}
 <link rel="canonical" href="https://www.difusionseo.com/seo-services/germany/">
 {% endblock %}
 
@@ -21,276 +25,245 @@
 {% endblock %}
 
 {% block extra_head %}
-<!-- Germany Geo-Targeted Schema Markup -->
+<meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "SEO Agentur Deutschland",
-  "description": "Enterprise-grade technical SEO and AI Automation specifically tailored for German B2B and B2C businesses in Berlin and Munich.",
-  "provider": {
-    "@type": "Organization",
-    "name": "DifusionSEO",
-    "url": "{{ request.scheme }}://{{ request.get_host }}"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "Germany"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.difusionseo.com/#organization",
+      "name": "DifusionSEO",
+      "url": "https://www.difusionseo.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.difusionseo.com/#website",
+      "url": "https://www.difusionseo.com/",
+      "name": "DifusionSEO",
+      "publisher": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.difusionseo.com/seo-services/germany/#service",
+      "name": "SEO services for businesses targeting Germany",
+      "serviceType": "Search engine optimization",
+      "description": "German-language content, technical audits, market-specific keyword research and international SEO services.",
+      "areaServed": {"@type": "Country", "name": "Germany"},
+      "provider": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.difusionseo.com/seo-services/germany/#webpage",
+      "url": "https://www.difusionseo.com/seo-services/germany/",
+      "name": "SEO Agency for Germany | German SEO Services | DifusionSEO",
+      "description": "Reach German customers with localized content, technical audits, German keyword research and SEO services.",
+      "isPartOf": {"@id": "https://www.difusionseo.com/#website"},
+      "mainEntity": {"@id": "https://www.difusionseo.com/seo-services/germany/#service"},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.difusionseo.com/seo-services/germany/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.difusionseo.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.difusionseo.com/services/"},
+        {"@type": "ListItem", "position": 3, "name": "Germany SEO Services", "item": "https://www.difusionseo.com/seo-services/germany/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.difusionseo.com/seo-services/germany/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "How much do SEO services in Germany cost?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing depends on your website, competition, target audience and required deliverables. We prepare a tailored proposal after reviewing your needs, with the initial work and ongoing support clearly distinguished."}},
+        {"@type": "Question", "name": "Do I need an SEO company in Germany to reach German customers?", "acceptedAnswer": {"@type": "Answer", "text": "A local office is not essential for every project. Evaluate the provider's knowledge of German search behaviour, content delivery, technical capabilities and communication. DifusionSEO supports businesses targeting Germany remotely."}},
+        {"@type": "Question", "name": "Can I work with a German SEO consultant in English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We can discuss your requirements, explain recommendations and coordinate the project in English or German. German-language content can be included in the agreed scope."}},
+        {"@type": "Question", "name": "How long does it take to see results?", "acceptedAnswer": {"@type": "Answer", "text": "Timing varies with competition, existing visibility, implementation and search engine processing. We set a baseline and review progress over time; no specific ranking or result date is guaranteed."}},
+        {"@type": "Question", "name": "Can you improve my existing German website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We review existing pages and performance before recommending revisions, keeping valuable URLs where possible and identifying technical or content changes that support your objectives."}},
+        {"@type": "Question", "name": "Can you support both English and German website versions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We can plan keyword targeting and localization for both languages, with technical recommendations for separate language URLs and appropriate international search signals."}},
+        {"@type": "Question", "name": "How should I compare an SEO agency in Germany with a remote provider?", "acceptedAnswer": {"@type": "Answer", "text": "Look for relevant market research, a clear scope, realistic expectations and transparent reporting. Ask who implements the recommendations and how business outcomes will be measured before committing to a project."}}
+      ]
+    }
+  ]
 }
 </script>
 {% endblock %}
 
 {% block content %}
-<main class="pt-24 overflow-hidden">
-    <nav aria-label="Breadcrumb" class="mx-auto max-w-7xl px-6 pt-6 text-sm text-on-surface-variant md:px-8">
-        <ol class="flex flex-wrap items-center gap-2">
-            <li><a href="{% url 'home' %}" class="hover:text-secondary">Home</a></li>
-            <li aria-hidden="true">/</li>
-            <li><a href="{% url 'services' %}" class="hover:text-secondary">Services</a></li>
-            <li aria-hidden="true">/</li>
-            <li aria-current="page" class="text-on-surface">Germany SEO</li>
-        </ol>
-    </nav>
-    <!-- Hero Section: Germany Focus -->
-    <section class="relative min-h-[75vh] py-20 px-6 md:px-8 max-w-7xl mx-auto flex items-center justify-center text-center">
-        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-primary/10 via-surface to-surface pointer-events-none z-0"></div>
-        
-        <div class="relative z-10 max-w-4xl mx-auto" data-aos="zoom-in">
-            <div class="flex items-center justify-center gap-3 mb-8">
-                <img src="https://flagcdn.com/w40/de.png" alt="Germany Flag" class="w-8 rounded-md shadow-lg border border-white/10">
-                <span class="text-sm uppercase tracking-[0.4em] text-primary font-black">German Search Excellence</span>
-            </div>
-            
-            <h1 class="text-6xl sm:text-8xl font-black tracking-tighter leading-[1.1] mb-8">
-                Precision SEO for <br>
-                <span class="text-white">Deutschland.</span>
-            </h1>
-            <p class="text-xl text-on-surface-variant leading-relaxed mb-12 max-w-2xl mx-auto">
-                The German market demands precision. From <strong>Berlin's</strong> tech hubs to <strong>Frankfurt's</strong> financial sector, our <em>SEO Agentur</em> delivers ruthless technical optimization, programmatic backlinking, and B2B digital marketing strategies that guarantee dominance on Google.de.
-            </p>
-            
-            <div class="flex justify-center gap-6">
-                <a href="{% url 'contact' %}?location=Germany" class="bg-primary text-on-primary px-10 py-5 rounded-full font-black text-sm hover:scale-105 transition-all flex items-center gap-3 shadow-[0_10px_30px_rgba(162,231,255,0.2)]">
-                    Start Your German SEO Campaign <span class="material-symbols-outlined">insights</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Data Section -->
-    <section class="py-24 px-8 border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="100">
-                    <div class="text-5xl font-black text-primary mb-4">99.9%</div>
-                    <h4 class="text-sm font-bold uppercase tracking-widest text-on-surface-variant">Indexing Accuracy</h4>
-                    <p class="text-xs mt-4 opacity-70">Flawless crawling architecture tailored for rigorous German standards.</p>
-                </div>
-                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="200">
-                    <div class="text-5xl font-black text-secondary mb-4">DA 70+</div>
-                    <h4 class="text-sm font-bold uppercase tracking-widest text-on-surface-variant">German Backlinks</h4>
-                    <p class="text-xs mt-4 opacity-70">Editorial links from top-tier .de domains and publications.</p>
-                </div>
-                <div class="glass-card p-10 rounded-3xl" data-aos="fade-up" data-aos-delay="300">
-                    <div class="text-5xl font-black text-tertiary mb-4">#1</div>
-                    <h4 class="text-sm font-bold uppercase tracking-widest text-on-surface-variant">B2B Rankings</h4>
-                    <p class="text-xs mt-4 opacity-70">Dominate highly competitive commercial and enterprise niches.</p>
-                </div>
-            </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Core Services Section -->
-    <section class="py-24 px-8 border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="text-4xl font-black mb-16 text-center">Comprehensive Services for <span class="text-primary">Google.de</span></h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'seo_strategy' %}'">
-                    <span class="material-symbols-outlined text-4xl text-primary mb-6">query_stats</span>
-                    <h3 class="text-xl font-bold mb-4">Technical SEO</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Deep crawling and indexing optimization tailored for the strict German algorithm. We fix Core Web Vitals and implement rigorous architectures.</p>
-                    <span class="text-primary font-bold text-sm">View SEO Services <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Local SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'local_seo' %}'">
-                    <span class="material-symbols-outlined text-4xl text-secondary mb-6">location_on</span>
-                    <h3 class="text-xl font-bold mb-4">Local Map Pack</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Dominate the Google Map Pack across Berlin, Munich, and Hamburg with hyper-localized citations and GBP optimization.</p>
-                    <span class="text-secondary font-bold text-sm">View Local SEO <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Backlinks -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'backlink_service' %}'">
-                    <span class="material-symbols-outlined text-4xl text-white mb-6">link</span>
-                    <h3 class="text-xl font-bold mb-4">.DE Link Building</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Authority matters. We secure high DR backlinks exclusively from reputable .de domains, German news outlets, and DACH B2B directories.</p>
-                    <span class="text-white font-bold text-sm">View Link Building <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Web Dev -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'web_development' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#ff0055] mb-6">code</span>
-                    <h3 class="text-xl font-bold mb-4">High-Performance Web Dev</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">We replace bloated CMS platforms with custom Next.js architectures, guaranteeing lightning-fast load times compliant with strict European Core Web Vitals.</p>
-                    <span class="text-[#ff0055] font-bold text-sm">View Web Engineering <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- AI Automation -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'ai_automation' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#00E5FF] mb-6">smart_toy</span>
-                    <h3 class="text-xl font-bold mb-4">AI Business Automation</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Scale your operations instantly. We deploy custom German-speaking LLM agents and automated workflows to handle DACH customer service.</p>
-                    <span class="text-[#00E5FF] font-bold text-sm">View AI Solutions <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Cyber Security -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'cyber_security' %}'">
-                    <span class="material-symbols-outlined text-4xl text-yellow-400 mb-6">security</span>
-                    <h3 class="text-xl font-bold mb-4">Cyber Security (DSGVO)</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Protect your German enterprise data. We provide fully DSGVO/GDPR-compliant penetration testing and secure infrastructure auditing.</p>
-                    <span class="text-yellow-400 font-bold text-sm">View Cyber Security <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+<main class="overflow-hidden">
+    <section class="relative px-6 pb-20 pt-32 md:px-8 md:pb-28 md:pt-40">
+        <div class="pointer-events-none absolute right-0 top-12 h-96 w-96 rounded-full bg-primary/10 blur-[120px]"></div>
+        <div class="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-secondary/10 blur-[100px]"></div>
+        <div class="relative mx-auto max-w-7xl">
+            <nav aria-label="Breadcrumb" class="mb-8 text-sm text-on-surface-variant">
+                <ol class="flex flex-wrap items-center gap-2">
+                    <li><a href="{% url 'home' %}" class="hover:text-secondary">Home</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li><a href="{% url 'services' %}" class="hover:text-secondary">Services</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li aria-current="page" class="text-on-surface">Germany SEO Services</li>
+                </ol>
+            </nav>
+            <div class="max-w-4xl" data-aos="fade-up">
+                <p class="mb-5 text-sm font-bold uppercase tracking-[0.25em] text-secondary">German Market Search Strategy</p>
+                <h1 class="mb-7 text-4xl font-black leading-tight tracking-tight text-on-surface sm:text-5xl lg:text-6xl">SEO Agency for Businesses Targeting Germany</h1>
+                <p class="mb-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant md:text-xl">Reach customers in Germany with a search strategy built around how they discover, compare and buy your products or services. DifusionSEO combines technical optimization, German-language content and market-specific keyword research to help turn relevant organic visibility into qualified enquiries and sales.</p>
+                <p class="mb-9 max-w-3xl text-lg leading-relaxed text-on-surface-variant md:text-xl">If you are comparing German SEO agency services for an international team, DifusionSEO offers remote project communication in English or German. Whether you are launching in Germany or improving an established website, we tailor the work to your commercial goals.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://www.difusionseo.com/contact/" class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1 hover:shadow-[0_0_24px_rgba(204,190,255,0.3)]">Request an SEO proposal</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- German Cities Dominance Strategy -->
-    <section class="py-32 px-8 bg-surface-container-low border-y border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">Regionale Dominanz</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">Targeting Key <span class="text-primary">German Markets</span></h2>
-                <p class="text-lg text-on-surface-variant max-w-3xl mx-auto">Germany's decentralized economy requires a highly strategic approach. We build SEO architectures specifically targeting the unique industrial landscapes of Germany's major economic hubs.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div class="glass-card p-10 rounded-[2rem] border-l-4 border-primary bg-surface/50" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">Startups & Tech SEO in <span class="text-primary">Berlin</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Berlin is the Silicon Valley of Europe. To outrank well-funded tech startups, we deploy aggressive programmatic SEO and rapid content scaling. We build semantic topic clusters around SaaS features, B2B software solutions, and emerging tech to capture high-intent German queries.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-[2rem] border-l-4 border-secondary bg-surface/50" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">Corporate Authority in <span class="text-secondary">Munich (München)</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Munich is home to enterprise giants and automotive leaders. Our SEO strategy here focuses on technical perfection, B2B lead generation, and acquiring highly authoritative backlinks from premium German industry directories and Tier-1 publications.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-[2rem] border-l-4 border-white bg-surface/50" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">Financial SEO in <span class="text-white">Frankfurt</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">In the financial capital of Germany, trust signals are everything. We deploy specialized Your Money or Your Life (YMYL) SEO strategies for Frankfurt's fintech and banking sectors, ensuring strict E-E-A-T compliance and flawless site architecture.</p>
-                </div>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-16 md:px-8 md:py-24">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO consulting for the German market</h2>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">Entering a new market takes more than translating an existing website. We examine your current visibility, the vocabulary your customers use and the competitors they encounter before recommending changes.</p>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">Our consulting can include:</p>
+            <ul class="mb-6 grid gap-3 text-on-surface-variant md:grid-cols-2">
+                <li class="glass-card rounded-2xl px-5 py-4">A technical and content audit of your existing website.</li>
+                <li class="glass-card rounded-2xl px-5 py-4">German keyword research and search intent analysis by product, service and audience.</li>
+                <li class="glass-card rounded-2xl px-5 py-4">Competitor research to identify relevant gaps and realistic opportunities.</li>
+                <li class="glass-card rounded-2xl px-5 py-4">Keyword mapping to existing or proposed landing pages, avoiding unnecessary duplication.</li>
+                <li class="glass-card rounded-2xl px-5 py-4 md:col-span-2">A prioritized implementation plan with responsibilities and measurable objectives.</li>
+            </ul>
+            <p class="text-lg leading-relaxed text-on-surface-variant">You receive recommendations that explain what to improve first, why it matters and how progress will be assessed.</p>
+        </div>
+    </section>
 
-                <div class="glass-card p-10 rounded-[2rem] border-l-4 border-[#00A5FF] bg-surface/50" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">eCommerce & Logistics in <span class="text-[#00A5FF]">Hamburg</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Hamburg's massive trade network demands robust eCommerce infrastructures. We optimize complex Magento, Shopify, and custom Next.js storefronts, resolving canonicalization issues and maximizing crawl budgets to dominate Google.de shopping queries.</p>
-                </div>
+    <section id="german-seo-services" class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-5 text-3xl font-black tracking-tight text-on-surface md:text-5xl">German SEO services tailored to your business</h2>
+            <p class="mb-12 max-w-4xl text-lg leading-relaxed text-on-surface-variant">Our <a href="https://www.difusionseo.com/services/advanced-seo-strategy/" class="font-semibold text-primary underline underline-offset-4">SEO services</a> combine the following workstreams according to your requirements, website condition and budget.</p>
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-primary" aria-hidden="true">troubleshoot</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Technical SEO and website audits</h3>
+                    <p class="leading-relaxed text-on-surface-variant">We review crawlability, indexability, canonical signals, redirects, site architecture and page experience. We identify technical barriers affecting important commercial pages and provide implementation guidance. Where a redesign or migration is planned, we assess URL changes and redirect requirements to help protect existing visibility.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-secondary" aria-hidden="true">manage_search</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">On-page optimization and German SEO content</h3>
+                    <p class="leading-relaxed text-on-surface-variant">We align titles, headings, internal links and page copy with the search intent of German buyers. Content development can include German-language service pages, product and category descriptions, and answers to common purchasing questions. Existing content is refined where appropriate rather than replaced without a clear reason.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-tertiary" aria-hidden="true">location_on</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Local SEO in Germany</h3>
+                    <p class="leading-relaxed text-on-surface-variant">For businesses with eligible locations or service areas, our <a href="https://www.difusionseo.com/services/local-seo-services/" class="font-semibold text-tertiary underline underline-offset-4">local SEO services</a> connect location-specific landing pages, consistent business information and Google Business Profile optimization. We focus on the areas you genuinely serve, without creating fictitious offices or misleading map listings.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-primary" aria-hidden="true">link</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Link building for the German market</h3>
+                    <p class="leading-relaxed text-on-surface-variant">Our <a href="https://www.difusionseo.com/services/backlink-building-services/" class="font-semibold text-primary underline underline-offset-4">link building services</a> focus on relevant websites, editorial opportunities and outreach aligned with your audience. We assess prospective sources for relevance and quality rather than promising a particular authority score, publication or ranking. The approach and scope are agreed before a campaign begins.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-secondary" aria-hidden="true">shopping_bag</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">E-commerce SEO</h3>
+                    <p class="leading-relaxed text-on-surface-variant">We help online stores organize category and product pages around commercial search demand. Work can include product metadata, internal navigation, duplicate URL management and recommendations for product structured data. Priorities reflect your catalogue, platform limitations and the opportunities most relevant to sales in Germany.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-5 text-4xl text-tertiary" aria-hidden="true">language</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">International SEO for Germany</h3>
+                    <p class="leading-relaxed text-on-surface-variant">For multilingual websites, we review language-specific URLs, localization, canonical tags and hreflang where appropriate. We help distinguish German search intent from English-language demand so each version serves its intended audience. Recommendations take account of your existing site structure and expansion plans.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- 20-Year Veteran SEO Methodology (Germany) -->
-    <section class="py-32 px-8 bg-surface-container-low border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <div class="mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">Technisches SEO (Technical Blueprint)</span>
-                <h2 class="text-4xl md:text-6xl font-black mb-8">Engineering Dominance on <span class="text-primary">Google.de</span></h2>
-                <p class="text-xl text-on-surface-variant max-w-4xl leading-relaxed font-light">
-                    The German search landscape is arguably the most rigorous in Europe. With 20 years of elite SEO engineering experience, we know that Google.de does not reward shortcuts. The algorithm here demands absolute technical perfection, strict E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) compliance, and flawless data localization. We deploy mathematical SEO architectures designed specifically for the German market.
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group" data-aos="fade-up">
-                    <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-primary border-l-4 border-primary pl-6">GDPR-Compliant Technical Architecture</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            Germany enforces the strictest data privacy laws in the world (DSGVO). Many websites lose rankings because their cookie banners block Googlebot from rendering the page correctly, destroying their Core Web Vitals. Our engineering team builds perfectly compliant, server-side tracking infrastructures. We guarantee a perfect Google Lighthouse score—instant LCP, zero CLS—while ensuring Googlebot can crawl your entire site flawlessly without violating privacy protocols.
-                        </p>
-                    </div>
-                </div>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO, AEO and GEO for evolving search experiences</h2>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">We integrate answer engine optimization (AEO) and generative engine optimization (GEO) into the agreed search strategy. Work can include clearer service definitions, direct answers to buyer questions, consistent business information and technically accessible content supported by verifiable evidence.</p>
+            <p class="text-lg leading-relaxed text-on-surface-variant">We review available search performance data and, where measurable, relevant AI-search visibility signals. Inclusion in AI-generated answers or specific rankings cannot be guaranteed.</p>
+        </div>
+    </section>
 
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="absolute inset-0 bg-gradient-to-br from-secondary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-secondary border-l-4 border-secondary pl-6">Semantic German Content Engineering</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            Translating English content into German is an SEO death sentence. Google's Natural Language Processing (MUM algorithm) evaluates the grammatical complexity and semantic intent of High German (Hochdeutsch). We utilize advanced entity-mapping to build native German topic clusters. We target hyper-specific B2B "Compound Nouns" and long-tail queries that your competitors completely miss, capturing high-intent commercial traffic at the absolute top of the funnel.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group md:col-span-2" data-aos="fade-up" data-aos-delay="200">
-                    <div class="absolute inset-0 bg-gradient-to-r from-white/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-white border-l-4 border-white pl-6">DACH-Region Link Velocity & Authority</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
-                            Domain Authority in Germany is entirely dependent on trust signals from the DACH region (Germany, Austria, Switzerland). A thousand backlinks from US domains will not move the needle for competitive German keywords.
-                        </p>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            Our PR and outreach teams bypass low-quality directories. We secure high-DR, editorial DoFollow backlinks exclusively from Tier-1 German publications, authoritative `.de` industry portals, and recognized `.ch`/`.at` domains. This mathematical acquisition of regional authority signals to the Google algorithm that your business is a legitimate, highly trusted German entity, permanently locking you into the top 3 ranking positions.
-                        </p>
-                    </div>
-                </div>
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Who we help reach customers in Germany</h2>
+            <div class="grid gap-5 md:grid-cols-2">
+                <article class="glass-card rounded-3xl p-8">
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">International companies entering Germany</h3>
+                    <p class="leading-relaxed text-on-surface-variant">Build a localized search presence while keeping project communication accessible to your international team. We help identify the services, categories and customer questions that deserve priority in the German market.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">B2B companies and mid-sized businesses</h3>
+                    <p class="leading-relaxed text-on-surface-variant">Our B2B SEO approach addresses longer buying cycles, specific industry terminology and the needs of decision-makers. We prioritize pages that explain capabilities, applications and how to request a proposal.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Small businesses and service providers</h3>
+                    <p class="leading-relaxed text-on-surface-variant">We help businesses focus limited resources on their strongest services and actual coverage areas, with practical improvements suited to their website and available budget.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">E-commerce and multilingual brands</h3>
+                    <p class="leading-relaxed text-on-surface-variant">We support businesses adapting product catalogues, category pages and language versions for German customers while maintaining a coherent international website structure.</p>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- German FAQ -->
-    <section class="py-32 px-8 bg-surface-container-lowest border-t border-outline-variant/10">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs uppercase tracking-[0.4em] text-primary font-black block mb-4">Häufig Gestellte Fragen</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">German SEO & Digital <span class="text-primary">FAQ</span></h2>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Our SEO process</h2>
+            <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-primary">01</span><h3 class="mb-3 text-xl font-bold text-on-surface">1. Discovery and audit</h3><p class="leading-relaxed text-on-surface-variant">We review your goals, target customers, existing website and available analytics to establish a performance baseline.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-secondary">02</span><h3 class="mb-3 text-xl font-bold text-on-surface">2. Research and planning</h3><p class="leading-relaxed text-on-surface-variant">We map relevant searches to pages, assess competitors and agree on a prioritized roadmap, deliverables and success measures.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-tertiary">03</span><h3 class="mb-3 text-xl font-bold text-on-surface">3. Implementation</h3><p class="leading-relaxed text-on-surface-variant">We carry out agreed work or coordinate recommendations with your developers and content team. Responsibilities and approvals are defined before changes are released.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-primary">04</span><h3 class="mb-3 text-xl font-bold text-on-surface">4. Monitoring and refinement</h3><p class="leading-relaxed text-on-surface-variant">We review available Google Search Console data, organic traffic and agreed conversion measures. Reporting identifies changes, remaining issues and the next priorities rather than focusing only on rankings.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Why choose DifusionSEO?</h2>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">We combine search strategy with web development expertise, helping translate recommendations into practical website changes. Our approach connects technical requirements, content decisions and business objectives within an agreed scope of work.</p>
+            <p class="text-lg leading-relaxed text-on-surface-variant">You can work with us in English or German and receive clear priorities, defined responsibilities and reporting. Learn more about <a href="https://www.difusionseo.com/about/" class="font-semibold text-primary underline underline-offset-4">our approach to digital services</a>.</p>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-10 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Frequently asked questions</h2>
+            <div class="space-y-4">
+                <details class="glass-card rounded-2xl px-6 py-2" open>
+                    <summary class="cursor-pointer list-none py-4"><h3 class="inline text-xl font-bold text-on-surface">How much do SEO services in Germany cost?</h3></summary>
+                    <p class="pb-5 leading-relaxed text-on-surface-variant">Pricing depends on your website, competition, target audience and required deliverables. We prepare a tailored proposal after reviewing your needs, with the initial work and ongoing support clearly distinguished.</p>
+                </details>
+                <details class="glass-card rounded-2xl px-6 py-2">
+                    <summary class="cursor-pointer list-none py-4"><h3 class="inline text-xl font-bold text-on-surface">Do I need an SEO company in Germany to reach German customers?</h3></summary>
+                    <p class="pb-5 leading-relaxed text-on-surface-variant">A local office is not essential for every project. Evaluate the provider's knowledge of German search behaviour, content delivery, technical capabilities and communication. DifusionSEO supports businesses targeting Germany remotely.</p>
+                </details>
+                <details class="glass-card rounded-2xl px-6 py-2">
+                    <summary class="cursor-pointer list-none py-4"><h3 class="inline text-xl font-bold text-on-surface">Can I work with a German SEO consultant in English?</h3></summary>
+                    <p class="pb-5 leading-relaxed text-on-surface-variant">Yes. We can discuss your requirements, explain recommendations and coordinate the project in English or German. German-language content can be included in the agreed scope.</p>
+                </details>
+                <details class="glass-card rounded-2xl px-6 py-2">
+                    <summary class="cursor-pointer list-none py-4"><h3 class="inline text-xl font-bold text-on-surface">How long does it take to see results?</h3></summary>
+                    <p class="pb-5 leading-relaxed text-on-surface-variant">Timing varies with competition, existing visibility, implementation and search engine processing. We set a baseline and review progress over time; no specific ranking or result date is guaranteed.</p>
+                </details>
+                <details class="glass-card rounded-2xl px-6 py-2">
+                    <summary class="cursor-pointer list-none py-4"><h3 class="inline text-xl font-bold text-on-surface">Can you improve my existing German website?</h3></summary>
+                    <p class="pb-5 leading-relaxed text-on-surface-variant">Yes. We review existing pages and performance before recommending revisions, keeping valuable URLs where possible and identifying technical or content changes that support your objectives.</p>
+                </details>
+                <details class="glass-card rounded-2xl px-6 py-2">
+                    <summary class="cursor-pointer list-none py-4"><h3 class="inline text-xl font-bold text-on-surface">Can you support both English and German website versions?</h3></summary>
+                    <p class="pb-5 leading-relaxed text-on-surface-variant">Yes. We can plan keyword targeting and localization for both languages, with technical recommendations for separate language URLs and appropriate international search signals.</p>
+                </details>
+                <details class="glass-card rounded-2xl px-6 py-2">
+                    <summary class="cursor-pointer list-none py-4"><h3 class="inline text-xl font-bold text-on-surface">How should I compare an SEO agency in Germany with a remote provider?</h3></summary>
+                    <p class="pb-5 leading-relaxed text-on-surface-variant">Look for relevant market research, a clear scope, realistic expectations and transparent reporting. Ask who implements the recommendations and how business outcomes will be measured before committing to a project.</p>
+                </details>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- FAQ 1 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">link</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Do you build backlinks from .de and .ch domains?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. The Google.de algorithm heavily prioritizes DACH-regional trust. As a top <strong>SEO agency Germany</strong>, we conduct strict PR outreach for <strong>German link building</strong>, acquiring high-DR <strong>.de backlinks</strong> and premium .ch placements from reputable European publications.</p>
-                </div>
-                <!-- FAQ 2 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">policy</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Can you handle technical SEO for strict GDPR compliance?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Absolutely. <strong>Technical SEO Germany</strong> requires immaculate code architecture. We deploy cookieless tracking solutions and ensure complete <strong>GDPR compliance</strong> and strict <strong>DSGVO</strong> adherence without sacrificing core analytics or conversion tracking.</p>
-                </div>
-                <!-- FAQ 3 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">domain</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">How do you rank B2B SaaS and industrial companies in Germany?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">The German B2B market is highly technical. We execute advanced <strong>B2B SEO Germany</strong> strategies, mapping massive semantic clusters to outrank competitors. Whether you need an <strong>enterprise SEO Munich</strong> strategy or a <strong>Berlin SEO consultant</strong>, we scale organic MQLs.</p>
-                </div>
-                <!-- FAQ 4 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">translate</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Do you offer native German semantic content optimization?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Direct translation is an SEO death sentence. We provide native <strong>German digital marketing</strong>, optimizing for complex Compound Nouns and exact-match NLP entities. This is critical for everything from national eCommerce to <strong>local SEO Hamburg</strong> campaigns.</p>
-                </div>
-                <!-- FAQ 5 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">code</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Is custom Next.js web development necessary for the German market?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">German users expect instantaneous performance. As a premium <strong>Web development agency Germany</strong>, we replace slow WordPress sites with headless Next.js architectures, securing perfect Core Web Vitals to dominate <strong>eCommerce SEO Germany</strong>.</p>
-                </div>
-                <!-- FAQ 6 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-primary/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-primary">smart_toy</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-primary transition-colors relative z-10">Can your AI Automation operate in fluent High German (Hochdeutsch)?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. We specialize in <strong>AI automation Germany</strong>, deploying LLM agents and RAG chatbots natively trained in Hochdeutsch. We engineer sophisticated <strong>enterprise AI solutions</strong> to automate strict B2B customer support protocols 24/7.</p>
-                </div>
-            </div>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl text-center">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Let's plan your SEO strategy for Germany</h2>
+            <p class="mx-auto mb-9 max-w-3xl text-lg leading-relaxed text-on-surface-variant">Tell us about your website, target customers and current challenges. We will review your requirements and discuss the most suitable next steps.</p>
+            <a href="https://www.difusionseo.com/contact/" class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1 hover:shadow-[0_0_24px_rgba(204,190,255,0.3)]">Request a tailored proposal</a>
         </div>
     </section>
 </main>
