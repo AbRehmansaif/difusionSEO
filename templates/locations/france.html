@@ -1,255 +1,238 @@
 {% extends 'base.html' %}
 {% load static %}
 
-{% block title %}Agence SEO France | Digital Marketing Paris | DifusionSEO{% endblock %}
+{% block html_lang %}en{% endblock %}
+
+{% block title %}SEO Agency for France | French SEO Services | DifusionSEO{% endblock %}
 
 {% block meta %}
-<meta name="description" content="L'agence SEO de premier plan. We provide technical SEO, AI automation, and premium French link building for businesses in Paris and Lyon.">
-<meta name="keywords" content="Agence SEO France, SEO consultant Paris, French digital marketing, eCommerce SEO France, enterprise web development FR">
-<meta property="og:title" content="Agence SEO & Digital Marketing en France | DifusionSEO">
-<meta property="og:description" content="Technical organic growth strategies designed to dominate competitive niches in the French market.">
+<meta name="description" content="Reach French customers with tailored SEO services, French keyword research, technical audits and local SEO. Request a proposal in English or French.">
+<meta name="keywords" content="seo agency france, seo services france, french seo agency, seo consultant france">
+<meta property="og:title" content="SEO Agency for France | French SEO Services | DifusionSEO">
+<meta property="og:description" content="Reach French customers with tailored SEO services, French keyword research, technical audits and local SEO.">
 <meta property="og:type" content="website">
-<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary">
+{% endblock %}
+
+{% block canonical %}
+<link rel="canonical" href="https://www.difusionseo.com/seo-services/france/">
 {% endblock %}
 
 {% block extra_head %}
-<!-- France Geo-Targeted Schema Markup -->
+<meta name="robots" content="index,follow,max-image-preview:large">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Agence SEO France",
-  "description": "Enterprise-grade technical SEO specifically tailored for French businesses in Paris, Lyon, and Marseille.",
-  "provider": {
-    "@type": "Organization",
-    "name": "DifusionSEO",
-    "url": "{{ request.scheme }}://{{ request.get_host }}"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "France"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.difusionseo.com/#organization",
+      "name": "DifusionSEO",
+      "url": "https://www.difusionseo.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.difusionseo.com/#website",
+      "url": "https://www.difusionseo.com/",
+      "name": "DifusionSEO",
+      "publisher": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.difusionseo.com/seo-services/france/#service",
+      "name": "SEO services for businesses targeting France",
+      "serviceType": "Search engine optimization",
+      "description": "Keyword research, technical optimisation, French-language content and local SEO for businesses targeting France.",
+      "areaServed": {"@type": "Country", "name": "France"},
+      "provider": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.difusionseo.com/seo-services/france/#webpage",
+      "url": "https://www.difusionseo.com/seo-services/france/",
+      "name": "SEO Agency for France | French SEO Services | DifusionSEO",
+      "description": "Reach French customers with tailored SEO services, French keyword research, technical audits and local SEO.",
+      "isPartOf": {"@id": "https://www.difusionseo.com/#website"},
+      "mainEntity": {"@id": "https://www.difusionseo.com/seo-services/france/#service"},
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.difusionseo.com/seo-services/france/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.difusionseo.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.difusionseo.com/services/"},
+        {"@type": "ListItem", "position": 3, "name": "France SEO Services", "item": "https://www.difusionseo.com/seo-services/france/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.difusionseo.com/seo-services/france/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "How do I choose an SEO agency for France?", "acceptedAnswer": {"@type": "Answer", "text": "When choosing a French SEO company, look for local search knowledge, clear deliverables and a review of your existing website. Check references, reporting and language support rather than relying on ranking promises."}},
+        {"@type": "Question", "name": "Can you act as our French SEO consultant?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We offer consulting for businesses targeting France, including keyword research, page recommendations and implementation support within the agreed scope."}},
+        {"@type": "Question", "name": "Can you deliver French SEO content while communicating in English?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Project communication can take place in English or French, and content can be prepared in French for your target audience."}},
+        {"@type": "Question", "name": "How much do SEO services in France cost?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing depends on website size, competition, target markets and the work required. We define a tailored proposal after reviewing your needs rather than quoting a standard package for every website."}},
+        {"@type": "Question", "name": "How long does SEO take?", "acceptedAnswer": {"@type": "Answer", "text": "Timelines depend on competition, the condition of your website and implementation. Meaningful progress can take several months. We do not guarantee rankings or a specific date for results."}},
+        {"@type": "Question", "name": "Can you optimise an existing French website?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We assess current pages, search data and URL structure before recommending changes. Existing visibility is considered when planning updates or additional language versions."}},
+        {"@type": "Question", "name": "Do I need an SEO agency in Paris to reach French customers?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. If your business serves Paris, the strategy should reflect your real location or service area and local search demand. We can coordinate the work remotely without creating artificial business locations."}}
+      ]
+    }
+  ]
 }
 </script>
 {% endblock %}
 
 {% block content %}
-<main class="pt-24 overflow-hidden">
-    <!-- Hero Section: France Focus -->
-    <section class="relative min-h-[75vh] py-20 px-6 md:px-8 max-w-7xl mx-auto flex items-center justify-center text-center">
-        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/10 via-surface to-surface pointer-events-none z-0"></div>
-        
-        <div class="relative z-10 max-w-4xl mx-auto" data-aos="zoom-in">
-            <div class="flex items-center justify-center gap-3 mb-8">
-                <img src="https://flagcdn.com/w40/fr.png" alt="France Flag" class="w-8 rounded-md shadow-lg border border-white/10">
-                <span class="text-sm uppercase tracking-[0.4em] text-blue-400 font-black">French Market Dominance</span>
-            </div>
-            
-            <h1 class="text-6xl sm:text-8xl font-black tracking-tighter leading-[1.1] mb-8">
-                Expertise SEO pour la <br>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-red-400">France.</span>
-            </h1>
-            <p class="text-xl text-on-surface-variant leading-relaxed mb-12 max-w-2xl mx-auto">
-                Ranking high on Google.fr requires deep linguistic alignment and perfect technical infrastructure. Whether you operate out of <strong>Paris</strong>, <strong>Lyon</strong>, or <strong>Marseille</strong>, our <em>Agence SEO</em> strategies leverage programmatic content and high-authority French backlinks to secure the #1 spot.
-            </p>
-            
-            <div class="flex justify-center gap-6">
-                <a href="{% url 'contact' %}?location=France" class="bg-surface-container border border-blue-400/50 hover:bg-blue-400/10 text-white px-10 py-5 rounded-full font-black text-sm transition-all shadow-[0_10px_30px_rgba(96,165,250,0.1)]">
-                    Audit SEO Gratuit (Contact Us)
-                </a>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Core Services Section -->
-    <section class="py-24 px-8 border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <h2 class="text-4xl font-black mb-16 text-center">Comprehensive Services for <span class="text-blue-400">Google.fr</span></h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'seo_strategy' %}'">
-                    <span class="material-symbols-outlined text-4xl text-blue-400 mb-6">query_stats</span>
-                    <h3 class="text-xl font-bold mb-4">Technical SEO</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Deep crawling and indexing optimization tailored for the French algorithm. We map complex native semantic entities and resolve JavaScript rendering issues.</p>
-                    <span class="text-blue-400 font-bold text-sm">View SEO Services <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Local SEO -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'local_seo' %}'">
-                    <span class="material-symbols-outlined text-4xl text-white mb-6">location_on</span>
-                    <h3 class="text-xl font-bold mb-4">Local Map Pack</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Dominate the Google Map Pack across Paris, Lyon, and Marseille with hyper-localized citations and French GBP optimization.</p>
-                    <span class="text-white font-bold text-sm">View Local SEO <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Backlinks -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'backlink_service' %}'">
-                    <span class="material-symbols-outlined text-4xl text-red-400 mb-6">link</span>
-                    <h3 class="text-xl font-bold mb-4">.FR Link Building</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Authority matters. We secure high DR backlinks exclusively from reputable .fr domains, Tier-1 French news outlets (Le Monde), and B2B directories.</p>
-                    <span class="text-red-400 font-bold text-sm">View Link Building <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Web Dev -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'web_development' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#ff0055] mb-6">code</span>
-                    <h3 class="text-xl font-bold mb-4">High-Performance Web Dev</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">We deploy custom React/Next.js architectures hosted on European CDN nodes, guaranteeing instantaneous load times compliant with GDPR protocols.</p>
-                    <span class="text-[#ff0055] font-bold text-sm">View Web Engineering <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- AI Automation -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'ai_automation' %}'">
-                    <span class="material-symbols-outlined text-4xl text-[#00E5FF] mb-6">smart_toy</span>
-                    <h3 class="text-xl font-bold mb-4">AI Business Automation</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Scale your French operations instantly. We deploy custom LLM agents and native French-speaking RAG chatbots to handle customer service 24/7.</p>
-                    <span class="text-[#00E5FF] font-bold text-sm">View AI Solutions <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
-                </div>
-                <!-- Cyber Security -->
-                <div class="glass-card p-8 rounded-3xl hover-lift cursor-pointer" onclick="window.location.href='{% url 'cyber_security' %}'">
-                    <span class="material-symbols-outlined text-4xl text-yellow-400 mb-6">security</span>
-                    <h3 class="text-xl font-bold mb-4">Cyber Security & Audits</h3>
-                    <p class="text-on-surface-variant text-sm mb-6">Protect your European enterprise from ransomware. We provide CNIL-compliant penetration testing and secure infrastructure auditing.</p>
-                    <span class="text-yellow-400 font-bold text-sm">View Cyber Security <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+<main class="overflow-hidden">
+    <section class="relative px-6 pb-20 pt-32 md:px-8 md:pb-28 md:pt-40">
+        <div class="pointer-events-none absolute right-0 top-12 h-96 w-96 rounded-full bg-primary/10 blur-[120px]"></div>
+        <div class="pointer-events-none absolute bottom-0 left-0 h-80 w-80 rounded-full bg-secondary/10 blur-[100px]"></div>
+        <div class="relative mx-auto max-w-7xl">
+            <nav aria-label="Breadcrumb" class="mb-8 text-sm text-on-surface-variant">
+                <ol class="flex flex-wrap items-center gap-2">
+                    <li><a href="{% url 'home' %}" class="hover:text-secondary">Home</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li><a href="{% url 'services' %}" class="hover:text-secondary">Services</a></li>
+                    <li aria-hidden="true">/</li>
+                    <li aria-current="page" class="text-on-surface">France SEO Services</li>
+                </ol>
+            </nav>
+            <div class="max-w-4xl" data-aos="fade-up">
+                <p class="mb-5 text-sm font-bold uppercase tracking-[0.25em] text-secondary">SEO consultancy for the French market</p>
+                <h1 class="mb-7 text-4xl font-black leading-tight tracking-tight text-on-surface sm:text-5xl lg:text-6xl">SEO Agency for Businesses Targeting France</h1>
+                <p class="mb-6 max-w-3xl text-lg leading-relaxed text-on-surface-variant md:text-xl">DifusionSEO helps businesses reach French customers through organic search. Whether you are entering the market or improving an established French website, we identify the searches that matter to your customers and prioritise the pages that support enquiries or sales.</p>
+                <p class="mb-9 max-w-3xl text-lg leading-relaxed text-on-surface-variant">If you are looking for a French SEO agency for your market expansion, we offer keyword research, technical optimisation and French-language content, with project communication in English or French. You receive a plan with clear priorities and implementation responsibilities.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="{% url 'contact' %}" class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1 hover:shadow-[0_0_24px_rgba(204,190,255,0.3)]">Request an SEO proposal</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- French Cities Dominance Strategy -->
-    <section class="py-32 px-8 bg-surface-container-low border-y border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-blue-400 font-black block mb-4">Stratégie Régionale</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">Targeting Major <span class="text-blue-400">French Hubs</span></h2>
-                <p class="text-lg text-on-surface-variant max-w-3xl mx-auto">France's economy is distinctively regionalized. We deploy highly customized SEO strategies to capture high-intent commercial traffic across France's major economic centers.</p>
-            </div>
-            
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                <div class="glass-card p-10 rounded-[2rem] border-t-4 border-blue-500 bg-surface/50" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">Enterprise & Luxury in <span class="text-blue-400">Paris</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Paris is fiercely competitive, dominated by luxury brands, enterprise finance, and massive tech conglomerates. To outrank them on Google.fr, we engineer immaculate technical SEO, deploy elite digital PR to secure top-tier French media backlinks, and restructure semantic data to ensure Google associates your brand with authority.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-[2rem] border-t-4 border-white bg-surface/50" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">B2B & Tech Growth in <span class="text-white">Lyon</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Lyon's surging tech and industrial sectors require a data-driven approach. We execute B2B programmatic SEO, building hundreds of hyper-relevant service pages that capture every long-tail commercial query generated by Lyon-based businesses searching for your solutions.</p>
-                </div>
-                
-                <div class="glass-card p-10 rounded-[2rem] border-t-4 border-red-500 bg-surface/50" data-aos="fade-right">
-                    <h3 class="text-3xl font-black mb-4">Logistics & Maritime in <span class="text-red-400">Marseille</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">Marseille thrives on trade, logistics, and regional commerce. We optimize complex B2B supply chain websites and aggressively capture the local map pack using localized schemas and citations to generate immediate commercial leads.</p>
-                </div>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-16 md:px-8 md:py-24">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO Consulting for the French Market</h2>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">Our consulting identifies where your website can better meet French search demand, from technical barriers to missing commercial pages.</p>
+            <p class="mb-4 text-lg font-bold text-on-surface">Depending on the agreed scope, our consulting includes:</p>
+            <ul class="mb-6 grid gap-4 md:grid-cols-2 text-on-surface-variant">
+                <li class="glass-card rounded-2xl p-5">An SEO audit and review of available search performance data.</li>
+                <li class="glass-card rounded-2xl p-5">French keyword research and search intent analysis.</li>
+                <li class="glass-card rounded-2xl p-5">Competitor research and content gap identification.</li>
+                <li class="glass-card rounded-2xl p-5">Keyword mapping to existing or proposed pages.</li>
+                <li class="glass-card rounded-2xl p-5 md:col-span-2">A prioritised action plan with defined deliverables and measurement criteria.</li>
+            </ul>
+            <p class="text-lg leading-relaxed text-on-surface-variant">For an existing French website, we review current URLs and search performance before proposing changes to protect established visibility where possible.</p>
+        </div>
+    </section>
 
-                <div class="glass-card p-10 rounded-[2rem] border-t-4 border-primary bg-surface/50" data-aos="fade-left">
-                    <h3 class="text-3xl font-black mb-4">Aerospace & Engineering in <span class="text-primary">Toulouse</span></h3>
-                    <p class="text-on-surface-variant leading-relaxed mb-6">In Toulouse, precision is everything. We align technical SEO with highly specific industrial and engineering niches, ensuring your complex B2B offerings rank perfectly for highly technical French queries that your competitors overlook.</p>
-                </div>
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Our French SEO Services</h2>
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">troubleshoot</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Technical SEO and Website Audits</h3>
+                    <p class="leading-relaxed text-on-surface-variant">We review crawlability, indexation, redirects, canonical tags, structured data and mobile performance. For a redesign or migration, we can plan URL preservation and redirect requirements as part of the agreed scope. Findings are prioritised by their potential impact and implementation requirements.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">manage_search</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">French Content and On-Page Optimisation</h3>
+                    <p class="leading-relaxed text-on-surface-variant">We adapt page titles, headings, descriptions and internal links to French search intent. Our French SEO content and copywriting address your products, services and customer questions rather than translating English keywords word for word. We review existing pages for gaps and overlapping topics before proposing new copy.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">location_on</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Local SEO in France</h3>
+                    <p class="mb-5 leading-relaxed text-on-surface-variant">Our <a href="{% url 'local_seo' %}" class="font-semibold text-primary underline underline-offset-4">local SEO services</a> help businesses reach customers within their genuine service areas. If you serve customers in Paris or elsewhere in France, we review location-specific search terms, relevant landing pages and accurate business details. For eligible establishments, Google Business Profile optimisation can form part of the project. We do not create artificial locations or ineligible profiles.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">link</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">Relevant Link Building</h3>
+                    <p class="mb-5 leading-relaxed text-on-surface-variant">Our <a href="{% url 'backlink_service' %}" class="font-semibold text-secondary underline underline-offset-4">link building services</a> focus on assessing existing backlinks and identifying relevant editorial opportunities. For the French market, we consider the language, subject matter and audience of prospective sources, rather than relying solely on authority metrics or domain extensions. Specific placements are not guaranteed.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">storefront</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">E-commerce SEO</h3>
+                    <p class="leading-relaxed text-on-surface-variant">For online retailers, we review category pages, product information, navigation, filters and duplicate content. Recommendations reflect the catalogue, platform and French purchasing queries. The aim is to make relevant products easier to discover and help visitors reach the pages they need to make a purchase decision.</p>
+                </article>
+                <article class="glass-card rounded-3xl p-8">
+                    <span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">language</span>
+                    <h3 class="mb-4 text-2xl font-bold text-on-surface">International and Multilingual SEO</h3>
+                    <p class="leading-relaxed text-on-surface-variant">When your website serves several markets, we assess how each language or country version is organised. International SEO work can include French market localisation, URL mapping, hreflang checks and internal linking between relevant pages. We aim to distinguish language-specific search intent without unnecessarily duplicating content or replacing established URLs.</p>
+                </article>
+            </div>
+            <p class="mt-8 text-center"><a href="{% url 'seo_strategy' %}" class="font-bold text-primary underline underline-offset-4">Explore our SEO services</a></p>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO, AEO and GEO for AI Search</h2>
+            <p class="mb-6 text-lg leading-relaxed text-on-surface-variant">Our approach to Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) complements organic search work with clear answers, accessible pages and accurate business information.</p>
+            <p class="text-lg leading-relaxed text-on-surface-variant">We review service descriptions, page structure and whether important claims are supported by evidence. Where relevant data is available, we review AI search visibility alongside organic search performance. No inclusion or citation in AI-generated answers is guaranteed.</p>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-10 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Who We Help Reach French Customers</h2>
+            <div class="grid gap-5 md:grid-cols-2">
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">International B2B Companies</h3><p class="leading-relaxed text-on-surface-variant">For companies entering France or expanding an existing presence, B2B SEO focuses on commercial queries, decision-maker questions and service pages that explain complex offers clearly.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">Small and Medium-Sized Businesses</h3><p class="leading-relaxed text-on-surface-variant">We focus your budget on the products or services most relevant to customer acquisition before expanding to additional topics.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">Professional and Regional Service Businesses</h3><p class="leading-relaxed text-on-surface-variant">We help clarify your services, geographic coverage and enquiry paths so potential customers can understand what you offer and how to contact you.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold text-on-surface">E-commerce and Multilingual Brands</h3><p class="leading-relaxed text-on-surface-variant">We adapt recommendations to your catalogue, French audience and existing international website structure, keeping the needs of each market in view.</p></article>
             </div>
         </div>
     </section>
 
-    <!-- 20-Year Veteran SEO Methodology (France) -->
-    <section class="py-32 px-8 bg-surface-container-low border-t border-outline-variant/10">
-        <div class="max-w-7xl mx-auto">
-            <div class="mb-20" data-aos="fade-up">
-                <span class="text-xs uppercase tracking-[0.4em] text-blue-400 font-black block mb-4">Le Plan Technique (Technical Blueprint)</span>
-                <h2 class="text-4xl md:text-6xl font-black mb-8">Mastering the <span class="text-blue-400">Google.fr</span> Algorithm</h2>
-                <p class="text-xl text-on-surface-variant max-w-4xl leading-relaxed font-light">
-                    Ranking in France is highly nuanced. The Google.fr algorithm is acutely sensitive to linguistic precision and localized trust signals. Backed by 20 years of high-level SEO engineering, we deploy mathematically precise architectures that bypass linguistic penalties, optimize semantic entity relationships, and force your brand to the top of French search results.
-                </p>
-            </div>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group" data-aos="fade-up">
-                    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-blue-400 border-l-4 border-blue-400 pl-6">Semantic Entity Optimization (NLP)</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            Google utilizes Natural Language Processing (MUM/BERT) to understand the semantic intent behind French queries. Direct translation fails instantly. We map the specific "Entities" your business represents and build exhaustive topical clusters in native, authoritative French. By targeting high-intent B2B semantics and optimizing for LSI (Latent Semantic Indexing) terms, we capture the exact terminology your enterprise clients use in Paris and Lyon.
-                        </p>
-                    </div>
-                </div>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">How Our SEO Process Works</h2>
+            <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-primary">01</span><h3 class="mb-3 text-xl font-bold text-on-surface">Establish the Baseline</h3><p class="leading-relaxed text-on-surface-variant">Review your website, business objectives and available search data to identify the starting point for the project.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-secondary">02</span><h3 class="mb-3 text-xl font-bold text-on-surface">Agree the Priorities</h3><p class="leading-relaxed text-on-surface-variant">Set the deliverables, responsibilities and sequence of work so your team knows what is being addressed and why.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-tertiary">03</span><h3 class="mb-3 text-xl font-bold text-on-surface">Implement the Improvements</h3><p class="leading-relaxed text-on-surface-variant">Make agreed changes or coordinate them with your developers. Review the implementation against the original recommendations.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black tracking-widest text-primary">04</span><h3 class="mb-3 text-xl font-bold text-on-surface">Monitor and Refine</h3><p class="leading-relaxed text-on-surface-variant">Use Google Search Console to review impressions, clicks and relevant queries. Where conversion tracking is configured, evaluate enquiries or other agreed business goals.</p></li>
+            </ol>
+        </div>
+    </section>
 
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-white border-l-4 border-white pl-6">Technical Crawl Budgeting</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            For complex French eCommerce and SaaS platforms, Googlebot routinely traps itself in faceted navigation and parameter URLs, ignoring your money pages. We execute surgical technical SEO audits using Python and server-log analysis. We restructure your internal PageRank flow, fix JavaScript rendering bottlenecks, and guarantee your highest-converting pages are instantly indexed and prioritized by Google.fr.
-                        </p>
-                    </div>
-                </div>
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Why Choose DifusionSEO?</h2>
+            <p class="mb-6 text-lg leading-relaxed text-on-surface-variant">Our <a href="{% url 'about' %}" class="font-semibold text-primary underline underline-offset-4">approach to digital services</a> combines SEO expertise with web development and automation, helping us account for technical dependencies before recommending changes.</p>
+            <ul class="grid gap-4 md:grid-cols-2 text-on-surface-variant">
+                <li class="glass-card rounded-2xl p-5">Clear scope, priorities and deliverables.</li>
+                <li class="glass-card rounded-2xl p-5">Research adapted to the French market, not generic translations.</li>
+                <li class="glass-card rounded-2xl p-5">Project communication in English or French.</li>
+                <li class="glass-card rounded-2xl p-5">Coordination with your technical team and reporting based on available data.</li>
+            </ul>
+        </div>
+    </section>
 
-                <div class="glass-card p-12 rounded-[2.5rem] relative overflow-hidden group md:col-span-2" data-aos="fade-up" data-aos-delay="200">
-                    <div class="absolute inset-0 bg-gradient-to-r from-red-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-black mb-6 text-red-400 border-l-4 border-red-400 pl-6">.FR Authority Engineering (E-E-A-T)</h3>
-                        <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
-                            Google's Quality Rater Guidelines explicitly require strong E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) signals, especially in the French market. Generic backlinks will not suffice.
-                        </p>
-                        <p class="text-lg text-on-surface-variant leading-relaxed">
-                            Our Digital PR division bypasses low-quality link farms. We engineer customized outreach campaigns to acquire high-DR, DoFollow editorial links from Tier-1 French media (Le Monde, Les Echos, Le Figaro niches), premium `.fr` industry portals, and recognized local directories. This mathematical injection of pure French authority permanently anchors your website as the definitive leader in your industry.
-                        </p>
-                    </div>
-                </div>
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-10 text-center text-3xl font-black tracking-tight text-on-surface md:text-5xl">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <details class="glass-card rounded-2xl p-6" open><summary class="cursor-pointer text-lg font-bold text-on-surface">How do I choose an SEO agency for France?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">When choosing a French SEO company, look for local search knowledge, clear deliverables and a review of your existing website. Check references, reporting and language support rather than relying on ranking promises.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">Can you act as our French SEO consultant?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Yes. We offer consulting for businesses targeting France, including keyword research, page recommendations and implementation support within the agreed scope.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">Can you deliver French SEO content while communicating in English?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Yes. Project communication can take place in English or French, and content can be prepared in French for your target audience.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">How much do SEO services in France cost?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Pricing depends on website size, competition, target markets and the work required. We define a tailored proposal after reviewing your needs rather than quoting a standard package for every website.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">How long does SEO take?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Timelines depend on competition, the condition of your website and implementation. Meaningful progress can take several months. We do not guarantee rankings or a specific date for results.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">Can you optimise an existing French website?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Yes. We assess current pages, search data and URL structure before recommending changes. Existing visibility is considered when planning updates or additional language versions.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold text-on-surface">Do I need an SEO agency in Paris to reach French customers?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Not necessarily. If your business serves Paris, the strategy should reflect your real location or service area and local search demand. We can coordinate the work remotely without creating artificial business locations.</p></details>
             </div>
         </div>
     </section>
 
-    <!-- French FAQ -->
-    <section class="py-32 px-8 bg-surface-container-lowest border-t border-outline-variant/10">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <span class="text-xs uppercase tracking-[0.4em] text-blue-400 font-black block mb-4">Foire Aux Questions</span>
-                <h2 class="text-4xl md:text-5xl font-black mb-6">French SEO & Digital <span class="text-blue-400">FAQ</span></h2>
+    <section class="px-6 pb-24 pt-20 md:px-8 md:pb-32">
+        <div class="mx-auto flex max-w-6xl flex-col gap-8 rounded-[2rem] border border-primary/20 bg-gradient-to-br from-primary/10 via-surface-container-low to-secondary/10 p-8 md:p-12 lg:flex-row lg:items-center lg:justify-between">
+            <div class="max-w-3xl">
+                <h2 class="mb-5 text-3xl font-black tracking-tight text-on-surface md:text-4xl">Request an SEO Proposal for France</h2>
+                <p class="leading-relaxed text-on-surface-variant">Tell us about your website, target customers and goals for the French market. We can discuss the priorities, deliverables and next steps suited to your project.</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- FAQ 1 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-blue-400/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-blue-400">link</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-blue-400 transition-colors relative z-10">Do you build backlinks from .fr domains?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. Contextual relevance is paramount for Google France. As a leading <strong>Agence SEO France</strong>, our PR team executes premium <strong>link building France</strong> strategies, securing DoFollow placements exclusively on authoritative <strong>.fr domains</strong> and Tier-1 French media.</p>
-                </div>
-                <!-- FAQ 2 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-blue-400/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-blue-400">translate</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-blue-400 transition-colors relative z-10">How do you handle Canadian French vs European French?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">We strictly segment them using <code>hreflang="fr-FR"</code> and <code>hreflang="fr-CA"</code>. As your dedicated <strong>SEO consultant Paris</strong>, we ensure your <strong>French digital marketing</strong> content utilizes exact European phrasing to maximize local conversion rates and avoid algorithmic cannibalization.</p>
-                </div>
-                <!-- FAQ 3 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-blue-400/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-blue-400">diamond</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-blue-400 transition-colors relative z-10">Can you outrank established luxury brands in Paris?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Absolutely. We execute highly technical <strong>Enterprise SEO France</strong> frameworks. By mapping deep semantic relationships and generating pure technical authority, we secure massive organic market share for high-ticket <strong>luxury SEO Paris</strong> clients.</p>
-                </div>
-                <!-- FAQ 4 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-blue-400/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-blue-400">location_on</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-blue-400 transition-colors relative z-10">Do you optimize for Local Map Packs in Lyon and Marseille?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. We dominate the local SERPs through aggressive <strong>Local SEO Lyon</strong> tactics and comprehensive <strong>Marseille digital marketing</strong>. This multi-hub optimization is extremely powerful for driving localized intent to your <strong>eCommerce SEO France</strong> channels.</p>
-                </div>
-                <!-- FAQ 5 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-blue-400/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-blue-400">code</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-blue-400 transition-colors relative z-10">Is Next.js web development required for French Core Web Vitals?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">To pass Google's strictest LCP metrics, yes. As a premium <strong>Web development agency France</strong>, our <strong>Next.js developers Paris</strong> strip away bloated WordPress code and deploy lightning-fast React applications hosted on European edge nodes.</p>
-                </div>
-                <!-- FAQ 6 -->
-                <div class="glass-card p-8 rounded-3xl border border-outline-variant/20 hover:border-blue-400/50 transition-colors group relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-8 opacity-5 group-hover:opacity-10 transition-opacity">
-                        <span class="material-symbols-outlined text-8xl text-blue-400">smart_toy</span>
-                    </div>
-                    <h4 class="text-xl font-bold mb-4 text-white group-hover:text-blue-400 transition-colors relative z-10">Does your AI Automation support native French B2B interactions?</h4>
-                    <p class="text-on-surface-variant leading-relaxed relative z-10 text-sm">Yes. We engineer cutting-edge <strong>AI automation France</strong> solutions. By deploying native French-speaking <strong>RAG chatbots Paris</strong> enterprises rely on, we fully automate lead qualification and complex customer support architectures 24/7.</p>
-                </div>
-            </div>
+            <a href="{% url 'contact' %}" class="inline-flex shrink-0 items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1">Request a tailored proposal</a>
         </div>
     </section>
 </main>
