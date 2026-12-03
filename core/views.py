@@ -81,6 +81,9 @@ def location_page(request, country_slug):
 def german_seo_page(request):
     return render(request, 'locations/germany_de.html')
 
+def french_seo_page(request):
+    return render(request, 'locations/france_fr.html')
+
 def sitemap_view(request):
     from blogs.models import BlogPost
     posts = BlogPost.objects.filter(status='published')

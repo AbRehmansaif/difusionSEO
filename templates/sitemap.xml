@@ -90,6 +90,12 @@
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
+    <url>
+        <loc>https://www.difusionseo.com/fr/agence-seo-france/</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
     {% for country in countries %}
     <url>
         <loc>https://www.difusionseo.com/seo-services/{{ country }}/</loc>

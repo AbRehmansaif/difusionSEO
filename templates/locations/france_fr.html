@@ -1,0 +1,205 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block html_lang %}fr-FR{% endblock %}
+
+{% block title %}Agence SEO pour la France | Référencement naturel | DifusionSEO{% endblock %}
+
+{% block meta %}
+<meta name="description" content="Agence SEO pour les entreprises en France : audit, référencement naturel, SEO local et accompagnement SEO. Demandez votre devis.">
+<meta name="keywords" content="agence seo france, référencement naturel france, consultant seo france">
+<meta property="og:title" content="Agence SEO pour la France | Référencement naturel | DifusionSEO">
+<meta property="og:description" content="Agence SEO pour les entreprises en France : audit, référencement naturel, SEO local et accompagnement SEO.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+{% endblock %}
+
+{% block canonical %}
+<link rel="canonical" href="https://www.difusionseo.com/fr/agence-seo-france/">
+{% endblock %}
+
+{% block extra_head %}
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.difusionseo.com/#organization",
+      "name": "DifusionSEO",
+      "url": "https://www.difusionseo.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.difusionseo.com/#website",
+      "url": "https://www.difusionseo.com/",
+      "name": "DifusionSEO",
+      "publisher": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.difusionseo.com/fr/agence-seo-france/#service",
+      "name": "Agence SEO pour les entreprises en France",
+      "serviceType": "Référencement naturel",
+      "description": "Audit, référencement naturel, SEO local et accompagnement SEO pour les entreprises en France.",
+      "areaServed": {"@type": "Country", "name": "France"},
+      "provider": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.difusionseo.com/fr/agence-seo-france/#webpage",
+      "url": "https://www.difusionseo.com/fr/agence-seo-france/",
+      "name": "Agence SEO pour la France | Référencement naturel",
+      "description": "Agence SEO pour les entreprises en France : audit, référencement naturel, SEO local et accompagnement SEO.",
+      "isPartOf": {"@id": "https://www.difusionseo.com/#website"},
+      "mainEntity": {"@id": "https://www.difusionseo.com/fr/agence-seo-france/#service"},
+      "inLanguage": "fr-FR"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.difusionseo.com/fr/agence-seo-france/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "Que comprend une prestation SEO ?", "acceptedAnswer": {"@type": "Answer", "text": "Selon les besoins du site, elle comprend un audit, des recommandations techniques et éditoriales, un plan d’action et un suivi des résultats. Les livrables et les responsabilités sont définis avant le début du projet."}},
+        {"@type": "Question", "name": "Combien coûte une agence SEO ?", "acceptedAnswer": {"@type": "Answer", "text": "Le tarif SEO dépend de la taille du site, de la concurrence et des prestations retenues. Le prix d’un audit SEO dépend notamment du nombre de pages et de la complexité technique. Le devis détaille les livrables après une première évaluation."}},
+        {"@type": "Question", "name": "Combien de temps faut-il pour obtenir des résultats ?", "acceptedAnswer": {"@type": "Answer", "text": "Les délais varient selon l’état initial du site, les actions réalisées et la concurrence. Une progression durable peut nécessiter plusieurs mois ; aucun délai de classement n’est garanti."}},
+        {"@type": "Question", "name": "Comment choisir une agence SEO ?", "acceptedAnswer": {"@type": "Answer", "text": "Comparez les méthodes, les références vérifiables, les livrables et la qualité du suivi. Un prestataire SEO sérieux explique les limites de son intervention sans promettre une première position."}},
+        {"@type": "Question", "name": "Proposez-vous un accompagnement SEO régulier ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, selon les besoins convenus, le suivi peut inclure des ajustements techniques, des optimisations éditoriales et des bilans de performance."}},
+        {"@type": "Question", "name": "Puis-je échanger avec votre équipe en français ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. La communication relative à votre projet et la production de contenus peuvent être réalisées en français."}},
+        {"@type": "Question", "name": "Proposez-vous des services SEO en France pour un site déjà en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Nous analysons les pages et leur visibilité actuelle avant de définir les optimisations. Nous préservons les URL utiles lorsque c’est possible, sans promettre de classement particulier."}}
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<main class="overflow-hidden">
+    <section class="relative px-6 pb-20 pt-32 md:px-8 md:pb-28 md:pt-40">
+        <div class="pointer-events-none absolute right-0 top-12 h-96 w-96 rounded-full bg-primary/10 blur-[120px]"></div>
+        <div class="mx-auto max-w-7xl">
+            <nav aria-label="Fil d’Ariane" class="mb-8 text-sm text-on-surface-variant">
+                <ol class="flex flex-wrap items-center gap-2">
+                    <li><a href="{% url 'home' %}" class="hover:text-secondary">Accueil</a></li><li aria-hidden="true">/</li>
+                    <li><a href="{% url 'services' %}" class="hover:text-secondary">Services</a></li><li aria-hidden="true">/</li>
+                    <li aria-current="page" class="text-on-surface">Agence SEO France</li>
+                </ol>
+            </nav>
+            <div class="max-w-4xl">
+                <h1 class="mb-7 text-4xl font-black leading-tight tracking-tight text-on-surface sm:text-5xl lg:text-6xl">Agence SEO pour les entreprises en France</h1>
+                <p class="mb-6 text-lg leading-relaxed text-on-surface-variant md:text-xl">DifusionSEO vous aide à toucher les clients qui recherchent vos produits ou vos services en France. Notre approche associe référencement naturel, optimisation technique et contenus adaptés à votre marché.</p>
+                <p class="mb-8 text-lg leading-relaxed text-on-surface-variant">En tant qu’agence de référencement naturel, nous vous proposons un plan d’action adapté à votre activité, à la concurrence et à vos objectifs commerciaux. Vous pouvez échanger avec notre équipe et bénéficier de contenus en français.</p>
+                <a href="{% url 'contact' %}" class="inline-flex items-center justify-center rounded-full bg-primary px-8 py-4 font-bold text-on-primary transition hover:-translate-y-1">Demandez votre devis SEO</a>
+                <p class="mt-4 text-sm text-on-surface-variant">Le formulaire de contact est en anglais ; vous pouvez rédiger votre demande en français.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-16 md:px-8 md:py-24">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Conseil SEO et stratégie de référencement naturel</h2>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">Un audit de référencement naturel permet de repérer les freins techniques, les lacunes de contenu et les possibilités de développement. Notre analyse SEO cible en priorité les pages utiles à votre activité.</p>
+            <p class="mb-4 text-lg font-bold">Selon le périmètre convenu, notre conseil SEO comprend :</p>
+            <ul class="mb-6 grid gap-4 md:grid-cols-2 text-on-surface-variant">
+                <li class="glass-card rounded-2xl p-5">Audit SEO et examen des données de recherche disponibles.</li>
+                <li class="glass-card rounded-2xl p-5">Étude des mots-clés et des intentions de recherche en France.</li>
+                <li class="glass-card rounded-2xl p-5">Analyse concurrentielle SEO et audit sémantique.</li>
+                <li class="glass-card rounded-2xl p-5">Identification des pages à optimiser ou à créer.</li>
+                <li class="glass-card rounded-2xl p-5 md:col-span-2">Plan d’action hiérarchisé et indicateurs de suivi.</li>
+            </ul>
+            <p class="text-lg leading-relaxed text-on-surface-variant">Vous disposez ainsi d’une stratégie SEO dont les priorités et les livrables sont définis avant la mise en œuvre.</p>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Nos prestations SEO</h2>
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">troubleshoot</span><h3 class="mb-4 text-2xl font-bold">SEO technique et audit du site</h3><p class="leading-relaxed text-on-surface-variant">Nous examinons l’exploration, l’indexation, les redirections, les balises canoniques, les données structurées et les performances sur mobile. L’audit technique SEO débouche sur des recommandations concrètes, classées par priorité. En cas de refonte ou de migration SEO, nous pouvons définir les mesures de préservation des URL et les redirections nécessaires, selon le périmètre convenu.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">manage_search</span><h3 class="mb-4 text-2xl font-bold">Optimisation des contenus et rédaction SEO</h3><p class="leading-relaxed text-on-surface-variant">Nous élaborons des contenus en français à partir des intentions de recherche, des offres de votre entreprise et des questions de vos prospects. L’optimisation porte également sur les titres, les descriptions, les intertitres et le maillage interne. Nous privilégions les pages qui répondent à une intention de recherche précise.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">location_on</span><h3 class="mb-4 text-2xl font-bold">SEO local et référencement de proximité</h3><p class="mb-5 leading-relaxed text-on-surface-variant">Le <a href="{% url 'local_seo' %}" class="font-semibold text-primary underline underline-offset-4" hreflang="en">référencement local</a> (page en anglais) vise les recherches liées à votre zone d’activité réelle. Nous étudions les requêtes locales, les pages de localisation et la cohérence des coordonnées. Lorsque votre établissement est éligible, l’optimisation de sa fiche Google Business Profile peut faire partie de la prestation. Nous excluons les adresses fictives.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">link</span><h3 class="mb-4 text-2xl font-bold">Netlinking et stratégie de liens</h3><p class="mb-5 leading-relaxed text-on-surface-variant">Notre approche du <a href="{% url 'backlink_service' %}" class="font-semibold text-secondary underline underline-offset-4" hreflang="en">netlinking</a> (page en anglais) repose sur l’analyse des backlinks existants et la recherche de liens éditoriaux pertinents. Chaque campagne de netlinking tient compte de la pertinence des sources, de leur intérêt pour les lecteurs et des consignes des moteurs de recherche. Nous ne garantissons pas de placement précis.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">storefront</span><h3 class="mb-4 text-2xl font-bold">SEO e-commerce</h3><p class="leading-relaxed text-on-surface-variant">Pour votre boutique en ligne, nous travaillons sur les catégories, les fiches produits, la navigation et les problèmes de contenus dupliqués. Les recommandations tiennent compte des filtres, des variantes et de l’organisation du catalogue. Notre objectif est de faciliter l’accès aux produits pertinents depuis les résultats de recherche.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">language</span><h3 class="mb-4 text-2xl font-bold">SEO international et multilingue</h3><p class="leading-relaxed text-on-surface-variant">Notre accompagnement en référencement international s’adresse aux entreprises qui souhaitent atteindre plusieurs marchés. Le SEO multilingue repose sur des mots-clés et des contenus adaptés aux usages de chaque langue. Nous examinons aussi la structure des URL, les balises hreflang et les liens entre versions linguistiques pour limiter les conflits de ciblage.</p></article>
+            </div>
+            <p class="mt-8 text-center"><a href="{% url 'seo_strategy' %}" hreflang="en" class="font-bold text-primary underline underline-offset-4">Nos services SEO</a> <span class="text-on-surface-variant">(page en anglais)</span></p>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO et GEO : visibilité dans les moteurs de recherche et les réponses de l’IA</h2>
+            <p class="mb-6 text-lg leading-relaxed text-on-surface-variant">Notre approche du référencement IA repose sur des pages accessibles et des informations fiables. Le GEO (Generative Engine Optimization) et l’AEO (Answer Engine Optimization) complètent les optimisations de recherche existantes.</p>
+            <ul class="grid gap-4 md:grid-cols-3 text-on-surface-variant">
+                <li class="glass-card rounded-2xl p-5">Structuration des pages et réponses aux questions des clients.</li>
+                <li class="glass-card rounded-2xl p-5">Présentation précise des offres, de l’identité de l’entreprise et des preuves disponibles.</li>
+                <li class="glass-card rounded-2xl p-5">Vérification de l’accès aux contenus et de la cohérence des informations.</li>
+            </ul>
+            <p class="mt-6 text-lg leading-relaxed text-on-surface-variant">Nous examinons les données de visibilité dans les moteurs de recherche et, lorsqu’elles sont disponibles, les données de visibilité IA. Aucune citation ni inclusion dans une réponse générée ne peut être garantie.</p>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-10 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO pour les PME et les entreprises B2B</h2>
+            <div class="grid gap-5 md:grid-cols-2">
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">Une agence SEO B2B pour vos offres professionnelles</h3><p class="leading-relaxed text-on-surface-variant">Nous privilégions les requêtes professionnelles, les pages de services et les contenus qui aident les décideurs à comprendre les offres complexes.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">PME et petites entreprises</h3><p class="leading-relaxed text-on-surface-variant">En tant qu’agence SEO pour les PME, nous privilégions les pages commerciales et les actions réalisables selon votre budget.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">Entreprises de services</h3><p class="leading-relaxed text-on-surface-variant">Nous clarifions vos offres et les parcours de contact pour aider vos prospects à trouver une réponse adaptée à leur besoin.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">E-commerçants et entreprises internationales</h3><p class="leading-relaxed text-on-surface-variant">Nous adaptons les recommandations à votre catalogue ou aux différents marchés que vous souhaitez développer.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Notre méthode d’accompagnement SEO</h2>
+            <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-primary">01</span><h3 class="mb-3 text-xl font-bold">Évaluer votre situation</h3><p class="leading-relaxed text-on-surface-variant">Nous examinons votre site, vos objectifs et les données de recherche disponibles pour établir un point de départ.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-secondary">02</span><h3 class="mb-3 text-xl font-bold">Fixer les priorités</h3><p class="leading-relaxed text-on-surface-variant">Nous validons avec vous les actions, leur ordre de réalisation et les livrables attendus.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-tertiary">03</span><h3 class="mb-3 text-xl font-bold">Mettre en œuvre les optimisations</h3><p class="leading-relaxed text-on-surface-variant">Selon le périmètre retenu, nous intervenons sur les contenus et les aspects techniques ou coordonnons les modifications avec votre équipe de développement.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-primary">04</span><h3 class="mb-3 text-xl font-bold">Assurer le suivi SEO</h3><p class="leading-relaxed text-on-surface-variant">Le reporting SEO s’appuie notamment sur Google Search Console : impressions, clics et évolution des requêtes. Si le suivi des conversions est configuré, nous évaluons les demandes de contact et autres objectifs pertinents.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Pourquoi choisir DifusionSEO ?</h2>
+            <p class="mb-6 text-lg leading-relaxed text-on-surface-variant">Notre expertise SEO s’appuie sur des compétences complémentaires en développement web et en automatisation. Cette approche permet de prendre en compte les contraintes techniques dès la planification des optimisations.</p>
+            <ul class="grid gap-4 md:grid-cols-2 text-on-surface-variant">
+                <li class="glass-card rounded-2xl p-5">Priorités et livrables clairement définis.</li>
+                <li class="glass-card rounded-2xl p-5">Recommandations adaptées à votre site et à vos ressources.</li>
+                <li class="glass-card rounded-2xl p-5">Coordination avec votre équipe technique.</li>
+                <li class="glass-card rounded-2xl p-5">Communication et contenus en français.</li>
+            </ul>
+            <p class="mt-6"><a href="{% url 'about' %}" hreflang="en" class="font-bold text-primary underline underline-offset-4">Découvrez notre approche et nos autres expertises</a> <span class="text-on-surface-variant">(page en anglais)</span></p>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-10 text-center text-3xl font-black tracking-tight text-on-surface md:text-5xl">Questions fréquentes sur nos services SEO</h2>
+            <div class="space-y-4">
+                <details class="glass-card rounded-2xl p-6" open><summary class="cursor-pointer text-lg font-bold">Que comprend une prestation SEO ?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Selon les besoins du site, elle comprend un audit, des recommandations techniques et éditoriales, un plan d’action et un suivi des résultats. Les livrables et les responsabilités sont définis avant le début du projet.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">Combien coûte une agence SEO ?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Le tarif SEO dépend de la taille du site, de la concurrence et des prestations retenues. Le prix d’un audit SEO dépend notamment du nombre de pages et de la complexité technique. Le devis détaille les livrables après une première évaluation.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">Combien de temps faut-il pour obtenir des résultats ?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Les délais varient selon l’état initial du site, les actions réalisées et la concurrence. Une progression durable peut nécessiter plusieurs mois ; aucun délai de classement n’est garanti.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">Comment choisir une agence SEO ?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Comparez les méthodes, les références vérifiables, les livrables et la qualité du suivi. Un prestataire SEO sérieux explique les limites de son intervention sans promettre une première position.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">Proposez-vous un accompagnement SEO régulier ?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Oui, selon les besoins convenus, le suivi peut inclure des ajustements techniques, des optimisations éditoriales et des bilans de performance.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">Puis-je échanger avec votre équipe en français ?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Oui. La communication relative à votre projet et la production de contenus peuvent être réalisées en français.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">Proposez-vous des services SEO en France pour un site déjà en ligne ?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Oui. Nous analysons les pages et leur visibilité actuelle avant de définir les optimisations. Nous préservons les URL utiles lorsque c’est possible, sans promettre de classement particulier.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 pb-24 pt-20 md:px-8 md:pb-32">
+        <div class="mx-auto max-w-6xl rounded-[2rem] border border-primary/20 bg-gradient-to-br from-primary/10 via-surface-container-low to-secondary/10 p-8 text-center md:p-12">
+            <h2 class="mb-5 text-3xl font-black tracking-tight text-on-surface md:text-4xl">Demandez votre devis SEO</h2>
+            <p class="mx-auto mb-8 max-w-3xl text-lg leading-relaxed text-on-surface-variant">Présentez-nous votre site, votre activité et vos objectifs. Nous pourrons échanger sur vos priorités et définir un périmètre de prestation adapté à votre projet en France.</p>
+            <a href="{% url 'contact' %}" class="inline-flex items-center justify-center rounded-full bg-primary px-8 py-4 font-bold text-on-primary transition hover:-translate-y-1">Demander un devis</a>
+            <p class="mt-4 text-sm text-on-surface-variant">Le formulaire de contact est en anglais ; vous pouvez rédiger votre demande en français.</p>
+        </div>
+    </section>
+</main>
+{% endblock %}
