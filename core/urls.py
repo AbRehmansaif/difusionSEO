@@ -18,5 +18,6 @@ urlpatterns = [
     path('terms-of-service/', views.terms, name='terms'),
     path('de/seo-agentur-deutschland/', views.german_seo_page, name='german_seo_page'),
     path('fr/agence-seo-france/', views.french_seo_page, name='french_seo_page'),
+    path('es/servicios-seo-espana/', views.spanish_seo_page, name='spanish_seo_page'),
     path('seo-services/<slug:country_slug>/', views.location_page, name='location_page'),
 ]

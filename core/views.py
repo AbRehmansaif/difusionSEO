@@ -81,6 +81,9 @@ def location_page(request, country_slug):
 def german_seo_page(request):
     return render(request, 'locations/germany_de.html')
 
+def spanish_seo_page(request):
+    return render(request, 'locations/spain_es.html')
+
 def french_seo_page(request):
     return render(request, 'locations/france_fr.html')
 

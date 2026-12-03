@@ -1,0 +1,198 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block html_lang %}es-ES{% endblock %}
+
+{% block title %}Agencia SEO en España | Servicios SEO | DifusionSEO{% endblock %}
+
+{% block meta %}
+<meta name="description" content="Agencia SEO para empresas en España. Servicios SEO, auditoría técnica, SEO local y consultoría con seguimiento claro. Solicita una revisión inicial.">
+<meta name="keywords" content="servicios seo, agencia seo españa, consultor seo españa, posicionamiento web españa">
+<meta property="og:title" content="Agencia SEO en España | Servicios SEO | DifusionSEO">
+<meta property="og:description" content="Servicios SEO para empresas en España, con auditoría técnica, SEO local y consultoría.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+{% endblock %}
+
+{% block canonical %}
+<link rel="canonical" href="https://www.difusionseo.com/es/servicios-seo-espana/">
+{% endblock %}
+
+{% block extra_head %}
+<meta name="robots" content="noindex,nofollow,noarchive">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.difusionseo.com/#organization",
+      "name": "DifusionSEO",
+      "url": "https://www.difusionseo.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.difusionseo.com/#website",
+      "url": "https://www.difusionseo.com/",
+      "name": "DifusionSEO",
+      "publisher": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.difusionseo.com/es/servicios-seo-espana/#service",
+      "name": "Servicios SEO para empresas en España",
+      "serviceType": "Posicionamiento SEO",
+      "description": "Servicios SEO, auditoría técnica, SEO local y consultoría para empresas en España.",
+      "areaServed": {"@type": "Country", "name": "España"},
+      "provider": {"@id": "https://www.difusionseo.com/#organization"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.difusionseo.com/es/servicios-seo-espana/#webpage",
+      "url": "https://www.difusionseo.com/es/servicios-seo-espana/",
+      "name": "Agencia SEO en España | Servicios SEO | DifusionSEO",
+      "description": "Servicios SEO para empresas en España.",
+      "isPartOf": {"@id": "https://www.difusionseo.com/#website"},
+      "mainEntity": {"@id": "https://www.difusionseo.com/es/servicios-seo-espana/#service"},
+      "inLanguage": "es-ES"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.difusionseo.com/es/servicios-seo-espana/#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "¿Qué incluyen los servicios SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Según las necesidades de la web, pueden incluir auditoría SEO, investigación de palabras clave, optimización técnica y de contenidos, SEO local, enlaces relevantes y seguimiento."}},
+        {"@type": "Question", "name": "¿Cómo elegir una agencia SEO en España?", "acceptedAnswer": {"@type": "Answer", "text": "Valora el método, quién hará el trabajo, la experiencia que pueda verificarse y cómo se medirán los avances. Confirma también si dispone de oficina en España o presta el servicio a distancia."}},
+        {"@type": "Question", "name": "¿Qué diferencia hay entre un consultor SEO y una consultoría SEO gestionada?", "acceptedAnswer": {"@type": "Answer", "text": "Un consultor SEO puede diagnosticar problemas y asesorar. Una consultoría con implementación acordada puede coordinar mejoras técnicas y de contenido. Conviene definir el alcance y los responsables por escrito."}},
+        {"@type": "Question", "name": "¿Ofrecéis SEO para pymes y empresas?", "acceptedAnswer": {"@type": "Answer", "text": "Podemos revisar webs de pequeñas empresas, negocios de servicios y equipos B2B. La propuesta se ajusta al público, las páginas y los recursos de cada proyecto."}},
+        {"@type": "Question", "name": "¿Podéis investigar Madrid, Barcelona y Valencia?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Analizamos la demanda y planificamos contenido para las zonas a las que tu negocio presta servicio. No es necesario tener una oficina en cada ciudad para estudiar sus búsquedas."}},
+        {"@type": "Question", "name": "¿Cuánto cuesta contratar servicios de SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del estado de la web, la competencia y las tareas que haya que realizar. Tras la revisión inicial podemos proponer un alcance y un presupuesto adecuados."}},
+        {"@type": "Question", "name": "¿Qué incluye la revisión SEO inicial?", "acceptedAnswer": {"@type": "Answer", "text": "Revisamos problemas visibles, páginas relevantes y oportunidades de búsqueda para sugerir prioridades. Una auditoría técnica completa y la implementación se acuerdan aparte."}}
+      ]
+    }
+  ]
+}
+</script>
+{% endblock %}
+
+{% block content %}
+<main class="overflow-hidden">
+    <section class="relative px-6 pb-20 pt-32 md:px-8 md:pb-28 md:pt-40">
+        <div class="pointer-events-none absolute right-0 top-12 h-96 w-96 rounded-full bg-primary/10 blur-[120px]"></div>
+        <div class="mx-auto max-w-7xl">
+            <nav aria-label="Migas de pan" class="mb-8 text-sm text-on-surface-variant">
+                <ol class="flex flex-wrap items-center gap-2">
+                    <li><a href="{% url 'home' %}" class="hover:text-secondary">Inicio</a></li><li aria-hidden="true">/</li>
+                    <li><a href="{% url 'services' %}" class="hover:text-secondary">Servicios</a></li><li aria-hidden="true">/</li>
+                    <li aria-current="page" class="text-on-surface">Servicios SEO España</li>
+                </ol>
+            </nav>
+            <div class="max-w-4xl">
+                <p class="mb-5 text-sm font-bold uppercase tracking-[0.25em] text-secondary">Agencia SEO y servicios SEO | España</p>
+                <h1 class="mb-7 text-4xl font-black leading-tight tracking-tight text-on-surface sm:text-5xl lg:text-6xl">Agencia SEO y servicios SEO para empresas en España</h1>
+                <p class="mb-7 text-lg leading-relaxed text-on-surface-variant md:text-xl">DifusionSEO ofrece servicios SEO y consultoría a empresas que quieren llegar a clientes en España. Analizamos la visibilidad de tu web, estudiamos las búsquedas relevantes y priorizamos mejoras técnicas y de contenido. Trabajamos a distancia, con tareas acordadas y seguimiento de los resultados que se puedan medir.</p>
+                <ul class="mb-9 flex flex-wrap gap-3 text-sm font-semibold text-on-surface">
+                    <li class="rounded-full border border-primary/20 bg-primary/5 px-4 py-2">SEO técnico y contenidos útiles</li>
+                    <li class="rounded-full border border-primary/20 bg-primary/5 px-4 py-2">SEO local y búsqueda nacional</li>
+                    <li class="rounded-full border border-primary/20 bg-primary/5 px-4 py-2">Trabajo definido y seguimiento claro</li>
+                </ul>
+                <div class="flex flex-wrap gap-4">
+                    <a href="{% url 'contact' %}" class="inline-flex items-center justify-center rounded-full bg-primary px-7 py-4 font-bold text-on-primary transition hover:-translate-y-1">Solicita una revisión SEO inicial</a>
+                    <a href="#servicios-seo-espana" class="inline-flex items-center justify-center rounded-full border border-outline-variant/40 px-7 py-4 font-bold text-on-surface transition hover:border-secondary hover:text-secondary">Conoce nuestros servicios SEO</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-16 md:px-8 md:py-24">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-6 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Una estrategia SEO adaptada a tus clientes en España</h2>
+            <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">Al elegir entre una agencia SEO, un consultor SEO y un servicio SEO gestionado, conviene comprobar qué análisis y tareas incluye cada propuesta. Revisamos consultas de Search Console, páginas importantes y competidores antes de recomendar cambios que respondan a las búsquedas de tus clientes.</p>
+            <p class="text-lg leading-relaxed text-on-surface-variant">La demanda cambia entre Madrid, Barcelona, Valencia y otros mercados. Una empresa que vende en varias ciudades puede necesitar páginas de servicios nacionales, contenido local útil o una arquitectura multilingüe. Priorizamos los lugares donde realmente operas para que el posicionamiento web responda a clientes reales, sin copiar textos entre ciudades.</p>
+        </div>
+    </section>
+
+    <section id="servicios-seo-espana" class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Nuestros servicios SEO para empresas</h2>
+            <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">troubleshoot</span><h3 class="mb-4 text-2xl font-bold">Auditoría SEO y optimización técnica</h3><p class="mb-5 leading-relaxed text-on-surface-variant">Revisamos rastreo, indexación, redirecciones, canónicas, enlaces internos y uso desde el móvil. El análisis de SEO técnico se traduce en tareas priorizadas para corregir las páginas y plantillas que más lo necesitan.</p><a href="{% url 'seo_strategy' %}" hreflang="en" class="font-semibold text-primary underline underline-offset-4">Ver SEO avanzado</a></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">manage_search</span><h3 class="mb-4 text-2xl font-bold">Palabras clave y SEO on page</h3><p class="leading-relaxed text-on-surface-variant">Analizamos la intención de búsqueda, las consultas con impresiones y las páginas de competidores. Organizamos títulos, encabezados y contenidos. En proyectos de SEO para ecommerce también evaluamos categorías y fichas de producto, según el alcance contratado.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">location_on</span><h3 class="mb-4 text-2xl font-bold">SEO local y Perfil de Empresa en Google</h3><p class="mb-5 leading-relaxed text-on-surface-variant">Si buscas una agencia SEO local, comprueba que su propuesta se base en ubicaciones y servicios reales. Para negocios elegibles revisamos páginas locales, datos de empresa y posibles mejoras del Perfil de Empresa en Google.</p><a href="{% url 'local_seo' %}" hreflang="en" class="font-semibold text-tertiary underline underline-offset-4">Ver SEO local</a></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-primary" aria-hidden="true">auto_awesome</span><h3 class="mb-4 text-2xl font-bold">Contenidos y visibilidad en buscadores con IA</h3><p class="leading-relaxed text-on-surface-variant">Redactamos explicaciones útiles de servicios, resolvemos dudas frecuentes y organizamos información verificable. La prioridad es facilitar decisiones a las personas y dar a los buscadores contexto claro sobre la oferta de tu empresa.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-secondary" aria-hidden="true">language</span><h3 class="mb-4 text-2xl font-bold">SEO internacional y webs multilingües</h3><p class="leading-relaxed text-on-surface-variant">Una agencia SEO internacional debe distinguir mercados, idiomas y necesidades de búsqueda. Estudiamos páginas adaptadas a cada público, enlazado interno y etiquetas hreflang para versiones equivalentes que estén aprobadas.</p></article>
+                <article class="glass-card rounded-3xl p-8"><span class="material-symbols-outlined mb-6 block text-5xl text-tertiary" aria-hidden="true">link</span><h3 class="mb-4 text-2xl font-bold">Link building y consultoría SEO</h3><p class="mb-5 leading-relaxed text-on-surface-variant">Valoramos menciones editoriales y enlaces relevantes, además de coordinar mejoras con tu equipo. La consultoría SEO define prioridades, responsables y próximos pasos; la ejecución se acuerda por separado.</p><a href="{% url 'backlink_service' %}" hreflang="en" class="font-semibold text-tertiary underline underline-offset-4">Ver link building</a></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-10 text-3xl font-black tracking-tight text-on-surface md:text-5xl">SEO local, nacional e internacional</h2>
+            <div class="grid gap-6 md:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">SEO local</h3><p class="leading-relaxed text-on-surface-variant">Organizamos información y páginas útiles para clientes de las ubicaciones o áreas de servicio que tu negocio atiende.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">SEO para empresas y pymes</h3><p class="leading-relaxed text-on-surface-variant">Priorizamos servicios, categorías y preguntas comerciales para empresas y pymes que necesitan captar clientes relevantes en España.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">SEO internacional</h3><p class="leading-relaxed text-on-surface-variant">Planificamos la estructura de contenidos por idioma y mercado para negocios que venden en España y en otros países.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-8 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Experiencia práctica y un plan de trabajo transparente</h2>
+            <div class="glass-card rounded-3xl p-8 md:p-10">
+                <p class="mb-5 text-lg leading-relaxed text-on-surface-variant">DifusionSEO ha trabajado en visibilidad local y gestión de perfiles de empresa para ópticas independientes de Manchester y Sheffield, Reino Unido. Esa experiencia ayuda a evaluar páginas locales, información comercial y consultas de clientes.</p>
+                <p class="mb-6 text-lg leading-relaxed text-on-surface-variant">Usama Zafar supervisa la estrategia SEO. Definimos prioridades, tareas y responsables antes de implementar cambios. Los informes separan el trabajo realizado de las impresiones, los clics y los contactos que se puedan medir. El servicio se presta a distancia.</p>
+                <a href="{% url 'about' %}" hreflang="en" class="font-bold text-secondary underline underline-offset-4">Conoce DifusionSEO</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-12 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Cómo trabajamos el posicionamiento SEO</h2>
+            <ol class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-primary">01</span><h3 class="mb-3 text-xl font-bold">Analizar</h3><p class="leading-relaxed text-on-surface-variant">Revisamos la web, consultas de Search Console, competidores y problemas técnicos.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-secondary">02</span><h3 class="mb-3 text-xl font-bold">Priorizar</h3><p class="leading-relaxed text-on-surface-variant">Relacionamos la demanda de búsqueda con las páginas y acciones más importantes.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-tertiary">03</span><h3 class="mb-3 text-xl font-bold">Implementar</h3><p class="leading-relaxed text-on-surface-variant">Aplicamos las mejoras acordadas en técnica, contenidos, enlazado y búsqueda local.</p></li>
+                <li class="glass-card rounded-3xl p-7"><span class="mb-4 block text-sm font-black text-primary">04</span><h3 class="mb-3 text-xl font-bold">Medir</h3><p class="leading-relaxed text-on-surface-variant">Seguimos la visibilidad, el trabajo realizado y las consultas comerciales medibles.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-7xl">
+            <h2 class="mb-10 text-3xl font-black tracking-tight text-on-surface md:text-5xl">Qué medimos durante el proyecto</h2>
+            <div class="grid gap-5 md:grid-cols-3">
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">Visibilidad orgánica</h3><p class="leading-relaxed text-on-surface-variant">Impresiones, clics, consultas y evolución de las páginas según los datos disponibles.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">Salud técnica</h3><p class="leading-relaxed text-on-surface-variant">Problemas de rastreo e indexación resueltos y tareas que siguen pendientes.</p></article>
+                <article class="glass-card rounded-3xl p-8"><h3 class="mb-4 text-2xl font-bold">Oportunidades comerciales</h3><p class="leading-relaxed text-on-surface-variant">Contactos y formularios relevantes cuando existe una medición fiable.</p></article>
+            </div>
+            <p class="mt-8 text-lg leading-relaxed text-on-surface-variant">Los informes reflejan los trabajos realizados y los resultados observados, sin prometer posiciones ni plazos exactos.</p>
+        </div>
+    </section>
+
+    <section class="border-y border-outline-variant/10 bg-surface-container-low px-6 py-20 md:px-8 md:py-28">
+        <div class="mx-auto max-w-5xl">
+            <h2 class="mb-10 text-center text-3xl font-black tracking-tight text-on-surface md:text-5xl">Preguntas frecuentes sobre servicios SEO</h2>
+            <div class="space-y-4">
+                <details class="glass-card rounded-2xl p-6" open><summary class="cursor-pointer text-lg font-bold">¿Qué incluyen los servicios SEO?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Según las necesidades de la web, pueden incluir auditoría SEO, investigación de palabras clave, optimización técnica y de contenidos, SEO local, enlaces relevantes y seguimiento.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">¿Cómo elegir una agencia SEO en España?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Valora el método, quién hará el trabajo, la experiencia que pueda verificarse y cómo se medirán los avances. Confirma también si dispone de oficina en España o presta el servicio a distancia.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">¿Qué diferencia hay entre un consultor SEO y una consultoría SEO gestionada?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Un consultor SEO puede diagnosticar problemas y asesorar. Una consultoría con implementación acordada puede coordinar mejoras técnicas y de contenido. Conviene definir el alcance y los responsables por escrito.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">¿Ofrecéis SEO para pymes y empresas?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Podemos revisar webs de pequeñas empresas, negocios de servicios y equipos B2B. La propuesta se ajusta al público, las páginas y los recursos de cada proyecto.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">¿Podéis investigar Madrid, Barcelona y Valencia?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Sí. Analizamos la demanda y planificamos contenido para las zonas a las que tu negocio presta servicio. No es necesario tener una oficina en cada ciudad para estudiar sus búsquedas.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">¿Cuánto cuesta contratar servicios de SEO?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Depende del estado de la web, la competencia y las tareas que haya que realizar. Tras la revisión inicial podemos proponer un alcance y un presupuesto adecuados.</p></details>
+                <details class="glass-card rounded-2xl p-6"><summary class="cursor-pointer text-lg font-bold">¿Qué incluye la revisión SEO inicial?</summary><p class="mt-4 leading-relaxed text-on-surface-variant">Revisamos problemas visibles, páginas relevantes y oportunidades de búsqueda para sugerir prioridades. Una auditoría técnica completa y la implementación se acuerdan aparte.</p></details>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-6 pb-24 pt-20 md:px-8 md:pb-32">
+        <div class="mx-auto max-w-6xl rounded-[2rem] border border-primary/20 bg-gradient-to-br from-primary/10 via-surface-container-low to-secondary/10 p-8 text-center md:p-12">
+            <h2 class="mb-5 text-3xl font-black tracking-tight text-on-surface md:text-4xl">Hablemos de la visibilidad de tu negocio en España</h2>
+            <p class="mx-auto mb-8 max-w-3xl text-lg leading-relaxed text-on-surface-variant">Cuéntanos a qué clientes quieres llegar y comparte tu web. Revisaremos las primeras prioridades y te explicaremos qué trabajo podría ayudarte a avanzar.</p>
+            <a href="{% url 'contact' %}" class="inline-flex items-center justify-center rounded-full bg-primary px-8 py-4 font-bold text-on-primary transition hover:-translate-y-1">Solicita una revisión SEO inicial</a>
+            <p class="mt-5"><a href="mailto:info@difusionseo.com" class="text-sm font-semibold text-on-surface-variant underline underline-offset-4">info@difusionseo.com</a></p>
+        </div>
+    </section>
+</main>
+{% endblock %}
